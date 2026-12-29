@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/europa-league/",
+  "lead": "A agenda da UEFA Europa League no TVBola mostra os jogos que a UEFA já confirmou, convertidos para o horário de Brasília. Se não houver comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. É o segundo torneio europeu de clubes, também disputado em fase de liga com tabela única.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "União das Associações Europeias de Futebol (UEFA)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Continental (clubes europeus)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino"
+    },
+    {
+      "label": "Formato desde 2024/25",
+      "value": "Fase de liga com 36 clubes + mata-mata"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no regulamento oficial da UEFA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de UEFA Europa League?",
+      "body": "A Europa League joga às quintas-feiras, com duas faixas de horário por rodada nas edições recentes. A agenda acima mostra fase, rodada, mandante, visitante, cidade e horário de Brasília. Como 36 clubes disputam a fase de liga, a rodada pode ter muitos jogos simultâneos; procure pelo nome do clube. Os demais jogos do dia estão em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A UEFA sorteia a fase de liga e divulga as datas de cada clube logo depois; o horário exato pode ser fixado mais perto da rodada. Como muitos participantes jogam a liga nacional no domingo, a quinta-feira europeia raramente muda. Os playoffs e o mata-mata têm sorteios próprios. Só marcamos uma partida após a publicação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir UEFA Europa League no Brasil?",
+      "body": "O painel acima permanece vazio enquanto não há canal comprovado para o Brasil. No segundo torneio da UEFA, a cobertura brasileira costuma ser mais restrita do que a da Champions, com parte dos jogos em streaming e eventual exibição gratuita pela internet. Para entender esse tipo de acesso, veja [CazéTV](/canais/cazetv/); o guia de [canais de futebol](/canais/) compara os demais meios.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se o jogo do clube que você acompanha foi escolhido para exibição no Brasil, já que nem todas as partidas de uma noite com muitos jogos costumam ser exibidas. Em plataformas digitais, confira se há bloqueio regional. Não use VPN para driblar restrições nem IPTV pirata, que é ilegal; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de UEFA Europa League?",
+      "body": "A UEFA Europa League é o segundo torneio de clubes da UEFA, entre a Champions League e a Conference League. A partir da temporada 2024/25, adotou o mesmo princípio da Champions: uma fase de liga com 36 clubes, oito jogos para cada um e tabela única.\n\nOs oito primeiros vão direto às oitavas de final; os clubes do 9º ao 24º lugar disputam playoffs; os demais são eliminados. O mata-mata segue em ida e volta até a final em jogo único. As vagas vêm das ligas e copas nacionais e das rodadas de qualificação, e o regulamento de cada temporada pode ajustar detalhes.\n\n| Item | O que saber |\n|---|---|\n| Organizador | UEFA |\n| Nível | Segundo torneio de clubes da UEFA |\n| Fase de liga | 36 clubes, oito jogos cada, tabela única (desde 2024/25) |\n| Mata-mata | Playoffs, oitavas e fases seguintes; final em jogo único |\n| Temporada vigente | Confirmar no regulamento oficial da UEFA |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de UEFA Europa League",
+      "body": "O painel acima mostra a tabela única da fase de liga, com destaque para as faixas de classificação direta, playoffs e eliminação, e depois o chaveamento do mata-mata. Como 36 clubes dividem a mesma tabela, critérios de desempate pesam bastante; confira a ordem deles no regulamento da UEFA.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite UEFA Europa League?",
+      "a": "Ainda não há canal confirmado. Os direitos da Europa League costumam ser vendidos pela UEFA por território e por ciclo, e a cobertura brasileira tende a não exibir todos os jogos de cada rodada. Confira o anúncio oficial e a programação da plataforma; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de UEFA Europa League?",
+      "a": "Consulte a tabela da fase de liga e o chaveamento no [site oficial da UEFA](https://www.uefa.com/). Com 36 clubes numa mesma tabela, os critérios de desempate pesam bastante; confira a ordem deles no regulamento. Para a Champions e outros torneios, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de UEFA Europa League está em Brasília?",
+      "a": "Sim, em Brasília. As quintas-feiras da Europa League têm duas faixas de horário na Europa; convertidas, costumam cair no início e no fim da tarde no Brasil. A diferença muda no último domingo de março e no último domingo de outubro, quando a Europa adianta ou atrasa os relógios. O Brasil não muda."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

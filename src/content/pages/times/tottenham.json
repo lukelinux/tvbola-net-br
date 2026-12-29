@@ -1,0 +1,93 @@
+{
+  "path": "/times/tottenham/",
+  "lead": "A ficha acima mostra o próximo jogo dos Spurs com data, horário de Brasília e fonte quando houver confirmação, e o canal no Brasil se a transmissão for anunciada. Para conferir o calendário do Tottenham, use o [site oficial do Tottenham Hotspur](https://www.tottenhamhotspur.com/) e a [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Tottenham Hotspur Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Londres (norte), Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1882"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Spurs, Lilywhites"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico principal",
+      "value": "North London derby (Arsenal)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Tottenham?",
+      "body": "A ficha é atualizada quando o Tottenham ou o organizador da competição publica a partida com data e local.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "No futebol inglês, a data-base da rodada nem sempre é a data do jogo: partidas são deslocadas para sexta, domingo ou segunda conforme a TV britânica e os compromissos em copas. Por isso, mesmo jogos já anunciados podem mudar, e a ficha só é atualizada com a versão oficial.\n\nOs horários estão em Brasília. Londres adota horário de verão; o Brasil não. A diferença de fuso entre as duas cidades muda ao longo do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Tottenham ao vivo?",
+      "body": "O painel de transmissões mostra o canal do Tottenham quando há confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de futebol inglês no Brasil são vendidos por competição: liga, copas e torneios da UEFA podem estar com empresas diferentes. Confira na grade oficial do canal ou do app, veja o tipo de acesso e confirme se o seu plano inclui a partida.\n\nO guia [onde assistir futebol](/onde-assistir/) ajuda nessa checagem. Fuja de links piratas: são ilegais e podem trazer golpes."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Tottenham",
+      "body": "Os Spurs disputam tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. A presença na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio europeu depende da temporada anterior e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Tottenham Hotspur Stadium, no norte de Londres, construído no local do antigo White Hart Lane.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Tottenham",
+      "body": "O North London derby, contra o [Arsenal](/times/arsenal/), é o grande clássico do Tottenham. Os duelos com o [Chelsea](/times/chelsea/) e outros clubes da capital também mexem com a torcida.\n\nPara ver as partidas do dia, use a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Tottenham hoje?",
+      "a": "Só se a ficha do próximo jogo, no alto da página, mostrar partida confirmada para hoje. Caso contrário, consulte o calendário oficial do Tottenham ou da Premier League."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Tottenham?",
+      "a": "A transmissão no Brasil depende da competição e dos direitos da temporada. Quando houver confirmação oficial, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Tottenham quando não há transmissão confirmada?",
+      "a": "Use o site e o app oficiais do Tottenham e as centrais da Premier League e da UEFA para placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Tottenham Hotspur",
+      "url": "https://www.tottenhamhotspur.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

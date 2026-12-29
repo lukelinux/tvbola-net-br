@@ -1,0 +1,93 @@
+{
+  "path": "/times/psg/",
+  "lead": "Quando o próximo jogo do Paris Saint-Germain tiver data oficial, a ficha acima mostra a partida em horário de Brasília, com o canal no Brasil se a transmissão estiver anunciada. Para conferir antes, use o [site oficial do PSG](https://www.psg.fr/) e o calendário da [Ligue 1](https://ligue1.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Paris Saint-Germain Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Paris, França"
+    },
+    {
+      "label": "Fundação",
+      "value": "1970"
+    },
+    {
+      "label": "Apelido",
+      "value": "PSG"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Ligue 1 (organizada pela LFP)"
+    },
+    {
+      "label": "Clássico nacional",
+      "value": "Le Classique (Olympique de Marseille)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Paris Saint-Germain?",
+      "body": "A ficha acima mostra o próximo jogo do PSG assim que ele for confirmado por fonte oficial.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na França, a Ligue 1 é organizada pela Liga de Futebol Profissional (LFP), que fixa dias e horários das rodadas algumas semanas antes. A Copa da França, da federação francesa (FFF), e os torneios da UEFA têm calendários próprios.\n\nParis segue o horário da Europa Central e adota horário de verão; o Brasil, não. A diferença entre Paris e Brasília muda ao longo do ano, e o TVBola converte cada jogo pelo horário local oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Paris Saint-Germain ao vivo?",
+      "body": "O painel acima exibe o canal do Paris Saint-Germain quando há confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O futebol francês e as competições europeias podem ter detentores diferentes no Brasil. Para encontrar o jogo de forma legal:\n\n- veja a competição na ficha;\n- consulte a grade oficial do canal ou do app;\n- confirme se o acesso é aberto, pago ou por streaming e se o plano inclui o jogo.\n\nNa página de [canais de futebol](/canais/) explicamos os tipos de acesso. Sinais piratas são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Paris Saint-Germain",
+      "body": "O PSG disputa tradicionalmente a [Ligue 1](/campeonatos/ligue-1/) e a Copa da França. A participação na [UEFA Champions League](/campeonatos/champions-league/) depende da classificação e deve ser checada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Parc des Princes, no oeste de Paris.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Paris Saint-Germain",
+      "body": "Le Classique, contra o [Olympique de Marseille](/times/marseille/), é o maior clássico do futebol francês e opõe a capital ao sul do país. Os duelos com o [Lyon](/times/lyon/) também têm peso histórico na liga.\n\nPara ver os horários do dia, use os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Paris Saint-Germain hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se houver partida confirmada hoje, ela aparece ali. Se não, consulte o calendário oficial do PSG ou da Ligue 1."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Paris Saint-Germain?",
+      "a": "Os direitos da Ligue 1, da Copa da França e da UEFA no Brasil podem estar com empresas diferentes e mudam por temporada. Com a confirmação oficial, o canal aparece no painel."
+    },
+    {
+      "q": "Como acompanhar Paris Saint-Germain quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e o app oficiais do PSG e as centrais da Ligue 1 e da UEFA para placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Paris Saint-Germain",
+      "url": "https://www.psg.fr/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Ligue 1",
+      "url": "https://ligue1.com/",
+      "supports": "calendário do campeonato francês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

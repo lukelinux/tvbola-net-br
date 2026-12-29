@@ -1,0 +1,93 @@
+{
+  "path": "/times/arsenal/",
+  "lead": "Neste momento, não há jogo do Arsenal confirmado nem canal brasileiro anunciado para a próxima partida. A ficha acima é preenchida quando data, horário e local saem de fonte oficial. Até lá, use o [site oficial do Arsenal](https://www.arsenal.com/) e a tabela da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Arsenal Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Londres (norte), Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1886"
+    },
+    {
+      "label": "Apelido",
+      "value": "Gunners"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico principal",
+      "value": "North London derby (Tottenham)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Arsenal?",
+      "body": "A resposta curta: ainda não há jogo confirmado. Assim que houver, a ficha acima mostrará a partida dos Gunners com as informações básicas e a origem da confirmação.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Para o Arsenal, os dados aparecem assim na ficha:\n\n- **Data e hora:** convertidas para Brasília;\n- **Adversário e mando:** se o jogo é no norte de Londres ou fora;\n- **Competição:** liga, copa nacional ou torneio europeu;\n- **Fonte:** clube, liga ou UEFA.\n\nLondres adota horário de verão, e o Brasil não. Por isso, a distância entre os relógios muda em parte do ano e a conversão é feita jogo a jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Arsenal ao vivo?",
+      "body": "O painel de transmissões ainda não tem nenhum canal para o Arsenal. Só entra ali o que a emissora, a plataforma ou o organizador confirmou para a partida específica.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Ter assinado um serviço que já mostrou jogos ingleses não garante acesso a todas as partidas do clube. Direitos são divididos por competição e às vezes por pacote. Antes do jogo, confira a programação oficial do canal, o tipo de acesso (aberto, pago ou streaming) e se seu plano cobre aquele torneio.\n\nO guia [onde assistir futebol](/onde-assistir/) organiza essa checagem. Listas de IPTV pirata e sites não oficiais são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Arsenal",
+      "body": "O Arsenal disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. A participação na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio europeu varia de temporada para temporada e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Emirates Stadium, no norte de Londres.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Arsenal",
+      "body": "O North London derby, contra o [Tottenham](/times/tottenham/), é o clássico mais importante para os Gunners. Em uma cidade com vários clubes na elite, os jogos contra o [Chelsea](/times/chelsea/) e outros londrinos também têm clima de clássico.\n\nVeja a página de [jogos de hoje](/jogos-hoje/) para os horários do dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Arsenal hoje?",
+      "a": "Olhe a ficha do próximo jogo no topo. Se ela mostrar uma partida com data de hoje, o jogo está confirmado. Se não, consulte o calendário oficial do Arsenal ou da Premier League antes de concluir."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Arsenal?",
+      "a": "Ainda não há canal confirmado. Isso depende de qual competição será disputada e de quem detém os direitos no Brasil naquele momento. Com a confirmação oficial, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Arsenal quando não há transmissão confirmada?",
+      "a": "O site e o aplicativo oficiais do Arsenal, a central de jogos da Premier League e o site da UEFA trazem placar, escalações e lances autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Arsenal",
+      "url": "https://www.arsenal.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

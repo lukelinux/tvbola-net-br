@@ -1,0 +1,93 @@
+{
+  "path": "/times/everton/",
+  "lead": "Ainda não há jogo do Everton confirmado na agenda, nem canal brasileiro anunciado para a próxima partida dos Toffees. A ficha acima mostra a partida assim que houver data oficial, em horário de Brasília. Para conferir antes, use o [site oficial do Everton](https://www.evertonfc.com/) e o calendário da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Everton Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Liverpool, Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1878"
+    },
+    {
+      "label": "Apelido",
+      "value": "Toffees"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Merseyside derby (Liverpool)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Everton?",
+      "body": "O Everton entra na ficha acima quando a partida é confirmada pelo clube ou pelo organizador. No momento, a ficha mostra que não há jogo confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na ficha você encontra data, horário de Brasília, adversário, competição, mando e fonte. Um ponto de atenção para o Everton: o clube deixou o histórico Goodison Park e passou a mandar jogos em um novo estádio às margens do rio Mersey. Por isso, vale olhar o local indicado na ficha.\n\nSobre o horário: a Inglaterra adota horário de verão e o Brasil não, então a diferença entre Liverpool e Brasília muda ao longo do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Everton ao vivo?",
+      "body": "O painel de transmissões ainda não lista canal para o Everton. O canal aparece no painel quando a emissora, a plataforma ou o organizador confirma aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Jogos do Everton nem sempre estão no mesmo serviço que outras partidas inglesas: a escolha de jogos e os pacotes variam. Confira a grade oficial, o tipo de acesso e se seu plano inclui a partida.\n\nO guia [onde assistir futebol](/onde-assistir/) explica a checagem passo a passo. Sinais piratas são ilegais e expõem seus dados."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Everton",
+      "body": "O Everton disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. Vagas em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação e devem ser checadas no site da [UEFA](https://www.uefa.com/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Everton",
+      "body": "O Merseyside derby, contra o [Liverpool](/times/liverpool/), é o clássico da cidade e o jogo mais esperado pela torcida azul. Durante décadas, os estádios dos dois clubes ficaram separados apenas pelo Stanley Park.\n\nPara não perder o horário do dia, veja os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Everton hoje?",
+      "a": "Confira a ficha no topo da página. Se houver partida confirmada hoje, ela aparece com horário de Brasília. Se não, consulte o calendário oficial do Everton."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Everton?",
+      "a": "Não há canal confirmado neste momento. A transmissão depende da competição e de quem detém os direitos no Brasil. O painel de transmissões mostrará o canal assim que houver confirmação."
+    },
+    {
+      "q": "Como acompanhar Everton quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Everton e as centrais da Premier League para placar, escalações e lances autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Everton",
+      "url": "https://www.evertonfc.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

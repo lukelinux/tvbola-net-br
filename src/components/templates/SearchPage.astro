@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../Breadcrumbs.astro';
+import SearchBox from '../SearchBox.astro';
+import EditorialFigure from '../EditorialFigure.astro';
+import { pageImage } from '../../utils/editorial';
+import TeamCard from '../TeamCard.astro';
+import CompetitionCard from '../CompetitionCard.astro';
+import ChannelCard from '../ChannelCard.astro';
+import { md } from '../../utils/markdown';
+import { headingId } from '../../utils/text';
+import { breadcrumbTrail, teamRoute, competitionRoute, channelRoute } from '../../utils/routes';
+import { graph, organization, website, webPage } from '../../utils/schema';
+import { SITE } from '../../data/site';
+import type { PageContent, RouteDef } from '../../types';
+
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const [results, suggestions] = content.sections;
+const img = pageImage(route.path);
+const jsonLd = graph([organization(), website(), webPage(route, { dateModified: SITE.contentPreparedAt })]);
+const sugTeams = ['flamengo', 'corinthians', 'palmeiras', 'sao-paulo'].map(teamRoute).filter(Boolean) as RouteDef[];
+const sugComps = ['brasileirao-serie-a', 'libertadores', 'copa-do-brasil'].map(competitionRoute).filter(Boolean) as RouteDef[];
+const sugChannels = ['globo', 'sportv', 'cazetv'].map(channelRoute).filter(Boolean) as RouteDef[];
+---
+<BaseLayout route={route} jsonLd={jsonLd}>
+  <div class="wrap page">
+    <Breadcrumbs items={breadcrumbTrail(route)} />
+    <h1>{route.h1}</h1>
+    <div class="lead" set:html={md(content.lead)} />
+    <SearchBox autofocus />
+    {img && <EditorialFigure image={img} variant="utility" priority="eager" sizes="(min-width: 440px) 400px, 100vw" />}
+    <section aria-labelledby={headingId(results.heading)}>
+      <h2 id={headingId(results.heading)}>{results.heading}</h2>
+      <p data-search-status aria-live="polite" class="pending">Digite um termo para buscar.</p>
+      <ul class="search-results" data-search-results></ul>
+      <Fragment set:html={md(results.body)} />
+      {results.subsections.map((s) => (
+        <><h3 id={headingId(s.heading)}>{s.heading}</h3><Fragment set:html={md(s.body)} /></>
+      ))}
+    </section>
+    <section aria-labelledby={headingId(suggestions.heading)}>
+      <h2 id={headingId(suggestions.heading)}>{suggestions.heading}</h2>
+      <Fragment set:html={md(suggestions.body)} />
+      <div class="grid">
+        {sugTeams.map((r) => <TeamCard route={r} />)}
+        {sugComps.map((r) => <CompetitionCard route={r} />)}
+        {sugChannels.map((r) => <ChannelCard route={r} />)}
+      </div>
+    </section>
+  </div>
+</BaseLayout>
+<script>
+  type Entry = { t: string; u: string; d: string; k: string };
+  const norm = (s: string) => s.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().trim();
+  const input = document.querySelector<HTMLInputElement>('#q');
+  const list = document.querySelector<HTMLUListElement>('[data-search-results]');
+  const status = document.querySelector<HTMLElement>('[data-search-status]');
+  let index: Entry[] | null = null;
+  async function load() {
+    if (index) return index;
+    const res = await fetch('/search-index.json');
+    index = (await res.json()) as Entry[];
+    return index;
+  }
+  async function run(q: string) {
+    if (!list || !status) return;
+    list.replaceChildren();
+    const term = norm(q);
+    if (term.length < 2) { status.textContent = 'Digite pelo menos 2 letras.'; return; }
+    try {
+      const idx = await load();
+      const words = term.split(/\s+/);
+      const hits = idx
+        .map((e) => {
+          const hay = `${norm(e.t)} ${e.k}`;
+          if (!words.every((w) => hay.includes(w))) return null;
+          return { e, score: norm(e.t).startsWith(term) ? 0 : norm(e.t).includes(term) ? 1 : 2 };
+        })
+        .filter((x): x is { e: Entry; score: number } => x !== null)
+        .sort((a, b) => a.score - b.score)
+        .slice(0, 30);
+      for (const { e } of hits) {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = e.u;
+        const t = document.createElement('span'); t.className = 't'; t.textContent = e.t;
+        const d = document.createElement('span'); d.className = 'd'; d.textContent = e.d;
+        a.append(t, d); li.append(a); list.append(li);
+      }
+      status.textContent = hits.length ? `${hits.length} resultado(s) para “${q}”.` : `Nenhum resultado para “${q}”. Confira a grafia ou veja as sugestões abaixo.`;
+    } catch {
+      status.textContent = 'Não foi possível carregar a busca agora. Tente novamente ou navegue pelos diretórios.';
+    }
+  }
+  const form = document.querySelector<HTMLFormElement>('[data-search]');
+  const initial = new URLSearchParams(location.search).get('q') ?? '';
+  if (input && initial) { input.value = initial; run(initial); }
+  form?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const q = input?.value ?? '';
+    history.replaceState(null, '', q ? `?q=${encodeURIComponent(q)}` : location.pathname);
+    run(q);
+  });
+  let timer: number | undefined;
+  input?.addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(() => run(input.value), 200); });
+</script>

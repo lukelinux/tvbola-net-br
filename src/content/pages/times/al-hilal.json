@@ -1,0 +1,84 @@
+{
+  "path": "/times/al-hilal/",
+  "lead": "O próximo jogo do **Al Hilal** ainda não foi confirmado, e nenhum canal no Brasil anunciou a transmissão. Para saber quando o clube de Riade joga, consulte os canais oficiais do Al-Hilal e da Saudi Pro League; em torneios continentais, a AFC. Quando a partida for confirmada, a ficha desta página traz o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Al-Hilal Saudi FC"
+    },
+    {
+      "label": "Cidade",
+      "value": "Riade, Arábia Saudita"
+    },
+    {
+      "label": "Fundação",
+      "value": "1957"
+    },
+    {
+      "label": "Liga",
+      "value": "Saudi Pro League"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clássico de Riade (contra o Al Nassr)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Al Hilal?",
+      "body": "A ficha acima é a resposta rápida: com partida confirmada, mostra data, horário de Brasília, adversário, competição, mando e fonte. Se indicar que não há jogo confirmado, use as fontes oficiais desta página.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Al Hilal manda seus jogos em Riade, mas o estádio utilizado pode mudar entre temporadas; confirme o local pelo clube. A liga saudita ajusta a programação por causa de copas nacionais, datas FIFA e torneios da AFC, e o Ramadã costuma mudar os horários das partidas. Por isso, a confirmação vale mais perto da data."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Al Hilal ao vivo?",
+      "body": "O painel de transmissões confirmadas só lista canal com fonte oficial. Hoje ele aparece vazio, porque nenhuma transmissão de jogos do Al Hilal no Brasil foi confirmada.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Liga saudita, Copa do Rei e torneios da AFC são contratos distintos, renovados por edição e território. Torneios da FIFA têm negociação própria. Para confirmar:\n\n1. leia o comunicado de direitos da emissora ou plataforma;\n2. veja a grade oficial do dia;\n3. confira se há exigência de assinatura.\n\nO roteiro está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Al Hilal",
+      "body": "O Al Hilal disputa a Saudi Pro League e a Copa do Rei (King's Cup), organizada pela federação saudita. Quando se classifica na edição vigente, participa dos torneios de clubes da AFC. A vaga no [Mundial de Clubes FIFA](/campeonatos/mundial-de-clubes/) segue critérios próprios de cada edição, definidos pela FIFA; confira antes de supor que o clube está no torneio.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). A Arábia Saudita não adota horário de verão, então a diferença para Riade tende a ser estável. Mesmo assim, confie no horário já convertido pela ficha.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Al Hilal",
+      "body": "O **clássico de Riade**, contra o [Al Nassr](/times/al-nassr/), é o duelo de maior rivalidade do país e costuma lotar estádios na capital. O Al Hilal veste azul e branco, e o nome do clube significa \"lua crescente\" em árabe.\n\nPara o torcedor brasileiro, o clube aparece com frequência no noticiário de transferências; para datas e horários, porém, valem só as fontes oficiais: clube, liga e AFC. O resumo do dia está em [jogos de hoje](/jogos-hoje/), e nossos critérios em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Al Hilal hoje?",
+      "a": "Veja a ficha no topo da página: com jogo confirmado hoje, ele aparece com horário de Brasília. Sem confirmação, consulte os canais oficiais do Al Hilal ou da Saudi Pro League."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Al Hilal?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende do detentor dos direitos da competição naquela edição. Verifique o anúncio oficial e a grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Al Hilal quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do clube e da liga para escalação e resultados, e a AFC em jogos continentais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Asian Football Confederation (AFC)",
+      "url": "https://www.the-afc.com/",
+      "supports": "competições continentais asiáticas de clubes"
+    },
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "Mundial de Clubes FIFA e participantes de cada edição"
+    }
+  ]
+}

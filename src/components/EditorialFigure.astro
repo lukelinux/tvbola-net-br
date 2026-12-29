@@ -1,0 +1,28 @@
+---
+/** Figura editorial responsiva (srcset 360/768 + original, dimensões explícitas, sem ampliação). */
+import type { EditorialImage } from '../utils/editorial';
+
+interface Props {
+  image: EditorialImage;
+  variant?: 'page' | 'section' | 'match' | 'utility';
+  sizes?: string;
+  priority?: 'high' | 'eager' | 'lazy';
+  caption?: string;
+}
+const { image: im, variant = 'page', sizes = '(min-width: 900px) 420px, 100vw', priority = 'lazy', caption } = Astro.props;
+const srcset = im.small_width < im.width ? `${im.small} ${im.small_width}w, ${im.src} ${im.width}w` : `${im.src} ${im.width}w`;
+---
+<figure class={`tvb-visual tvb-visual--${variant}`}>
+  <img
+    src={im.src}
+    srcset={srcset}
+    sizes={sizes}
+    width={im.width}
+    height={im.height}
+    alt={im.alt}
+    loading={priority === 'lazy' ? 'lazy' : 'eager'}
+    decoding="async"
+    fetchpriority={priority === 'high' ? 'high' : undefined}
+  />
+  {caption && <figcaption>{caption}</figcaption>}
+</figure>

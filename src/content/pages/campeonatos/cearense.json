@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/cearense/",
+  "lead": "A agenda do Campeonato Cearense no TVBola mostra os jogos confirmados pela Federação Cearense de Futebol, com horário de Brasília. Sem comprovação de quem exibe a partida, a indicação é “transmissão ainda não confirmada”. O Clássico-Rei, entre Ceará e Fortaleza, é o jogo que mais mobiliza o estado.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Cearense de Futebol (FCF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Ceará)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Clássico-Rei (Ceará x Fortaleza)"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FCF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Cearense?",
+      "body": "A lista acima mostra os jogos do estadual cearense confirmados pela FCF. Em algumas edições, os clubes de maior ranking entram só em fases posteriores, então a agenda inicial pode trazer apenas clubes do interior. Cada item mostra fase, mandante, visitante, estádio e horário de Brasília. Para todas as partidas do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FCF publica a tabela de cada fase e confirma horários por rodada. Ceará e Fortaleza dividem a agenda com Copa do Nordeste e Copa do Brasil, e o Clássico-Rei costuma ser disputado no Castelão, com horário definido junto às autoridades de segurança. Só marcamos uma data após a publicação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Cearense no Brasil?",
+      "body": "O painel acima fica vazio enquanto não há canal comprovado. No Cearense, a exibição costuma depender de emissoras regionais e canais oficiais na internet, e nem todos os jogos de fases iniciais são transmitidos. Para entender a exibição pela internet, veja a página de [YouTube oficial](/canais/youtube-oficial/); o guia de [canais de futebol](/canais/) explica os demais tipos de acesso.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se a partida tem exibição anunciada, se ela é aberta ou exige assinatura e se a emissora regional chega à sua cidade. Torcedores cearenses em outros estados costumam depender de canais pela internet, que podem ter bloqueio regional. Evite sinais piratas; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Cearense?",
+      "body": "O Campeonato Cearense é organizado pela Federação Cearense de Futebol (FCF). Nas edições recentes, o regulamento combinou uma fase classificatória com etapas decisivas em mata-mata, e a fórmula já variou bastante de um ano para outro, inclusive no momento em que os clubes de maior ranking entram na disputa.\n\nO Clássico-Rei, entre Ceará e Fortaleza, é o confronto mais tradicional do estado e costuma ser disputado em Fortaleza. Clubes do interior completam a competição e brigam por vagas em torneios nacionais. Como a fórmula muda com frequência, confira no regulamento da FCF como a edição vigente está organizada.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Cearense de Futebol (FCF) |\n| Clássico | Clássico-Rei (Ceará x Fortaleza) |\n| Formato de referência | Fase classificatória + mata-mata (fórmula varia por edição) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FCF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Cearense",
+      "body": "Como a fórmula do Cearense varia, o painel acima foi pensado para mostrar a fase em andamento (tabela de pontos, grupos ou chaveamento), com data de atualização. Para não confundir fases, confira no regulamento da FCF quais clubes entram em cada etapa e o que vale cada posição.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Cearense?",
+      "a": "Não há canal confirmado para a edição atual. A cobertura do Cearense costuma ficar com emissoras regionais e canais pela internet, com partidas de fase inicial muitas vezes sem exibição. Consulte o anúncio da FCF e dos clubes antes do jogo; com comprovação, o canal aparece no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Cearense?",
+      "a": "O site oficial da Federação Cearense de Futebol publica tabela e regulamento. Como a fórmula costuma mudar, confirme primeiro quais clubes estão em cada fase. Para comparar com outros estaduais e com a Copa do Nordeste, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Cearense está em Brasília?",
+      "a": "Sim. O TVBola mostra os horários em Brasília, mesmo fuso do Ceará; você vê o horário local do estádio. Remarcações são comuns por causa do calendário regional e nacional; confira a tabela oficial da FCF perto da partida."
+    }
+  ],
+  "sources": []
+}

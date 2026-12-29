@@ -1,0 +1,73 @@
+{
+  "path": "/canais/cbf-tv/",
+  "lead": "A CBF TV é o canal institucional digital da Confederação Brasileira de Futebol, usado para conteúdo das seleções e das competições nacionais. Transmissões ao vivo de jogos, quando existem, dependem dos acordos de cada torneio. Para confirmar, parta do [site oficial da CBF](https://www.cbf.com.br/) e do perfil verificado do canal.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Canal institucional digital"
+    },
+    {
+      "label": "Responsável",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Perfis oficiais indicados no site da CBF"
+    },
+    {
+      "label": "Exigência",
+      "value": "Varia por transmissão"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de CBF TV?",
+      "body": "Como canal institucional, a CBF TV publica sorteios, coletivas, bastidores e, em alguns casos, partidas. A agenda aparece como transmissões programadas nos perfis oficiais. A própria CBF, como organizadora, também divulga tabelas e alterações de data no site, o que ajuda a cruzar a informação.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a CBF TV: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de CBF TV?",
+      "body": "Competições nacionais de menor exposição, como divisões de acesso e torneios femininos, às vezes têm partidas em canais institucionais, mas isso depende de cada edição. Para checar:\n\n- [Brasileirão Série C](/campeonatos/brasileirao-serie-c/)\n- [Brasileirão Série D](/campeonatos/brasileirao-serie-d/)\n- [Brasileirão Feminino](/campeonatos/brasileirao-feminino/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Em perfis institucionais, a regra é definida por transmissão e por plataforma. Pode haver restrição de país quando os direitos do jogo pertencem a outros parceiros no exterior."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar CBF TV oficialmente no Brasil?",
+      "body": "Pelos perfis oficiais da CBF em plataformas de vídeo, indicados a partir do site da entidade. Verifique o selo de perfil oficial; canais com nomes parecidos não são da CBF.\n\nPara comparar CBF TV com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de buscar um jogo na CBF TV:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o canal é o oficial | Selo de verificação e link a partir do site oficial |\n| Restrição de país ou idade | Aviso exibido na própria transmissão |\n| Conteúdo restrito a membros ou assinantes | Descrição do vídeo ou da página do evento |\n| Horário confirmado | Aba de transmissões programadas do canal |\n\nNa dúvida sobre um link, volte à fonte oficial e siga o caminho a partir dela. Espelhos de transmissão e IPTV pirata são ilegais e frequentemente trazem golpes. Para saber quais fontes contam como oficiais, veja [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "CBF TV tem transmissão gratuita?",
+      "a": "Depende da transmissão. O canal publica conteúdo institucional em plataformas de vídeo, e as condições de cada transmissão são definidas pela própria plataforma e pelos direitos do evento. Confira o aviso na página do vídeo."
+    },
+    {
+      "q": "Como descobrir se CBF TV mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de CBF TV e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de CBF TV é igual em todas as regiões?",
+      "a": "Transmissões em perfis institucionais podem ter restrição por país; dentro do Brasil, a regra costuma ser a mesma, mas confirme no aviso da transmissão oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "site oficial da CBF, organizadora das competições nacionais"
+    }
+  ]
+}

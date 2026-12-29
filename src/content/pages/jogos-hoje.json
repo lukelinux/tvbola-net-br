@@ -1,0 +1,50 @@
+{
+  "path": "/jogos-hoje/",
+  "lead": "A tabela acima mostra os jogos de hoje na data de Brasília, ordenados por horário, com mandante, visitante, competição, canal confirmado e fonte. Se ela estiver vazia, ainda não há partida verificada para o dia. Cada linha aponta onde a informação oficial foi publicada.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Quais jogos acontecem hoje?",
+      "body": "A agenda reúne apenas partidas com data e horário publicados pelo organizador ou pelo clube mandante.",
+      "subsections": [
+        {
+          "heading": "Dados confirmados e última atualização",
+          "body": "Cada linha indica a fonte, o horário da última verificação e o status: confirmado, adiado, cancelado ou pendente. Mudanças no mesmo dia são comuns; confira a fonte antes do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir cada partida?",
+      "body": "O canal só aparece quando a transmissão foi confirmada pelo organizador ou pela grade oficial da emissora. Quando o campo diz que não há transmissão confirmada, o jogo pode existir sem canal divulgado. O guia [onde assistir futebol](/onde-assistir/) explica TV aberta, assinatura e streaming.",
+      "subsections": [
+        {
+          "heading": "Como navegar para a fonte oficial",
+          "body": "Use o link da fonte de cada partida para abrir o site do organizador, do clube ou da emissora e confirme no app oficial se o jogo está no seu plano. Veja também os [canais de futebol](/canais/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como filtrar por campeonato e time?",
+      "body": "Os filtros da tabela separam as partidas por competição e por clube, sem recarregar a página. Para ver a agenda completa de um clube ou de um torneio, abra as páginas de [times de futebol](/times/) e de [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "heading": "O que fazer quando o horário muda?",
+      "body": "Horários alterados, adiamentos e cancelamentos recebem novo status e nova data de verificação. Em caso de divergência, vale a informação do organizador. Saiba como checamos em [Fontes e metodologia](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Há jogo hoje sem transmissão confirmada?",
+      "a": "Pode haver. Uma partida confirmada pelo organizador aparece na agenda mesmo quando nenhum canal divulgou a transmissão. Nesse caso, o campo de canal informa que ainda não há transmissão confirmada; consulte a grade oficial das emissoras perto do horário."
+    },
+    {
+      "q": "O horário é de Brasília?",
+      "a": "Sim. Todos os horários da agenda estão no horário de Brasília, inclusive os de jogos no exterior, já convertidos. Se você estiver em um estado com fuso diferente, ajuste a partir do horário de Brasília."
+    },
+    {
+      "q": "Como consultar os próximos jogos?",
+      "a": "Abra a página do seu clube ou do campeonato: ela mostra as próximas partidas confirmadas, com fonte e data de verificação. O horário de rodadas futuras costuma ser definido pelo organizador poucos dias antes."
+    }
+  ],
+  "sources": []
+}

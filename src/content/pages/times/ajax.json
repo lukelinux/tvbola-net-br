@@ -1,0 +1,94 @@
+{
+  "path": "/times/ajax/",
+  "lead": "O próximo jogo do **Ajax** ainda não foi confirmado, e nenhum canal no Brasil anunciou a transmissão. Para conferir quando o AFC Ajax joga, use o site oficial do clube e o calendário da Eredivisie; em torneios europeus, a UEFA. Quando a partida for confirmada, a ficha desta página traz o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "AFC Ajax"
+    },
+    {
+      "label": "Cidade",
+      "value": "Amsterdã, Países Baixos"
+    },
+    {
+      "label": "Fundação",
+      "value": "1900"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos na Johan Cruijff ArenA"
+    },
+    {
+      "label": "Clássico",
+      "value": "De Klassieker (contra o Feyenoord)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Ajax?",
+      "body": "Quando houver jogo do Ajax confirmado, a ficha acima mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte. Se a ficha disser que não há partida confirmada, ela reflete a falta de dado oficial, não um erro.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Ajax costuma mandar seus jogos na Johan Cruijff ArenA, em Amsterdã. Na Eredivisie, a tabela é divulgada antes da temporada, mas os horários podem ser ajustados pela liga e por autoridades locais, sobretudo em jogos de risco como o clássico. Por isso, conferir a data na semana da partida é mais seguro do que confiar em tabelas antigas."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Ajax ao vivo?",
+      "body": "O painel de transmissões confirmadas só lista canal com fonte oficial. Hoje não há transmissão de jogos do Ajax confirmada para o Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "A Eredivisie, a copa holandesa e os torneios da UEFA têm contratos próprios, que mudam por edição e território. Em alguns casos a transmissão no Brasil fica só em streaming; em outros, nem há transmissão. Confira o comunicado oficial da detentora, a grade do dia e a necessidade de assinatura. Explicamos o processo em [onde assistir futebol](/onde-assistir/) e listamos emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Ajax",
+      "body": "O Ajax disputa tradicionalmente a [Eredivisie](/campeonatos/eredivisie/), a primeira divisão dos Países Baixos, e a KNVB Beker, copa nacional organizada pela federação holandesa (KNVB). Jogar a [UEFA Champions League](/campeonatos/champions-league/) ou outra competição europeia depende da classificação anterior; confira a edição vigente.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). Os Países Baixos adotam horário de verão europeu, então a diferença para o Brasil muda em alguns meses.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Ajax",
+      "body": "**De Klassieker** é o grande clássico holandês: Ajax contra [Feyenoord](/times/feyenoord/), Amsterdã contra Roterdã. Os jogos contra o [PSV Eindhoven](/times/psv/) completam o grupo de três clubes que historicamente domina o país.\n\nO Ajax também é conhecido pela formação de jogadores nas categorias de base, o que faz muitos torcedores brasileiros acompanharem o clube. Para datas, use o site oficial e a Eredivisie; para o dia, [jogos de hoje](/jogos-hoje/). Nossa metodologia está em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Ajax hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Sem confirmação, consulte o calendário oficial do Ajax ou o site da Eredivisie."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Ajax?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende do detentor dos direitos da competição naquela edição. Confirme pelo comunicado oficial e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar Ajax quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Ajax e o site da Eredivisie para escalações e resultados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do AFC Ajax",
+      "url": "https://www.ajax.nl/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Eredivisie",
+      "url": "https://eredivisie.nl/",
+      "supports": "calendário e horários oficiais da liga holandesa"
+    },
+    {
+      "label": "KNVB",
+      "url": "https://www.knvb.nl/",
+      "supports": "federação holandesa e copa nacional (KNVB Beker)"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

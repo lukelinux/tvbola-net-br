@@ -1,0 +1,89 @@
+{
+  "path": "/times/sport/",
+  "lead": "Para saber quando o Leão da Ilha joga, consulte o calendário do Sport Club do Recife e as tabelas da CBF e da Federação Pernambucana de Futebol. Quando a partida for confirmada, ela aparece na ficha desta página em horário de Brasília, com o canal se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sport Club do Recife"
+    },
+    {
+      "label": "Cidade",
+      "value": "Recife (PE)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1905"
+    },
+    {
+      "label": "Apelido",
+      "value": "Leão da Ilha"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Pernambucana de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Sport Recife?",
+      "body": "A ficha do próximo jogo, acima, é preenchida com partidas publicadas pelo organizador.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "- **Data e horário**: em horário de Brasília, que hoje coincide com o de Recife; sujeitos a remarcação.\n- **Adversário e rodada**: conforme a tabela oficial.\n- **Competição**: conferida na edição vigente.\n- **Mando**: o Sport costuma mandar jogos na Ilha do Retiro, estádio que dá origem ao apelido Leão da Ilha; o local é confirmado a cada partida."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Sport Recife ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra onde assistir o Sport Recife ao vivo quando há confirmação oficial do canal.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Estadual, torneio regional e competições nacionais costumam ter parceiros de transmissão diferentes, e esses acordos mudam por edição. Confirme o jogo na grade oficial da emissora ou do aplicativo, cruze com o comunicado do clube e verifique o seu tipo de acesso (aberto, TV paga, streaming ou pay-per-view). IPTV pirata é ilegal e expõe seus dados. O guia de [onde assistir futebol](/onde-assistir/) reúne as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Sport Recife",
+      "body": "O Sport costuma abrir a temporada no [Campeonato Pernambucano](/campeonatos/pernambucano/), organizado pela Federação Pernambucana de Futebol, e seguir pelo Campeonato Brasileiro, pela [Copa do Brasil](/campeonatos/copa-do-brasil/) e por competições regionais do Nordeste. A divisão nacional é definida pela campanha anterior; confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Sport Recife",
+      "body": "Recife tem uma das rivalidades mais concentradas do país. Contra o [Náutico](/times/nautico/), o Sport disputa o chamado Clássico dos Clássicos; contra o [Santa Cruz](/times/santa-cruz/), o Clássico das Multidões. Fora de Pernambuco, os confrontos com o [Bahia](/times/bahia/) e outros grandes do Nordeste ganham peso nas competições regionais.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Sport Recife hoje?",
+      "a": "Veja a ficha do topo: com partida confirmada, ela mostra data e horário de Brasília. Se indicar que não há jogo, consulte o site oficial do Sport e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Sport Recife?",
+      "a": "Depende da competição e dos direitos da edição vigente. O canal aparece aqui depois de conferido na programação oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Sport Recife quando não há transmissão confirmada?",
+      "a": "Use o site e as redes oficiais do Sport, as tabelas da CBF e da Federação Pernambucana e as rádios do Recife. Aplicativos oficiais de competição mostram o andamento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Sport Club do Recife",
+      "url": "https://sportrecife.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Pernambucana de Futebol",
+      "url": "https://www.fpf-pe.com.br/",
+      "supports": "organização do Campeonato Pernambucano e tabelas estaduais"
+    }
+  ]
+}

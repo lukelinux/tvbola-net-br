@@ -1,0 +1,93 @@
+{
+  "path": "/times/inter-milao/",
+  "lead": "O próximo jogo da Internazionale aparece na ficha acima quando a partida for oficial, com data, horário de Brasília, fonte e o canal no Brasil, se houver transmissão anunciada. Para ver o calendário completo, consulte o [site oficial da Inter](https://www.inter.it/) e a [Lega Serie A](https://www.legaseriea.it/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Football Club Internazionale Milano"
+    },
+    {
+      "label": "Cidade",
+      "value": "Milão, Lombardia (Itália)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1908"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Inter, Nerazzurri"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Serie A"
+    },
+    {
+      "label": "Clássicos",
+      "value": "Derby della Madonnina (Milan) e Derby d'Italia (Juventus)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Internazionale?",
+      "body": "A ficha é atualizada quando o clube ou o organizador confirma a próxima partida da Inter de Milão.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "A Inter nasceu em 1908 de uma cisão do Milan, e o nome Internazionale reflete a ideia de aceitar jogadores estrangeiros. Na ficha, você encontra data e hora em Brasília, adversário, competição, mando e fonte.\n\nMilão segue o horário da Europa Central, com horário de verão; o Brasil não muda o relógio. Por isso, a diferença entre as cidades varia ao longo do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Internazionale ao vivo?",
+      "body": "O painel de transmissões mostra o canal da Internazionale quando há confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos do futebol italiano e das competições europeias no Brasil podem ficar com empresas diferentes. Confira a grade oficial no dia, o tipo de acesso (aberto, pago ou streaming) e se o seu plano cobre a partida.\n\nA página de [canais de futebol](/canais/) ajuda a entender os tipos de acesso. Evite listas de IPTV pirata: são ilegais e inseguras."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Internazionale",
+      "body": "A Inter disputa tradicionalmente a [Serie A italiana](/campeonatos/serie-a-italiana/), organizada pela Lega Serie A, e a Copa da Itália. A participação na [UEFA Champions League](/campeonatos/champions-league/) depende da classificação e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no San Siro (Stadio Giuseppe Meazza), estádio que divide com o Milan.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Internazionale",
+      "body": "O Derby della Madonnina, contra o [Milan](/times/milan/), é o clássico da cidade. Como os dois dividem o estádio, o mando muda a cada jogo. O Derby d'Italia, contra a [Juventus](/times/juventus/), é o grande confronto nacional dos Nerazzurri.\n\nNo dia, veja os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Internazionale hoje?",
+      "a": "Veja a ficha no topo da página. Se houver partida confirmada para hoje, ela aparece com horário de Brasília. Se não, confira o calendário oficial da Inter ou da Serie A."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Internazionale?",
+      "a": "A transmissão no Brasil depende da competição e dos direitos vigentes. Com a confirmação oficial, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Internazionale quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e o app oficiais da Inter e as centrais da Lega Serie A e da UEFA, que publicam placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Inter",
+      "url": "https://www.inter.it/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário do campeonato italiano"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

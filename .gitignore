@@ -1,0 +1,30 @@
+# dependências e build
+node_modules/
+dist/
+.astro/
+
+# ambiente e credenciais
+.env
+.env.*
+!.env.example
+.dev.vars
+.wrangler/
+
+# documentação estratégica NUNCA entra no repositório (planilhas, briefs, backlinks, relatórios)
+*.xlsx
+*.xls
+*.pdf
+*.csv
+*.docx
+/docs-private/
+/reports/private/
+
+# sistema
+.DS_Store
+Thumbs.db
+*.log
+.vscode/*
+!.vscode/extensions.json
+
+# relatórios gerados localmente
+/reports/

@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/carioca/",
+  "lead": "A agenda do Campeonato Carioca no TVBola mostra as partidas confirmadas pela FERJ, sempre em horário de Brasília. Se ainda não houver comprovação de quem exibe o jogo, a indicação é “transmissão ainda não confirmada”. A Taça Guanabara costuma ser a fase principal do estadual e reúne os primeiros clássicos do ano.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação de Futebol do Estado do Rio de Janeiro (FERJ)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Rio de Janeiro)"
+    },
+    {
+      "label": "Fase tradicional",
+      "value": "Taça Guanabara"
+    },
+    {
+      "label": "Clássicos tradicionais",
+      "value": "Fla-Flu, Clássico dos Milhões, Clássico Vovô"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FERJ"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Carioca?",
+      "body": "O Carioca costuma abrir o calendário fluminense em janeiro, e a agenda acima mostra os jogos da Taça Guanabara e das fases seguintes conforme a FERJ os confirma. Cada item indica fase, mandante, visitante, estádio e horário de Brasília. Nos primeiros jogos, grandes clubes às vezes ainda estão em pré-temporada. Para outros jogos do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FERJ publica a tabela e define, rodada a rodada, estádios e horários. No Rio, a escolha do estádio para clássicos (Maracanã, Nilton Santos, São Januário ou outros) pode ser decidida perto da data e depende de acordos entre clubes e autoridades. Só marcamos o jogo como confirmado após a publicação oficial; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Carioca no Brasil?",
+      "body": "O painel acima fica vazio enquanto nenhum canal é comprovado. No estadual do Rio, a exibição costuma misturar TV aberta, canais fechados, pay-per-view e canais oficiais na internet, e houve mudanças frequentes de modelo nos últimos anos. Para entender cada meio, consulte [Band](/canais/band/), [SporTV](/canais/sportv/), [Premiere](/canais/premiere/) e [YouTube oficial](/canais/youtube-oficial/), que não comprovam direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se o clássico que você quer ver está na TV aberta da sua região ou só em pay-per-view, e se o canal oficial na internet tem restrição geográfica. Torcedores fora do Rio podem encontrar grade diferente. Clubes às vezes negociam direitos de forma individual no estadual. Sinais piratas são ilegais; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Carioca?",
+      "body": "O Campeonato Carioca é o estadual do Rio de Janeiro, organizado pela FERJ. Nas edições recentes, a Taça Guanabara funcionou como fase principal, em turno único, e os mais bem colocados avançaram para as semifinais e a final. O regulamento também previu outras disputas, como a Taça Rio e a definição do rebaixamento, com papel que muda de um ano para outro.\n\nOs clássicos entre Flamengo, Fluminense, Vasco e Botafogo concentram a atenção: Flamengo x Fluminense (Fla-Flu), Flamengo x Vasco (Clássico dos Milhões) e Botafogo x Fluminense (Clássico Vovô), entre outros. Datas, participantes e critérios de classificação devem ser conferidos no regulamento vigente.\n\n| Item | O que saber |\n|---|---|\n| Organizador | FERJ |\n| Fase principal (referência) | Taça Guanabara, em turno único (edições recentes) |\n| Decisão | Semifinais e final, conforme regulamento |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FERJ |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Carioca",
+      "body": "Durante a Taça Guanabara, o painel acima mostra a tabela de pontos; nas fases seguintes, o chaveamento das semifinais e da final. Como o Carioca costuma ter, ao mesmo tempo, briga pelas vagas na fase final e disputa contra o rebaixamento, confira no regulamento quais posições levam a cada caminho.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Carioca?",
+      "a": "Não há canal confirmado. O Carioca já mudou várias vezes de modelo de exibição, com clubes negociando direitos de forma separada em algumas edições. Por isso, confira o anúncio oficial da FERJ, dos clubes e a grade da emissora antes de cada rodada; a confirmação aparecerá no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Carioca?",
+      "a": "A FERJ publica tabela, regulamento e boletins no site oficial da federação. Durante a Taça Guanabara, observe a linha que leva às semifinais e a zona de rebaixamento. Para comparar com outros estaduais e torneios nacionais, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Carioca está em Brasília?",
+      "a": "Sim. O TVBola mostra os horários em Brasília, mesmo fuso do estado do Rio de Janeiro, então o horário exibido é o do estádio. Como a FERJ pode alterar horários e locais, confirme a tabela oficial perto da partida."
+    }
+  ],
+  "sources": []
+}

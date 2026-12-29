@@ -1,0 +1,336 @@
+{
+  "campeonatos": {
+    "premier-league": {
+      "src": "/images/campeonatos/logo-premier-league.webp",
+      "alt": "Logotipo da Premier League",
+      "width": 320,
+      "height": 135
+    },
+    "bundesliga": {
+      "src": "/images/campeonatos/logo-bundesliga.webp",
+      "alt": "Logotipo da Bundesliga",
+      "width": 320,
+      "height": 320
+    },
+    "sul-americana": {
+      "src": "/images/campeonatos/logo-sul-americana.webp",
+      "alt": "Logotipo da Copa Sul-Americana",
+      "width": 320,
+      "height": 254
+    },
+    "copa-do-nordeste": {
+      "src": "/images/campeonatos/logo-copa-do-nordeste.webp",
+      "alt": "Logotipo da Copa do Nordeste",
+      "width": 250,
+      "height": 320
+    },
+    "libertadores": {
+      "src": "/images/campeonatos/logo-libertadores.webp",
+      "alt": "Logotipo da Copa Libertadores",
+      "width": 320,
+      "height": 250
+    },
+    "champions-league": {
+      "src": "/images/campeonatos/logo-champions-league.webp",
+      "alt": "Logotipo da UEFA Champions League",
+      "width": 320,
+      "height": 304
+    },
+    "gaucho": {
+      "src": "/images/campeonatos/logo-gaucho.webp",
+      "alt": "Logotipo do Campeonato Gaúcho",
+      "width": 257,
+      "height": 320
+    },
+    "serie-a-italiana": {
+      "src": "/images/campeonatos/logo-serie-a-italiana.webp",
+      "alt": "Logotipo da Serie A italiana",
+      "width": 195,
+      "height": 320
+    },
+    "mls": {
+      "src": "/images/campeonatos/logo-mls.webp",
+      "alt": "Logotipo da Major League Soccer",
+      "width": 303,
+      "height": 320
+    },
+    "brasileirao-feminino": {
+      "src": "/images/campeonatos/logo-brasileirao-feminino.webp",
+      "alt": "Logotipo do Campeonato Brasileiro de Futebol Feminino",
+      "width": 320,
+      "height": 311
+    },
+    "brasileirao-serie-a": {
+      "src": "/images/campeonatos/logo-brasileirao-serie-a.webp",
+      "alt": "Logotipo do Campeonato Brasileiro Série A",
+      "width": 284,
+      "height": 320
+    },
+    "brasileirao-serie-b": {
+      "src": "/images/campeonatos/logo-brasileirao-serie-b.webp",
+      "alt": "Logotipo do Campeonato Brasileiro Série B",
+      "width": 246,
+      "height": 320
+    },
+    "brasileirao-serie-c": {
+      "src": "/images/campeonatos/logo-brasileirao-serie-c.webp",
+      "alt": "Logotipo do Campeonato Brasileiro Série C",
+      "width": 280,
+      "height": 320
+    },
+    "brasileirao-serie-d": {
+      "src": "/images/campeonatos/logo-brasileirao-serie-d.webp",
+      "alt": "Logotipo do Campeonato Brasileiro Série D",
+      "width": 278,
+      "height": 320
+    },
+    "copa-america": {
+      "src": "/images/campeonatos/logo-copa-america.webp",
+      "alt": "Logotipo da Copa América",
+      "width": 320,
+      "height": 62
+    },
+    "copa-do-brasil": {
+      "src": "/images/campeonatos/logo-copa-do-brasil.webp",
+      "alt": "Logotipo da Copa do Brasil",
+      "width": 274,
+      "height": 320
+    },
+    "copa-do-mundo": {
+      "src": "/images/campeonatos/logo-copa-do-mundo.webp",
+      "alt": "Logotipo da Copa do Mundo FIFA",
+      "width": 320,
+      "height": 29
+    },
+    "europa-league": {
+      "src": "/images/campeonatos/logo-europa-league.webp",
+      "alt": "Logotipo da UEFA Europa League",
+      "width": 219,
+      "height": 320
+    },
+    "la-liga": {
+      "src": "/images/campeonatos/logo-la-liga.webp",
+      "alt": "Logotipo da LaLiga",
+      "width": 320,
+      "height": 245
+    },
+    "liga-portugal": {
+      "src": "/images/campeonatos/logo-liga-portugal.webp",
+      "alt": "Logotipo da Liga Portugal",
+      "width": 240,
+      "height": 320
+    },
+    "ligue-1": {
+      "src": "/images/campeonatos/logo-ligue-1.webp",
+      "alt": "Logotipo da Ligue 1",
+      "width": 179,
+      "height": 320
+    },
+    "mundial-de-clubes": {
+      "src": "/images/campeonatos/logo-mundial-de-clubes.webp",
+      "alt": "Logotipo da Copa do Mundo de Clubes da FIFA",
+      "width": 320,
+      "height": 310
+    },
+    "selecao-brasileira": {
+      "src": "/images/campeonatos/logo-selecao-brasileira.webp",
+      "alt": "Escudo da Confederação Brasileira de Futebol (CBF)",
+      "width": 194,
+      "height": 320
+    },
+    "paranaense": {
+      "src": "/images/campeonatos/logo-paranaense.webp",
+      "alt": "Logotipo do Campeonato Paranaense",
+      "width": 275,
+      "height": 320
+    },
+    "baiano": {
+      "src": "/images/campeonatos/logo-baiano.webp",
+      "alt": "Logotipo do Campeonato Baiano",
+      "width": 187,
+      "height": 320
+    },
+    "carioca": {
+      "src": "/images/campeonatos/logo-carioca.webp",
+      "alt": "Logotipo do Campeonato Carioca",
+      "width": 233,
+      "height": 320
+    },
+    "cearense": {
+      "src": "/images/campeonatos/logo-cearense.webp",
+      "alt": "Logotipo do Campeonato Cearense",
+      "width": 164,
+      "height": 320
+    },
+    "eredivisie": {
+      "src": "/images/campeonatos/logo-eredivisie.webp",
+      "alt": "Logotipo da Eredivisie",
+      "width": 320,
+      "height": 187
+    },
+    "mineiro": {
+      "src": "/images/campeonatos/logo-mineiro.webp",
+      "alt": "Logotipo do Campeonato Mineiro",
+      "width": 259,
+      "height": 320
+    },
+    "paulistao": {
+      "src": "/images/campeonatos/logo-paulistao.webp",
+      "alt": "Logotipo do Campeonato Paulista",
+      "width": 137,
+      "height": 320
+    },
+    "pernambucano": {
+      "src": "/images/campeonatos/logo-pernambucano.webp",
+      "alt": "Logotipo do Campeonato Pernambucano",
+      "width": 319,
+      "height": 320
+    }
+  },
+  "canais": {
+    "sbt": {
+      "src": "/images/canais/logo-sbt.webp",
+      "alt": "Logotipo do SBT",
+      "width": 320,
+      "height": 320
+    },
+    "cazetv": {
+      "src": "/images/canais/logo-cazetv.webp",
+      "alt": "Logotipo da CazéTV",
+      "width": 320,
+      "height": 173
+    },
+    "globo": {
+      "src": "/images/canais/logo-globo.webp",
+      "alt": "Logotipo da TV Globo",
+      "width": 320,
+      "height": 74
+    },
+    "sportv": {
+      "src": "/images/canais/logo-sportv.webp",
+      "alt": "Logotipo do SporTV",
+      "width": 320,
+      "height": 85
+    },
+    "premiere": {
+      "src": "/images/canais/logo-premiere.webp",
+      "alt": "Logotipo do Premiere",
+      "width": 320,
+      "height": 51
+    },
+    "globoplay": {
+      "src": "/images/canais/logo-globoplay.webp",
+      "alt": "Logotipo do Globoplay",
+      "width": 320,
+      "height": 70
+    },
+    "record": {
+      "src": "/images/canais/logo-record.webp",
+      "alt": "Logotipo da Record",
+      "width": 250,
+      "height": 320
+    },
+    "prime-video": {
+      "src": "/images/canais/logo-prime-video.webp",
+      "alt": "Logotipo do Prime Video",
+      "width": 320,
+      "height": 101
+    },
+    "espn": {
+      "src": "/images/canais/logo-espn.webp",
+      "alt": "Logotipo da ESPN",
+      "width": 320,
+      "height": 79
+    },
+    "disney-plus": {
+      "src": "/images/canais/logo-disney-plus.webp",
+      "alt": "Logotipo do Disney+",
+      "width": 320,
+      "height": 175
+    },
+    "tnt-sports": {
+      "src": "/images/canais/logo-tnt-sports.webp",
+      "alt": "Logotipo da TNT Sports",
+      "width": 320,
+      "height": 100
+    },
+    "hbo-max": {
+      "src": "/images/canais/logo-hbo-max.webp",
+      "alt": "Logotipo da HBO Max",
+      "width": 320,
+      "height": 231
+    },
+    "paramount-plus": {
+      "src": "/images/canais/logo-paramount-plus.webp",
+      "alt": "Logotipo do Paramount+",
+      "width": 320,
+      "height": 199
+    },
+    "band": {
+      "src": "/images/canais/logo-band.webp",
+      "alt": "Logotipo da Band",
+      "width": 320,
+      "height": 188
+    },
+    "dazn": {
+      "src": "/images/canais/logo-dazn.webp",
+      "alt": "Logotipo da DAZN",
+      "width": 320,
+      "height": 320
+    },
+    "tv-brasil": {
+      "src": "/images/canais/logo-tv-brasil.webp",
+      "alt": "Logotipo da TV Brasil",
+      "width": 320,
+      "height": 87
+    },
+    "fifa-plus": {
+      "src": "/images/canais/logo-fifa-plus.webp",
+      "alt": "Logotipo da FIFA, responsável pelo FIFA+",
+      "width": 320,
+      "height": 105
+    },
+    "apple-tv": {
+      "src": "/images/canais/logo-apple-tv.webp",
+      "alt": "Logotipo da Apple TV",
+      "width": 320,
+      "height": 149
+    },
+    "tv-cultura": {
+      "src": "/images/canais/logo-tv-cultura.webp",
+      "alt": "Logotipo da TV Cultura",
+      "width": 320,
+      "height": 278
+    },
+    "redetv": {
+      "src": "/images/canais/logo-redetv.webp",
+      "alt": "Logotipo da RedeTV!",
+      "width": 320,
+      "height": 190
+    },
+    "ge-tv": {
+      "src": "/images/canais/logo-ge-tv.webp",
+      "alt": "Logotipo do ge",
+      "width": 320,
+      "height": 225
+    },
+    "youtube-oficial": {
+      "src": "/images/canais/logo-youtube-oficial.webp",
+      "alt": "Logotipo do YouTube",
+      "width": 320,
+      "height": 69
+    },
+    "uol": {
+      "src": "/images/canais/logo-uol.webp",
+      "alt": "Logotipo do UOL",
+      "width": 320,
+      "height": 116
+    },
+    "tve-bahia": {
+      "src": "/images/canais/logo-tve-bahia.webp",
+      "alt": "Logotipo da TVE Bahia",
+      "width": 320,
+      "height": 160
+    }
+  }
+}

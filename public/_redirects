@@ -1,0 +1,4 @@
+# Redirecionamentos históricos (mapa "URLs antigas"). Somente destinos equivalentes; sem cadeias.
+# Conteúdo antigo de entretenimento sem equivalente (chaves_chapolin.htm, cris.htm) não é redirecionado: responde 404.
+# HTTP→HTTPS e www→sem www são configurados na zona Cloudflare (Always Use HTTPS + Redirect Rule), não aqui.
+/canais/esportes/espn.htm  /canais/espn/  301

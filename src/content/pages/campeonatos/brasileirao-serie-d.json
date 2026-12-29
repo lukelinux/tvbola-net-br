@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/brasileirao-serie-d/",
+  "lead": "Os jogos do Brasileirão Série D aparecem no TVBola quando estão confirmados no calendário oficial da CBF, sempre em horário de Brasília. Se não houver confirmação de transmissão, a indicação é “transmissão ainda não confirmada”. Como a quarta divisão reúne muitos clubes e grupos regionais, esta página explica como encontrar o jogo certo e onde conferir a edição vigente.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional, com grupos regionalizados"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 4ª divisão"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Brasileirão Série D?",
+      "body": "Com dezenas de clubes e vários grupos jogando ao mesmo tempo, a lista acima pode ficar longa em dias de rodada. Procure pelo nome do clube ou pelo grupo indicado no item. Partidas do mata-mata só entram depois que os classificados são definidos. Se não houver jogo validado, a lista aparece vazia; para tudo o que acontece no dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CBF publica a tabela da fase de grupos já com os confrontos regionais e, depois, monta o chaveamento das fases eliminatórias conforme a campanha dos clubes. Como muitos participantes jogam em estádios municipais, mudanças de local e horário são comuns. Conferimos cada data no detalhamento oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Brasileirão Série D no Brasil?",
+      "body": "A quarta divisão raramente tem todos os jogos exibidos. O painel acima só mostra canal comprovado, e é provável que muitas partidas fiquem sem transmissão oficial. Quando há exibição, ela costuma aparecer em canais institucionais, emissoras públicas ou perfis oficiais dos clubes. Para entender esses meios, veja [CBF TV](/canais/cbf-tv/) e [TV Brasil](/canais/tv-brasil/).",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Para jogos da Série D, verifique três coisas: se o clube anunciou transmissão própria, se o canal oficial exige cadastro e se a exibição tem limite regional. Rádios locais também são uma alternativa tradicional para acompanhar o jogo. Links que prometem todos os jogos de graça costumam ser pirataria; consulte [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Brasileirão Série D?",
+      "body": "A Série D é a quarta divisão nacional e a porta de entrada do sistema da CBF. A vaga não vem só da temporada anterior: boa parte dos participantes se classifica pelos campeonatos estaduais ou por torneios indicados pelas federações. Por isso, o elenco de clubes muda bastante de um ano para o outro.\n\nNas edições recentes, o regulamento previu uma fase de grupos regionalizada, para reduzir deslocamentos, seguida de mata-mata em ida e volta. Os clubes que avançaram mais longe conquistaram acesso à Série C. Número de participantes, grupos, classificados e vagas de acesso são definidos a cada edição; confira no regulamento da CBF.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Profissional masculino, 4ª divisão nacional |\n| Como se classificar | Em geral, por estaduais e indicações das federações |\n| Formato de referência | Grupos regionais + mata-mata (edições recentes) |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Brasileirão Série D",
+      "body": "Na fase inicial, a Série D costuma ter várias tabelas em paralelo, uma por grupo regional, e depois um chaveamento de mata-mata. O painel acima mostra o grupo ou a fase em andamento. Para descobrir em qual grupo um clube está, a fonte primária é a tabela oficial da CBF, e a federação estadual ajuda a entender como o clube conquistou a vaga.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Brasileirão Série D?",
+      "a": "Não há canal confirmado. Na Série D, boa parte dos jogos pode não ter exibição, e as transmissões existentes costumam ser divulgadas perto da partida, por canais institucionais ou pelos clubes. Confira o anúncio oficial da rodada; se houver comprovação, ela aparecerá no painel desta página com a fonte."
+    },
+    {
+      "q": "Como consultar a tabela atual de Brasileirão Série D?",
+      "a": "O [site oficial da CBF](https://www.cbf.com.br/) mostra as tabelas de cada grupo regional e o chaveamento posterior. Descubra primeiro em qual grupo o clube está. A federação estadual ajuda a entender como ele conquistou a vaga. Para seguir um time em todas as competições, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Brasileirão Série D está em Brasília?",
+      "a": "Sim. O TVBola mostra todos os jogos em horário de Brasília. Na Série D isso é especialmente útil, porque há grupos com clubes de estados que seguem outro fuso, como Amazonas, Acre, Rondônia, Roraima e Mato Grosso. Confira sempre o horário no detalhamento oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/eredivisie/",
+  "lead": "O TVBola mostra os próximos jogos da Eredivisie depois que a liga neerlandesa confirma data e horário, convertidos para o horário de Brasília. Sem comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. Na liga dos Países Baixos, muitos jogos caem pela manhã no horário brasileiro.",
+  "facts": [
+    {
+      "label": "Responsável",
+      "value": "KNVB (Federação Neerlandesa), com a Eredivisie como entidade da liga"
+    },
+    {
+      "label": "País",
+      "value": "Países Baixos (Holanda)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "18 clubes, pontos corridos, 34 rodadas"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Eredivisie"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Eredivisie?",
+      "body": "A liga neerlandesa costuma reunir jogos na sexta à noite, no sábado e no domingo, incluindo partidas no início da tarde local, que caem cedo pela manhã em Brasília. A agenda acima traz rodada, mandante, visitante e estádio. Clubes como Ajax, PSV e Feyenoord costumam ter compromissos europeus, o que mexe nas datas. Para outros jogos, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "O calendário é publicado antes da temporada, e os horários definitivos são fixados por blocos de rodadas. A KNVB e as autoridades locais podem alterar partidas de risco, e De Klassieker costuma ter regras específicas para torcedores visitantes. A liga também prevê pausa de inverno curta. Confirmamos no site oficial da Eredivisie; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Eredivisie no Brasil?",
+      "body": "O painel acima fica vazio até haver prova de canal no Brasil. A Eredivisie tem cobertura internacional mais limitada que a das grandes ligas, e no Brasil costuma aparecer em pacotes de TV fechada e streaming, com seleção de jogos. Para entender o que verificar, veja [ESPN](/canais/espn/) e [Disney+](/canais/disney-plus/), páginas que não confirmam direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Como nem todo jogo da rodada costuma ser exibido no Brasil, confirme na grade se a partida do clube que você acompanha está prevista e se ela está na TV fechada ou só no streaming. Jogos cedo pela manhã às vezes ficam apenas na plataforma digital. Evite sinais piratas; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Eredivisie?",
+      "body": "A Eredivisie é a primeira divisão do futebol dos Países Baixos, sob responsabilidade da KNVB, a federação neerlandesa, com a própria Eredivisie como entidade organizadora da liga. Tem 18 clubes em pontos corridos, turno e returno, 34 rodadas. Nas temporadas recentes, houve rebaixamento direto dos últimos colocados e playoff de permanência para a posição logo acima, contra clubes da segunda divisão.\n\nO De Klassieker, entre Ajax e Feyenoord, é o clássico mais famoso do país, e o PSV completa o trio de clubes mais tradicionais. A liga é conhecida por revelar jogadores jovens, inclusive brasileiros, que depois seguem para ligas maiores.\n\n| Item | O que saber |\n|---|---|\n| Responsável | KNVB / Eredivisie |\n| Formato | 18 clubes, pontos corridos, 34 rodadas |\n| Rebaixamento | Direto e por playoffs (temporadas recentes) |\n| Clássico | De Klassieker (Ajax x Feyenoord) |\n| Temporada vigente | Confirmar no site oficial da Eredivisie |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Eredivisie",
+      "body": "O painel acima mostra a classificação da Eredivisie com data de atualização. Na Eredivisie, o saldo de gols costuma ser critério relevante de desempate, e as posições logo abaixo do topo podem levar a playoffs por vagas europeias em algumas temporadas. Confira essas regras no regulamento vigente.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Eredivisie?",
+      "a": "O TVBola ainda não confirmou canal. A liga neerlandesa costuma ser licenciada no Brasil em pacotes com outras competições, com exibição parcial das rodadas em TV fechada e streaming. Consulte a grade do serviço e o anúncio oficial; quando houver prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Eredivisie?",
+      "a": "A classificação e o calendário estão no [site oficial da Eredivisie](https://eredivisie.nl/). O saldo de gols costuma pesar no desempate, e posições logo abaixo do topo podem levar a playoffs em algumas temporadas. Para clubes neerlandeses, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Eredivisie está em Brasília?",
+      "a": "Sim. Convertemos para Brasília. Os Países Baixos usam a hora da Europa Central, com quatro horas de diferença no inverno europeu e cinco no verão europeu. Jogos de domingo às 12h15 locais começam às 8h15 ou às 7h15 em Brasília, cedo para quem quer ver ao vivo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Eredivisie",
+      "url": "https://eredivisie.nl/",
+      "supports": "calendário e tabela da Eredivisie"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

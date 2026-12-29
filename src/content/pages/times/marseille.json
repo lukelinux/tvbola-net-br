@@ -1,0 +1,93 @@
+{
+  "path": "/times/marseille/",
+  "lead": "A ficha acima mostra o próximo jogo do Olympique de Marseille com data, horário de Brasília e fonte assim que houver confirmação, e o canal no Brasil quando a transmissão for anunciada. Para conferir antes, use o [site oficial do OM](https://www.om.fr/) e a [Ligue 1](https://ligue1.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Olympique de Marseille"
+    },
+    {
+      "label": "Cidade",
+      "value": "Marselha, França"
+    },
+    {
+      "label": "Fundação",
+      "value": "1899"
+    },
+    {
+      "label": "Apelidos",
+      "value": "OM, Phocéens"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Ligue 1"
+    },
+    {
+      "label": "Clássico nacional",
+      "value": "Le Classique (Paris Saint-Germain)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Olympique de Marseille?",
+      "body": "O OM entra na ficha acima quando a partida tem confirmação oficial. Datas e horários podem mudar depois da tabela inicial, então confira de novo perto do jogo.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O apelido Phocéens remete à fundação de Marselha por gregos da Foceia, na Antiguidade. Na ficha, você verá data e hora em Brasília, adversário, competição, mando e fonte.\n\nMarselha segue o mesmo fuso de Paris, com horário de verão europeu. Como o Brasil não muda o relógio, a diferença para Brasília varia em parte do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Olympique de Marseille ao vivo?",
+      "body": "O painel de transmissões mostra o canal do Olympique de Marseille quando há confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos do futebol francês no Brasil são definidos por competição e podem mudar a cada temporada. Antes da partida, confira a grade oficial do canal ou do app, o tipo de acesso e se o seu plano inclui o jogo.\n\nO guia [onde assistir futebol](/onde-assistir/) explica cada passo. Evite listas de IPTV pirata: são ilegais e inseguras."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Olympique de Marseille",
+      "body": "O OM disputa tradicionalmente a [Ligue 1](/campeonatos/ligue-1/), organizada pela LFP, e a Copa da França, da federação francesa. Torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação; confirme no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Stade Vélodrome, à beira do Mediterrâneo.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Olympique de Marseille",
+      "body": "Le Classique, contra o [Paris Saint-Germain](/times/psg/), é o jogo mais esperado pela torcida marselhesa. O confronto com o [Lyon](/times/lyon/), conhecido na França como Olympico, também é tradicional.\n\nNo dia, consulte os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Olympique de Marseille hoje?",
+      "a": "Confira a ficha no topo da página. Se ela não mostrar jogo para hoje, consulte o calendário oficial do Olympique de Marseille ou da Ligue 1."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Olympique de Marseille?",
+      "a": "A transmissão no Brasil depende da competição e dos direitos vigentes. Liga, copa e torneios da UEFA podem estar em serviços diferentes. O painel de transmissões mostra o canal quando houver confirmação oficial."
+    },
+    {
+      "q": "Como acompanhar Olympique de Marseille quando não há transmissão confirmada?",
+      "a": "Use o site e as redes oficiais do OM e as centrais da Ligue 1 e da UEFA, que publicam placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Olympique de Marseille",
+      "url": "https://www.om.fr/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Ligue 1",
+      "url": "https://ligue1.com/",
+      "supports": "calendário do campeonato francês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

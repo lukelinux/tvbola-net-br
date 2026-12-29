@@ -1,0 +1,43 @@
+---
+import { outgoingLinks, getRoute, capitalize } from '../utils/routes';
+
+/**
+ * Bloco de links internos planejados (aba Internal Links). Renderiza todas as arestas da página,
+ * exceto breadcrumb (já na trilha), cards de diretório (já nos diretórios) e nota de metodologia
+ * (já nas fontes). Relações "candidatas" são rotuladas como checagem, nunca como fato.
+ */
+interface Props { path: string; exclude?: string[] }
+const { path, exclude = [] } = Astro.props;
+const skip = new Set(['Breadcrumb', 'Card de diretório', 'Nota de metodologia', 'Rodapé institucional']);
+const links = outgoingLinks(path).filter((l) => !skip.has(l.placement) && !exclude.includes(l.to));
+
+const groups = [
+  { id: 'times', label: 'Times relacionados', test: (to: string) => to.startsWith('/times/') && to !== '/times/' },
+  { id: 'campeonatos', label: 'Campeonatos para consultar', note: 'A participação depende da edição vigente; confira o regulamento oficial.', test: (to: string) => to.startsWith('/campeonatos/') && to !== '/campeonatos/' },
+  { id: 'canais', label: 'Canais e plataformas para checagem', note: 'Lista de consulta: não indica que o canal detém direitos ou exibe estes jogos.', test: (to: string) => to.startsWith('/canais/') && to !== '/canais/' },
+  { id: 'apostas', label: 'Informação regulatória e proteção do consumidor', test: (to: string) => to.startsWith('/apostas/') },
+  { id: 'guias', label: 'Guias do TVBola', test: () => true },
+];
+const used = new Set<string>();
+const grouped = groups
+  .map((g) => {
+    const items = links.filter((l) => !used.has(l.to) && g.test(l.to));
+    items.forEach((l) => used.add(l.to));
+    return { ...g, items };
+  })
+  .filter((g) => g.items.length);
+---
+{grouped.length > 0 && (
+  <nav class="related" aria-label="Páginas relacionadas">
+    <p class="panel-title">Páginas relacionadas</p>
+    {grouped.map((g) => (
+      <div class="related-group">
+        <p class="group-title">{g.label}</p>
+        {g.note && <p class="pending">{g.note}</p>}
+        <ul class="chip-list">
+          {g.items.map((l) => <li><a href={l.to} title={getRoute(l.to).h1}>{capitalize(l.anchor)}</a></li>)}
+        </ul>
+      </div>
+    ))}
+  </nav>
+)}

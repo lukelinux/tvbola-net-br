@@ -1,0 +1,69 @@
+{
+  "path": "/onde-assistir/",
+  "lead": "Para assistir futebol ao vivo legalmente, encontre a partida na agenda, identifique quem detém os direitos daquela competição e confira a grade oficial da emissora ou plataforma. O meio pode ser TV aberta, TV por assinatura, pay-per-view, streaming ou canal digital oficial, e cada um tem exigências próprias de plano, região e login.",
+  "facts": [
+    {
+      "label": "Modalidades legais",
+      "value": "TV aberta, TV por assinatura, pay-per-view, streaming e canais digitais oficiais"
+    },
+    {
+      "label": "Quem define o canal",
+      "value": "Organizador da competição e detentores dos direitos de cada edição"
+    },
+    {
+      "label": "Horários no TVBola",
+      "value": "Horário de Brasília (America/Sao_Paulo)"
+    },
+    {
+      "label": "Onde confirmar",
+      "value": "Grade oficial da emissora, site do organizador ou app da plataforma"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Onde assistir futebol ao vivo legalmente?",
+      "body": "Nos meios autorizados pelo detentor dos direitos da partida. No Brasil, uma mesma competição pode estar dividida entre TV aberta, canal pago, pay-per-view e streaming, e essa divisão muda por temporada, fase e até por jogo. Por isso não existe resposta fixa do tipo \"o campeonato X passa sempre no canal Y\".\n\nO caminho seguro é partir da partida: abra a [agenda de jogos de hoje](/jogos-hoje/), veja o canal confirmado (quando houver) e siga para a fonte oficial. Se você acompanha um clube ou torneio, as páginas de [times de futebol](/times/) e [campeonatos de futebol](/campeonatos/) indicam organizador e onde conferir a transmissão.\n\nFique longe de sinais não oficiais, sites espelho e IPTV pirata: além de ilegais, costumam expor seus dados, cartões e aparelhos a golpes e malware.",
+      "subsections": [
+        {
+          "heading": "Dados confirmados e última atualização",
+          "body": "Na agenda do TVBola, um canal só aparece associado a um jogo quando há fonte oficial: grade da emissora, comunicado do organizador ou anúncio do detentor dos direitos. Cada registro informa a fonte e o momento da última checagem. Quando não há confirmação, a agenda informa isso, e você deve consultar a fonte oficial perto do horário. O método completo está em [Fontes e metodologia](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Qual a diferença entre TV aberta, TV paga e streaming?",
+      "body": "A diferença está no tipo de acesso e no que você precisa ter para ver o jogo:\n\n| Modalidade | Como acessar | Exigência típica | O que verificar |\n|---|---|---|---|\n| TV aberta | Antena digital, parabólica ou operadora | Nenhum plano para o sinal pela antena | Se a emissora da sua região exibe aquele jogo |\n| TV por assinatura | Operadora de cabo, satélite ou fibra; app com login | Pacote que inclua o canal | Se o canal está no seu pacote e em qual feed o jogo passa |\n| Pay-per-view | Operadora ou plataforma digital do pacote | Contratação específica do pacote | Se o jogo entra no pacote e se há bloqueio regional |\n| Streaming | App ou site oficial | Conta e assinatura; eventos podem ter regra própria | Se o seu plano cobre o evento e o território da conta |\n| Canal digital oficial | Perfis verificados em plataformas de vídeo | Varia por transmissão (conta, idade, país, membros) | Se o perfil é oficial e se há restrição de país |\n\nUma partida pode estar em mais de uma modalidade ao mesmo tempo, por exemplo na TV aberta para uma região e no pay-per-view para as demais.",
+      "subsections": [
+        {
+          "heading": "Como navegar para a fonte oficial",
+          "body": "Prefira chegar ao canal a partir de quem tem autoridade sobre a informação: o site do organizador, o site do clube ou a página oficial da emissora. Em plataformas de vídeo, confira o selo de verificação. Evite links recebidos por mensagem e resultados de busca com nomes parecidos. O diretório de [canais de futebol](/canais/) reúne, para cada emissora e plataforma, o tipo de acesso e o que conferir."
+        }
+      ]
+    },
+    {
+      "heading": "Como confirmar o canal de um jogo?",
+      "body": "Siga este passo a passo:\n\n1. **Localize a partida** na [agenda de jogos de hoje](/jogos-hoje/) e confira data, horário de Brasília e competição.\n2. **Identifique o organizador** da competição (federação, confederação ou liga) e procure o comunicado de transmissão da rodada.\n3. **Abra a grade oficial** da emissora ou a página do evento na plataforma indicada.\n4. **Confira seu acesso**: plano, pacote, login da operadora e região.\n5. **Revise perto do horário**, porque trocas de canal e de horário acontecem.\n\nSe as fontes divergirem, vale a publicação mais recente do detentor dos direitos.",
+      "subsections": []
+    },
+    {
+      "heading": "Por que a transmissão pode variar por região?",
+      "body": "Porque os direitos são vendidos por território e por mídia. Na TV aberta, redes nacionais trabalham com afiliadas, que podem exibir jogos diferentes em cada estado, em geral priorizando os clubes locais. No pay-per-view, uma partida pode ficar bloqueada na praça onde passa no sinal aberto. Em streaming e canais digitais, a restrição costuma ser por país: quem está no exterior pode encontrar o conteúdo indisponível. Confira sempre a grade da emissora que cobre a sua cidade.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como ver futebol pela internet de forma oficial?",
+      "a": "Use apenas apps e sites oficiais de emissoras, plataformas de streaming ou perfis verificados de clubes, federações e canais com direitos. Confirme na fonte oficial se a partida está disponível para o seu plano e para o Brasil. Baixe os apps pela loja oficial do seu aparelho, e não por links de terceiros."
+    },
+    {
+      "q": "O canal pode mudar?",
+      "a": "Sim. Direitos mudam entre temporadas e fases, e emissoras podem trocar o jogo exibido ou o horário até o dia da partida. Por isso o TVBola registra a fonte e a data de cada confirmação. Revise a grade oficial perto do horário."
+    },
+    {
+      "q": "É sempre gratuito?",
+      "a": "Não. O sinal da TV aberta é recebido sem custo com antena, mas o jogo exibido varia por região. TV por assinatura, pay-per-view e streaming exigem contratação, e canais digitais podem ter restrições por transmissão. Confira as condições na fonte oficial."
+    }
+  ],
+  "sources": []
+}

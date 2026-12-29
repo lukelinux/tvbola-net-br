@@ -1,0 +1,83 @@
+{
+  "path": "/times/avai/",
+  "lead": "Se o Avaí tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela informar que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário oficial está nos canais do clube de Florianópolis, na Federação Catarinense de Futebol (FCF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Avaí Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Florianópolis (SC)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1923"
+    },
+    {
+      "label": "Apelido",
+      "value": "Leão da Ilha"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Catarinense de Futebol (FCF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "clássico da capital, contra o Figueirense"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Avaí?",
+      "body": "A ficha do topo só mostra um jogo quando a tabela oficial já o publicou com data e horário. Sem isso, aparece o aviso de jogo não confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na ficha preenchida, o leitor encontra a data, o horário de Brasília (igual ao de Florianópolis), o adversário, a competição e o mando, ou seja, se o Leão da Ilha joga em casa ou fora. A fonte da informação aparece junto.\n\nEm semanas com clássico contra o Figueirense, horário e local podem ser ajustados pelo organizador por questões de segurança. Para todas as partidas da data, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Avaí ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só mostra um canal com confirmação oficial para aquela partida. Painel vazio significa que essa confirmação ainda não foi publicada.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos variam por competição. O Campeonato Catarinense tem contrato próprio, e no Brasileiro cada série tem acordos diferentes; em séries inferiores, a exibição costuma ser mais dividida entre streaming, canal pago e jogos sem transmissão.\n\nAntes do jogo, confira o anúncio oficial do Avaí ou do detentor dos direitos, a grade oficial da emissora ou plataforma e o tipo de acesso exigido. O guia de [onde assistir futebol](/onde-assistir/) explica as diferenças entre TV aberta, canal pago e streaming. IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Avaí",
+      "body": "A temporada costuma começar com o Campeonato Catarinense, organizado pela FCF, e seguir com o Campeonato Brasileiro na série definida pela edição anterior. Como o Avaí já disputou diferentes divisões, confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) ou na tabela da CBF.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende de vaga obtida por estadual, ranking ou outros critérios da edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Avaí",
+      "body": "O principal clássico do Avaí é contra o [Figueirense](/times/figueirense/), rival de Florianópolis. No estadual, os jogos contra a [Chapecoense](/times/chapecoense/) também costumam ter peso na disputa pelo título catarinense, conforme a edição.\n\nAs cores são o azul e o branco. O Avaí costuma mandar jogos no Estádio da Ressacada, no sul da Ilha de Santa Catarina, mas confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Avaí hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela foi confirmada por fonte oficial. Se a ficha indicar que não há jogo confirmado, não há partida do Avaí anunciada para hoje; os canais oficiais do clube trazem mudanças de última hora."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Avaí?",
+      "a": "Depende do anúncio oficial do clube ou do detentor dos direitos daquela competição. Quando ele sai, o painel de transmissões confirmadas mostra o canal e a fonte."
+    },
+    {
+      "q": "Como acompanhar Avaí quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Avaí para escalação e atualizações, confirme data e local na tabela da FCF ou da CBF e procure narração em rádios de Florianópolis com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

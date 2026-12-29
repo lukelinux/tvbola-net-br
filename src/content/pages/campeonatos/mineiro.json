@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/mineiro/",
+  "lead": "O TVBola mostra os próximos jogos do Campeonato Mineiro quando eles estão confirmados na tabela oficial da Federação Mineira de Futebol, em horário de Brasília. Sem canal comprovado para a partida, a indicação é “transmissão ainda não confirmada”. A elite estadual é o Módulo I, com tabela e regulamento publicados pela FMF a cada edição.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Mineira de Futebol (FMF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Minas Gerais)"
+    },
+    {
+      "label": "Divisão principal",
+      "value": "Módulo I"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Atlético x Cruzeiro"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FMF"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Mineiro?",
+      "body": "A lista acima mostra os jogos do Módulo I confirmados pela Federação Mineira. O campeonato costuma ocupar de janeiro a março ou abril, com clubes de Belo Horizonte e de cidades do interior como mandantes. Cada item mostra fase, mandante, visitante, cidade e horário de Brasília. Para todas as partidas do dia, inclusive de outros estados, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FMF divulga a tabela da primeira fase com antecedência e confirma horários e estádios por rodada. O clássico entre Atlético e Cruzeiro depende de definição de mando, estádio e divisão de torcidas, o que pode atrasar o anúncio do horário. Só tratamos a data como confirmada depois da publicação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Mineiro no Brasil?",
+      "body": "Enquanto nenhum canal for comprovado, o painel acima fica vazio. O estadual mineiro costuma ter jogos na TV aberta regional, em pay-per-view e em canais oficiais na internet. Para entender o que cada meio exige, consulte [TV Globo](/canais/globo/), [Premiere](/canais/premiere/) e [YouTube oficial](/canais/youtube-oficial/), lembrando que essas páginas não confirmam direitos sobre a edição atual.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "A exibição aberta de estaduais costuma ser regional: um jogo transmitido em Minas pode não aparecer na grade de outro estado. Verifique a programação da afiliada da sua cidade e se o pay-per-view inclui o campeonato mineiro no seu plano. Fora do país, aplicativos costumam bloquear o sinal. Evite IPTV pirata, que é ilegal; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Mineiro?",
+      "body": "O Campeonato Mineiro é organizado pela FMF. A divisão principal é o Módulo I, e abaixo dele ficam o Módulo II e outras divisões. Nas edições recentes, o Módulo I teve uma primeira fase de classificação seguida de semifinais e final, com rebaixamento para a divisão inferior.\n\nO clássico entre Atlético e Cruzeiro costuma concentrar a atenção, e o América é presença tradicional na elite estadual. Clubes do interior completam o campeonato e disputam vagas em torneios nacionais. Número de clubes, formato dos grupos, critérios e datas valem apenas para a edição descrita no regulamento oficial.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Mineira de Futebol (FMF) |\n| Divisão principal | Módulo I |\n| Formato de referência | Primeira fase + semifinais e final (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FMF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Mineiro",
+      "body": "O painel acima mostra a tabela da primeira fase e, em seguida, o chaveamento das semifinais e da final, sempre com data de atualização. Se a edição usar grupos, a vaga na fase final é decidida pela posição dentro do grupo. Confirme os critérios no regulamento da FMF.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Mineiro?",
+      "a": "Ainda não há canal confirmado. No Mineiro, a cobertura costuma ser regional na TV aberta, com parte dos jogos em pay-per-view e em canais oficiais na internet. Confira o anúncio da federação e a grade da emissora de Minas; quando houver prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Mineiro?",
+      "a": "A tabela e o regulamento do Módulo I estão no site oficial da Federação Mineira de Futebol. Em edições com grupos, a vaga na semifinal depende da posição no grupo. Para acompanhar Atlético, Cruzeiro, América ou outro clube, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Mineiro está em Brasília?",
+      "a": "Sim. Os horários no TVBola estão em Brasília, o mesmo fuso de Minas Gerais, então o horário exibido coincide com o do estádio. Confira na tabela oficial da FMF se houve mudança de data ou horário perto do jogo."
+    }
+  ],
+  "sources": []
+}

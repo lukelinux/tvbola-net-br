@@ -1,0 +1,89 @@
+{
+  "path": "/times/cruzeiro/",
+  "lead": "Até agora, o próximo jogo do Cruzeiro não foi confirmado em fonte oficial: data, horário e canal seguem em aberto. A ficha desta página permanece vazia até a publicação pelo clube, pela CBF ou pela Federação Mineira. Para saber quando a Raposa joga, o calendário oficial do clube é o ponto de partida.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Cruzeiro Esporte Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Belo Horizonte (MG)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1921, como Palestra Itália"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Raposa, Cabuloso"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Mineira de Futebol (FMF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Cruzeiro?",
+      "body": "A ficha do próximo jogo, acima, só é preenchida com partidas publicadas pelo organizador. Se ela indica que não há jogo confirmado, ainda não temos fonte oficial para citar. Isso evita que você se programe por um horário que depois muda.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida for confirmada, a ficha mostrará data e horário de Brasília, adversário, competição, rodada e mando. Como mandante, o Cruzeiro costuma jogar no Mineirão, na Pampulha, mas o estádio é confirmado em cada partida. Remarcações por causa da TV ou da segurança são comuns; confira de novo perto do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Cruzeiro ao vivo?",
+      "body": "Para assistir o Cruzeiro ao vivo de forma legal, consulte o painel de transmissões confirmadas acima. Ele só lista emissora ou plataforma com confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel estiver vazio:\n\n1. procure a partida na grade oficial da emissora ou no aplicativo do serviço;\n2. confira o anúncio do clube ou do organizador;\n3. verifique se o seu plano inclui a exibição (aberto, TV paga, streaming ou pay-per-view).\n\nOs direitos mudam por competição, fase e região. IPTV pirata é ilegal e inseguro. Veja o guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Cruzeiro",
+      "body": "O Cruzeiro costuma disputar o [Campeonato Mineiro](/campeonatos/mineiro/), organizado pela FMF, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional muda conforme a campanha anterior; por isso confira tanto a página do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quanto a da [Série B](/campeonatos/brasileirao-serie-b/). Participações continentais dependem de classificação e são conferidas na edição vigente.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Cruzeiro",
+      "body": "O **clássico mineiro** contra o [Atlético-MG](/times/atletico-mg/) é o jogo mais esperado do ano para a torcida da Raposa. O Cruzeiro também enfrenta o [América-MG](/times/america-mg/) em duelos tradicionais da capital. Assim como o Palmeiras, o clube nasceu como Palestra Itália, fundado pela comunidade italiana de Belo Horizonte, e mudou de nome na década de 1940. Para acompanhar a rodada, use a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Cruzeiro hoje?",
+      "a": "Se houver, a partida aparece na ficha do topo com horário de Brasília. Quando a ficha indicar que não há jogo confirmado, consulte o site oficial do Cruzeiro e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Cruzeiro?",
+      "a": "Só é possível responder com a confirmação da edição vigente. O canal entra na ficha depois de aparecer na programação oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Cruzeiro quando não há transmissão confirmada?",
+      "a": "Use os perfis oficiais do Cruzeiro, as tabelas da CBF e da FMF e a cobertura das rádios mineiras. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Cruzeiro Esporte Clube",
+      "url": "https://www.cruzeiro.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Mineira de Futebol (FMF)",
+      "url": "https://www.fmf.com.br/",
+      "supports": "organização do Campeonato Mineiro e tabelas estaduais"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+---
+/**
+ * Carrossel de partidas (uma por vez) com escudos dos times.
+ * Sem JS funciona como faixa com rolagem horizontal (scroll-snap); com JS ganha setas, pontos e troca automática.
+ */
+import type { Fixture } from '../types';
+import EmptyState from './EmptyState.astro';
+import { teamLabel, competitionLabel, channelLabel, formatTime, formatDate, STATUS_LABEL, brtDateKey, BUILD_TIME, matchPath } from '../utils/fixtures';
+import { teamCrest } from '../utils/crests';
+import { initials } from '../utils/text';
+
+interface Props { fixtures: Fixture[]; title: string; emptyTitle: string }
+const { fixtures, title, emptyTitle } = Astro.props;
+const today = brtDateKey(BUILD_TIME);
+
+const side = (ref: string, logo?: string) => {
+  const label = teamLabel(ref);
+  const crest = teamCrest(ref, label.name, logo);
+  return { ...label, crest, initials: initials(label.name) };
+};
+const slides = fixtures.map((f) => ({
+  f,
+  home: side(f.home, f.homeLogo),
+  away: side(f.away, f.awayLogo),
+  comp: competitionLabel(f.competition),
+  tv: f.broadcasts.map((b) => channelLabel(b.channel, b.name)),
+  confirmedTv: f.broadcasts.some((b) => b.confirmed),
+  day: brtDateKey(f.kickoff) === today ? 'Hoje' : formatDate(f.kickoff),
+}));
+---
+<div class="mc" data-carousel aria-roledescription="carrossel" aria-label={title}>
+  <div class="mc-head">
+    <p class="panel-title">{title}</p>
+    {slides.length > 1 && (
+      <div class="mc-nav" data-nav hidden>
+        <button type="button" class="mc-btn" data-prev aria-label="Partida anterior">‹</button>
+        <span class="mc-count" data-count aria-live="polite">1 / {slides.length}</span>
+        <button type="button" class="mc-btn" data-next aria-label="Próxima partida">›</button>
+      </div>
+    )}
+  </div>
+  {slides.length === 0 ? (
+    <EmptyState title={emptyTitle}>Enquanto a agenda não é atualizada, consulte o calendário do organizador e a grade oficial da emissora.</EmptyState>
+  ) : (
+    <div class="mc-track" data-track>
+      {slides.map((s, i) => (
+        <div class="mc-slide" role="group" aria-roledescription="slide" aria-label={`${i + 1} de ${slides.length}: ${s.home.name} x ${s.away.name}`}>
+          <p class="mc-comp">
+            {s.comp.href ? <a href={s.comp.href}>{s.comp.name}</a> : s.comp.name}{s.f.round && ` · ${s.f.round}`}
+          </p>
+          <div class="mc-match">
+            {[s.home, s.away].map((t, k) => (
+              <>
+                {k === 1 && (
+                  <div class="mc-center">
+                    <span class="mc-day">{s.day}</span>
+                    <time class="mc-time" datetime={s.f.kickoff}>{formatTime(s.f.kickoff)}</time>
+                    <span class={`status status-${s.f.status}`}>{STATUS_LABEL[s.f.status]}</span>
+                  </div>
+                )}
+                <div class="mc-team">
+                  {t.crest
+                    ? <img src={t.crest.src} width="72" height="72" alt="" loading={i === 0 ? 'eager' : 'lazy'} decoding="async" />
+                    : <span class="mc-badge" aria-hidden="true">{t.initials}</span>}
+                  {t.href ? <a href={t.href} class="mc-name">{t.name}</a> : <span class="mc-name">{t.name}</span>}
+                </div>
+              </>
+            ))}
+          </div>
+          {s.f.venue && <p class="mc-venue">{s.f.venue} · horário de Brasília</p>}
+          {s.tv.length > 0 && (
+            <p class="mc-tv">
+              {s.confirmedTv ? 'Transmissão: ' : 'Canais com direitos da competição: '}
+              {s.tv.map((ch, n) => <>{n > 0 && ', '}{ch.href ? <a href={ch.href}>{ch.name}</a> : ch.name}</>)}
+            </p>
+          )}
+          <p class="mc-src"><a href={matchPath(s.f)}>Ficha do jogo, escalações e onde assistir</a></p>
+        </div>
+      ))}
+    </div>
+  )}
+  {slides.length > 1 && (
+    <div class="mc-dots" data-dots hidden>
+      {slides.map((s, i) => <button type="button" class="mc-dot" data-dot={i} aria-label={`Ir para ${s.home.name} x ${s.away.name}`} aria-current={i === 0 ? 'true' : undefined} />)}
+    </div>
+  )}
+</div>
+
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll<HTMLElement>('[data-carousel]').forEach((root) => {
+    const track = root.querySelector<HTMLElement>('[data-track]');
+    if (!track) return;
+    const slides = Array.from(track.children) as HTMLElement[];
+    if (slides.length < 2) return;
+    const dots = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dot]'));
+    const count = root.querySelector<HTMLElement>('[data-count]');
+    root.querySelector<HTMLElement>('[data-nav]')?.removeAttribute('hidden');
+    root.querySelector<HTMLElement>('[data-dots]')?.removeAttribute('hidden');
+    let index = 0;
+    let timer: number | undefined;
+
+    const go = (i: number, focus = false) => {
+      index = (i + slides.length) % slides.length;
+      track.scrollTo({ left: slides[index].offsetLeft - track.offsetLeft, behavior: reduce ? 'auto' : 'smooth' });
+      dots.forEach((d, n) => (n === index ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+      if (count) count.textContent = `${index + 1} / ${slides.length}`;
+      if (focus) slides[index].querySelector<HTMLElement>('a')?.focus({ preventScroll: true });
+    };
+    const stop = () => window.clearInterval(timer);
+    const start = () => { stop(); if (!reduce) timer = window.setInterval(() => go(index + 1), 6000); };
+
+    root.querySelector('[data-prev]')?.addEventListener('click', () => { go(index - 1); start(); });
+    root.querySelector('[data-next]')?.addEventListener('click', () => { go(index + 1); start(); });
+    dots.forEach((d, n) => d.addEventListener('click', () => { go(n); start(); }));
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { go(index + 1); start(); }
+      if (e.key === 'ArrowLeft') { go(index - 1); start(); }
+    });
+    // Arraste/rolagem manual: sincroniza o índice com o slide visível.
+    let raf = 0;
+    track.addEventListener('scroll', () => {
+      cancelAnimationFrame(raf);
+      raf = requestAnimationFrame(() => {
+        const i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i !== index && i >= 0 && i < slides.length) {
+          index = i;
+          dots.forEach((d, n) => (n === index ? d.setAttribute('aria-current', 'true') : d.removeAttribute('aria-current')));
+          if (count) count.textContent = `${index + 1} / ${slides.length}`;
+        }
+      });
+    }, { passive: true });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+    start();
+  });
+</script>

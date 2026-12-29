@@ -1,0 +1,93 @@
+{
+  "path": "/times/bayern/",
+  "lead": "Ainda não há jogo do Bayern de Munique confirmado, e nenhum canal brasileiro anunciou a próxima partida. Quando a data for oficial, a ficha acima mostra o jogo em horário de Brasília. Para conferir agora, use o [site oficial do FC Bayern](https://fcbayern.com/) e o calendário da [Bundesliga](https://www.bundesliga.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "FC Bayern München"
+    },
+    {
+      "label": "Cidade",
+      "value": "Munique, Baviera (Alemanha)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1900"
+    },
+    {
+      "label": "Apelidos",
+      "value": "FC Bayern, Bávaros"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Bundesliga (organizada pela DFL)"
+    },
+    {
+      "label": "Clássico nacional",
+      "value": "Der Klassiker (Borussia Dortmund)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Bayern de Munique?",
+      "body": "O FC Bayern aparece na ficha acima quando a partida tem data, horário e local confirmados por fonte oficial. Hoje, o aviso é de que não há jogo confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "A Bundesliga, organizada pela DFL (Deutsche Fußball Liga), divulga a tabela da temporada com antecedência e fixa dias e horários das rodadas em blocos. Jogos da Copa da Alemanha, da federação alemã (DFB), e de torneios da UEFA entram conforme sorteios e fases.\n\nA Alemanha segue o horário da Europa Central e adota horário de verão; o Brasil, não. Por isso, a diferença entre Munique e Brasília muda ao longo do ano, e cada jogo é convertido a partir do horário local oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Bayern de Munique ao vivo?",
+      "body": "O painel de transmissões confirmadas está vazio para o Bayern. Só listamos canal com confirmação da emissora, da plataforma ou do organizador para aquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos do futebol alemão no Brasil podem ficar com um serviço, enquanto a Champions League ou a copa nacional ficam com outro. Antes do jogo:\n\n1. veja a competição na ficha;\n2. procure a partida na grade oficial do canal ou do app;\n3. confirme o tipo de acesso e se o plano inclui o jogo.\n\nO guia [onde assistir futebol](/onde-assistir/) detalha cada etapa. Sinais piratas são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Bayern de Munique",
+      "body": "O Bayern disputa tradicionalmente a [Bundesliga](/campeonatos/bundesliga/) e a Copa da Alemanha (DFB-Pokal). A participação na [UEFA Champions League](/campeonatos/champions-league/) depende da classificação de cada temporada e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos na Allianz Arena, no norte de Munique.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Bayern de Munique",
+      "body": "Der Klassiker, contra o [Borussia Dortmund](/times/borussia-dortmund/), é o confronto de maior audiência do futebol alemão. Em Munique, há ainda o dérbi local contra o TSV 1860, disputado só quando os dois estão na mesma competição.\n\nNo dia do jogo, consulte os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Bayern de Munique hoje?",
+      "a": "Confira a ficha do próximo jogo no início da página. Se não houver partida confirmada hoje, ela informará isso; nesse caso, consulte o calendário oficial do FC Bayern ou da Bundesliga."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Bayern de Munique?",
+      "a": "Ainda não há canal confirmado. Os direitos da Bundesliga, da copa alemã e da UEFA no Brasil podem estar com empresas diferentes e mudam por temporada. A confirmação, quando houver, aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Bayern de Munique quando não há transmissão confirmada?",
+      "a": "Use o site e o app oficiais do FC Bayern, a central de jogos da Bundesliga e o site da UEFA. Eles trazem placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do FC Bayern München",
+      "url": "https://fcbayern.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Bundesliga",
+      "url": "https://www.bundesliga.com/",
+      "supports": "calendário do campeonato alemão"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

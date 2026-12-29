@@ -1,0 +1,85 @@
+{
+  "path": "/times/napoli/",
+  "lead": "O caminho mais seguro para saber quando o **Napoli** joga é o calendário do site oficial da SSC Napoli e da Lega Serie A. Quando a partida for confirmada, a ficha desta página traz data, horário já convertido para Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Società Sportiva Calcio Napoli"
+    },
+    {
+      "label": "Cidade",
+      "value": "Nápoles, Itália"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Partenopei, Azzurri"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Stadio Diego Armando Maradona"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Napoli?",
+      "body": "Quando um jogo do Napoli for confirmado, a ficha acima informa data, horário de Brasília, adversário, competição, rodada, mando e fonte. Antes disso, siga o calendário oficial do clube.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Os partenopei costumam mandar seus jogos no Stadio Diego Armando Maradona, em Nápoles. Na Serie A, a tabela sai antes da temporada, mas dia e hora de cada rodada são fixados depois e podem mudar por causa de copas e calendário europeu. Por isso, mesmo que você já saiba o adversário, confirme o horário perto da data.\n\n| O que conferir | Onde conferir |\n| --- | --- |\n| Data e horário oficiais | Lega Serie A |\n| Mando e local | Site oficial da SSC Napoli |\n| Jogos europeus | UEFA |"
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Napoli ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há confirmação oficial para o jogo do Napoli no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Cada competição tem seu próprio contrato de direitos, e eles mudam por edição, fase e território. Um jogo pode estar na TV paga enquanto outro, do mesmo clube, sai só em streaming. Antes de assinar qualquer serviço, confira o comunicado oficial da detentora e a grade do dia. Nossa página de [onde assistir futebol](/onde-assistir/) explica como fazer isso, e a lista de [canais de futebol](/canais/) ajuda a localizar a grade de cada emissora. Não use IPTV pirata: é ilegal e arriscado."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Napoli",
+      "body": "O Napoli disputa tradicionalmente a [Serie A Italiana](/campeonatos/serie-a-italiana/) e a Coppa Italia. Participar da [UEFA Champions League](/campeonatos/champions-league/) ou de outro torneio europeu depende da classificação obtida na temporada anterior; verifique a edição vigente no site da UEFA.\n\nTodos os horários do TVBola usam o fuso de Brasília (America/Sao_Paulo). Como a Itália muda os relógios no horário de verão europeu, a diferença para o Brasil não é fixa o ano inteiro.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Napoli",
+      "body": "Nápoles vive o futebol com intensidade própria, e alguns confrontos carregam história:\n\n- **Derby del Sole**, contra a [Roma](/times/roma/), um duelo tradicional entre o sul e a capital;\n- jogos contra a [Juventus](/times/juventus/), uma rivalidade marcada pela disputa entre o norte e o sul da Itália.\n\nPara não perder datas, cruze o site oficial do clube com a Lega Serie A e veja o resumo diário em [jogos de hoje](/jogos-hoje/). Nossa metodologia está em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Napoli hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Caso contrário, o calendário oficial do Napoli e o site da Lega Serie A são as referências para confirmar."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Napoli?",
+      "a": "A transmissão no Brasil depende de quem tem os direitos da competição naquela edição. Verifique o anúncio oficial da emissora ou plataforma e a grade do dia."
+    },
+    {
+      "q": "Como acompanhar Napoli quando não há transmissão confirmada?",
+      "a": "Acompanhe os perfis e o site oficial do clube, que costumam publicar escalação e atualizações, e o site da liga para resultados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da SSC Napoli",
+      "url": "https://sscnapoli.it/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário, rodadas e eventuais remarcações da Serie A"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

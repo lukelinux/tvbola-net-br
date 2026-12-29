@@ -1,0 +1,89 @@
+{
+  "path": "/times/lazio/",
+  "lead": "Para conferir quando a **Lazio** joga, use o site oficial da SS Lazio e o calendário da Lega Serie A. Quando a partida for confirmada, ela aparece na ficha desta página com data, horário de Brasília, adversário e o canal no Brasil, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Società Sportiva Lazio"
+    },
+    {
+      "label": "Cidade",
+      "value": "Roma, Itália"
+    },
+    {
+      "label": "Fundação",
+      "value": "1900"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Biancocelesti, Aquile"
+    },
+    {
+      "label": "Clássico",
+      "value": "Derby della Capitale (contra a Roma)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Lazio?",
+      "body": "A resposta rápida está na ficha acima. Com partida confirmada, ela traz data, horário de Brasília, adversário, competição, rodada, mando e fonte. Antes disso, use as fontes oficiais citadas abaixo.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "A Lazio costuma mandar seus jogos no Stadio Olimpico, em Roma, estádio que também recebe a Roma. Por isso, olhe sempre o campo \"mando\": ele diz quem é o anfitrião, mesmo quando o endereço é o mesmo. A Lega Serie A fixa dia e hora das rodadas por etapas e pode alterar a programação por causa de compromissos europeus ou da Coppa Italia."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Lazio ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra o canal quando há anúncio oficial para o jogo da Lazio no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Quem transmite futebol italiano no Brasil depende de contratos que mudam a cada edição, e torneios da UEFA têm negociação separada. Antes do jogo:\n\n- leia o comunicado de direitos da emissora ou plataforma;\n- veja a grade oficial do dia;\n- confirme se é preciso assinatura ou plano.\n\nMais detalhes em [onde assistir futebol](/onde-assistir/) e na lista de [canais de futebol](/canais/). IPTV pirata e sinais não oficiais são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Lazio",
+      "body": "A Lazio disputa tradicionalmente a [Serie A Italiana](/campeonatos/serie-a-italiana/), organizada pela Lega Serie A, e a Coppa Italia. Uma vaga em torneio europeu, como a [UEFA Champions League](/campeonatos/champions-league/), depende do desempenho na temporada anterior: verifique a edição vigente no site da UEFA.\n\nOs horários do TVBola estão sempre em horário de Brasília (America/Sao_Paulo). Como a Itália adota horário de verão, a diferença para o Brasil muda em parte do ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Lazio",
+      "body": "O grande jogo da Lazio é o **Derby della Capitale**, contra a [Roma](/times/roma/). É um clássico de cidade, com os dois clubes no mesmo estádio e torcidas em lados opostos das arquibancadas. As cores biancocelesti, branco e azul-celeste, explicam o apelido mais usado; a águia é o símbolo do clube.\n\nPara acompanhar no dia a dia, combine o site oficial da Lazio, a Lega Serie A e o resumo de [jogos de hoje](/jogos-hoje/). Nossa forma de checar informações está em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Lazio hoje?",
+      "a": "Se houver, a partida aparece na ficha desta página com horário de Brasília. Sem jogo confirmado, consulte o calendário oficial da SS Lazio ou da Lega Serie A."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Lazio?",
+      "a": "O canal depende do detentor dos direitos da competição no Brasil naquela edição. Confirme pelo comunicado oficial e pela grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Lazio quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube e o site da liga para escalação, placar e notícias. A Lega Serie A também publica as remarcações de rodada."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da SS Lazio",
+      "url": "https://www.sslazio.it/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário, rodadas e eventuais remarcações da Serie A"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

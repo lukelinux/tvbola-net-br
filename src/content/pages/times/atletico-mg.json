@@ -1,0 +1,89 @@
+{
+  "path": "/times/atletico-mg/",
+  "lead": "O próximo jogo do Atlético-MG ainda não foi confirmado em fonte oficial. Sem data, horário e canal, a ficha desta página aparece vazia. Para saber quando o Galo joga, consulte o calendário do clube e as tabelas da CBF e da Federação Mineira de Futebol. Com a confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Clube Atlético Mineiro"
+    },
+    {
+      "label": "Cidade",
+      "value": "Belo Horizonte (MG)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1908"
+    },
+    {
+      "label": "Apelido",
+      "value": "Galo"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Mineira de Futebol (FMF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Atlético-MG?",
+      "body": "A ficha acima responde à pergunta assim que o organizador publica a partida. Enquanto isso não acontece, ela exibe o aviso de que não há jogo confirmado, já que horário provisório costuma mudar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, a ficha traz:\n\n| Item | Observação |\n|---|---|\n| Data e horário | Em horário de Brasília, sujeitos a remarcação |\n| Adversário e rodada | Da tabela oficial |\n| Competição | Conferida na edição vigente |\n| Mando | O Atlético-MG costuma mandar jogos na Arena MRV, em Belo Horizonte; o local é confirmado a cada partida |\n\nPara jogos fora do Brasil, o horário aparece convertido para Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Atlético-MG ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra onde assistir o Atlético-MG ao vivo quando há confirmação oficial para aquele jogo. Painel vazio quer dizer que o canal ainda não foi anunciado ou não pôde ser verificado.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Cada competição tem seu próprio contrato de transmissão, e esses contratos mudam por edição, fase e território. A forma segura de confirmar é procurar o jogo na grade oficial da emissora ou do aplicativo e conferir o anúncio do clube. Depois, veja se o seu acesso cobre a exibição: TV aberta, TV paga, streaming ou pay-per-view. IPTV pirata é ilegal e inseguro. O guia de [onde assistir futebol](/onde-assistir/) e a página de [canais de futebol](/canais/) explicam as alternativas legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Atlético-MG",
+      "body": "O calendário do Galo costuma ter o [Campeonato Mineiro](/campeonatos/mineiro/), organizado pela FMF, no começo do ano, seguido do Campeonato Brasileiro e da [Copa do Brasil](/campeonatos/copa-do-brasil/); torneios sul-americanos entram quando há vaga. A divisão de cada clube é definida pela edição anterior e deve ser conferida nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da Série B. A página de [jogos de hoje](/jogos-hoje/) reúne as partidas confirmadas do dia.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Atlético-MG",
+      "body": "O **clássico Atlético x Cruzeiro** é a maior rivalidade de Minas Gerais e mobiliza Belo Horizonte inteira. Acompanhe também a página do [Cruzeiro](/times/cruzeiro/). O Atlético ainda tem um duelo tradicional com o [América-MG](/times/america-mg/), o terceiro grande da capital. A Arena MRV, inaugurada na década de 2020, passou a concentrar a maior parte dos jogos do Galo como mandante.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Atlético-MG hoje?",
+      "a": "Veja a ficha do topo da página: ela mostra o jogo do dia quando há confirmação oficial. Sem partida confirmada, consulte o site oficial do Atlético-MG ou a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Atlético-MG?",
+      "a": "Depende do torneio e do acordo de direitos daquela edição. O canal entra na ficha depois de aparecer na grade oficial da emissora ou em comunicado do clube ou do organizador."
+    },
+    {
+      "q": "Como acompanhar Atlético-MG quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Galo, as tabelas da CBF e da FMF e a cobertura de rádios de Belo Horizonte. Aplicativos oficiais de competição trazem lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Clube Atlético Mineiro",
+      "url": "https://atletico.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Mineira de Futebol (FMF)",
+      "url": "https://www.fmf.com.br/",
+      "supports": "organização do Campeonato Mineiro e tabelas estaduais"
+    }
+  ]
+}

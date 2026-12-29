@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/brasileirao-serie-c/",
+  "lead": "A agenda do Brasileirão Série C no TVBola mostra apenas partidas confirmadas no calendário oficial da CBF, com horário de Brasília. Enquanto não houver comprovação de quem exibe cada jogo, a indicação é “transmissão ainda não confirmada”. A terceira divisão costuma ter mais de uma fase, então a leitura da tabela depende do regulamento da edição vigente.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional (Brasil)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 3ª divisão"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Brasileirão Série C?",
+      "body": "A agenda acima mostra os jogos da terceira divisão confirmados pela CBF. Na primeira fase, todos os confrontos já estão previstos na tabela; na fase decisiva, os adversários só são conhecidos após a última rodada classificatória, então a lista pode encolher por alguns dias. Os jogos de outras divisões e torneios estão em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A Série C costuma ter calendário mais concentrado que o da Série A, com rodadas semanais e algumas no meio da semana. A CBF detalha datas e estádios por blocos e pode remanejar partidas por falta de iluminação ou de condições do gramado em estádios menores. Só marcamos uma data depois de vê-la no detalhamento; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Brasileirão Série C no Brasil?",
+      "body": "Sem canal comprovado, o painel acima permanece vazio. Na Série C, a exibição costuma passar por plataformas de streaming e canais dedicados ao futebol nacional, e não é raro que nem todos os jogos tenham transmissão. Veja o perfil de serviços como [Nosso Futebol](/canais/nosso-futebol/), [DAZN](/canais/dazn/) e [CBF TV](/canais/cbf-tv/) para saber o que checar.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Em divisões de acesso, a pergunta principal é se a partida terá alguma exibição. Verifique no anúncio oficial se o jogo está na lista de transmissões, se o serviço exige assinatura e se há restrição de região. Clubes às vezes divulgam a informação nas redes oficiais. Não recorra a sinal pirata; orientações em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Brasileirão Série C?",
+      "body": "A Série C é a terceira divisão nacional masculina, organizada pela CBF. Nas edições recentes, o regulamento combinou duas etapas: uma primeira fase com 20 clubes em turno único e uma segunda fase em grupos menores, reunindo os mais bem colocados, que definiu quem sobe para a Série B. Os últimos da primeira fase foram rebaixados para a Série D.\n\nEsse desenho já passou por ajustes ao longo dos anos: no número de classificados, no formato dos grupos e na decisão do título. Por isso, trate a descrição acima como referência geral e confira no regulamento da CBF como a edição vigente está organizada.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Profissional masculino, 3ª divisão nacional |\n| Formato de referência | Primeira fase em turno único + fase de grupos decisiva (edições recentes) |\n| O que está em jogo | Acesso à Série B e rebaixamento à Série D |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Brasileirão Série C",
+      "body": "A Série C costuma ter mais de uma tabela ao longo da temporada: a classificação geral da primeira fase e, depois, as tabelas dos grupos decisivos. O painel acima mostra a fase em andamento, com pontos, saldo e data de atualização. Para saber em que fase um clube está, consulte o site da CBF ou a página do clube na lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Brasileirão Série C?",
+      "a": "Ainda não há canal confirmado. Na terceira divisão, a cobertura costuma depender de streaming e canais específicos, e algumas partidas podem ficar sem exibição. A forma correta de saber é consultar a lista oficial de transmissões da rodada e o anúncio do serviço. Quando confirmarmos, o canal entra no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Brasileirão Série C?",
+      "a": "Use o [site oficial da CBF](https://www.cbf.com.br/), que publica a classificação da primeira fase e, depois, as tabelas dos grupos decisivos. Verifique sempre qual fase está em andamento, porque a pontuação pode ser zerada de uma etapa para outra conforme o regulamento. Para outros torneios, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Brasileirão Série C está em Brasília?",
+      "a": "Sim, o TVBola usa sempre o horário de Brasília. A Série C costuma reunir clubes de várias regiões, inclusive de estados com fuso diferente; o horário exibido aqui continua sendo o de Brasília. Confira eventuais alterações no detalhamento oficial publicado pela CBF."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

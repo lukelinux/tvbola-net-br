@@ -1,0 +1,83 @@
+{
+  "path": "/times/america-rn/",
+  "lead": "Quando o América-RN tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela disser que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário do Mecão pode ser conferido nos canais do clube, na Federação Norte-rio-grandense de Futebol (FNF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "América Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Natal (RN)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1915"
+    },
+    {
+      "label": "Apelido",
+      "value": "Mecão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Norte-rio-grandense de Futebol (FNF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Clássico-Rei, contra o ABC"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de América-RN?",
+      "body": "Atenção ao nome: há vários clubes chamados América no Brasil. Esta página trata do América de Natal, e a ficha usa apenas a tabela oficial das competições dele.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, a ficha traz:\n\n- data e horário de Brasília, igual ao de Natal;\n- adversário e rodada da tabela oficial;\n- competição, como o Potiguar, o Brasileiro ou a Copa do Brasil;\n- mando, mostrando se o Mecão joga em casa ou fora.\n\nAo buscar o jogo em outros sites, use América-RN ou América de Natal para não confundir com homônimos de Minas Gerais, do Rio ou de São Paulo. Para a agenda do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir América-RN ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista o canal somente quando há confirmação oficial para a partida. Sem ela, aparece o aviso correspondente.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O América-RN já transitou entre diferentes séries nacionais. Nas divisões de acesso, a transmissão tende a ser regional e fragmentada: parte dos jogos fica com emissoras locais ou plataformas de streaming, parte com canal pago, e algumas partidas não têm exibição.\n\n| Pergunta | Onde confirmar |\n|---|---|\n| Haverá transmissão? | anúncio do clube ou do detentor dos direitos |\n| Em qual canal? | grade oficial da emissora ou plataforma |\n| Como acessar? | condições oficiais da plataforma |\n\nMais detalhes no guia de [onde assistir futebol](/onde-assistir/). Sinais piratas são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de América-RN",
+      "body": "O Campeonato Potiguar, organizado pela FNF, costuma abrir a temporada; torneios regionais do Nordeste podem entrar conforme a vaga. No Brasileiro, a série depende da edição anterior, por isso confira a tabela da CBF e as páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quando o clube estiver nelas.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) segue os critérios de classificação de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar América-RN",
+      "body": "O Clássico-Rei, contra o [ABC](/times/abc/), é o confronto mais tradicional do América-RN e se repete com frequência no estadual. No Brasileiro, depende de os dois estarem na mesma série.\n\nAs cores do clube são o vermelho e o branco. O local de mando do América-RN já variou ao longo das temporadas, com jogos em diferentes estádios de Natal e da região, por isso a ficha oficial de cada partida é a referência para saber onde o Mecão vai jogar.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de América-RN hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela está confirmada por fonte oficial. Se a ficha disser que não há jogo confirmado, não há partida do América-RN anunciada para hoje."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de América-RN?",
+      "a": "O canal é exibido no painel de transmissões confirmadas depois do anúncio oficial do clube ou do detentor dos direitos. Os direitos variam por competição, série e fase, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar América-RN quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do América-RN para escalação e atualizações, confirme data e local na tabela da FNF ou da CBF e procure narração em rádios de Natal com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

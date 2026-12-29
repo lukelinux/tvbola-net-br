@@ -1,0 +1,89 @@
+{
+  "path": "/times/bahia/",
+  "lead": "O próximo jogo do Bahia ainda não foi confirmado em fonte oficial, e por isso a ficha desta página aparece sem data, horário e canal. Para saber quando o Esquadrão de Aço joga, consulte o calendário do clube e as tabelas da CBF e da Federação Bahiana de Futebol. Com a confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Esporte Clube Bahia"
+    },
+    {
+      "label": "Cidade",
+      "value": "Salvador (BA)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1931"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Esquadrão de Aço, Tricolor de Aço"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Bahiana de Futebol (FBF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Bahia?",
+      "body": "A ficha acima é a resposta rápida. Ela só exibe partidas publicadas pelo organizador da competição e, sem essa publicação, mostra o aviso de que não há jogo confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com o jogo confirmado, a ficha passa a informar data e horário de Brasília, adversário, competição, rodada e mando. O Bahia costuma mandar seus jogos na Arena Fonte Nova, no centro de Salvador, mas o estádio é confirmado partida a partida. Sobre o fuso: a Bahia segue hoje o mesmo horário de Brasília. Se o horário de verão voltar a valer em parte do país, a diferença pode mudar, mas a ficha sempre mostra a hora de Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Bahia ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, indica onde assistir o Bahia ao vivo quando há confirmação oficial. Se estiver vazio, nenhum canal foi validado para o próximo jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "No calendário do Bahia convivem torneios estaduais, regionais e nacionais, cada um com seu próprio acordo de transmissão. Esses acordos mudam a cada edição. Por isso:\n\n1. procure a partida na grade oficial da emissora ou do aplicativo;\n2. confira o comunicado do clube ou do organizador;\n3. verifique se o seu acesso inclui a exibição (aberto, TV paga, streaming ou pay-per-view).\n\nIPTV pirata é ilegal e inseguro. Veja as opções legais no guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Bahia",
+      "body": "| Competição mais comum | Onde conferir |\n|---|---|\n| [Campeonato Baiano](/campeonatos/baiano/) | tabela da FBF |\n| Torneio regional do Nordeste | tabela oficial do organizador |\n| [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou [Série B](/campeonatos/brasileirao-serie-b/) | tabela da CBF |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | tabela da CBF |\n\nA lista mostra o que o clube costuma disputar, não a participação confirmada: divisão e vagas são checadas na edição vigente.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Bahia",
+      "body": "O **Ba-Vi**, contra o [Vitória](/times/vitoria/), é o clássico que para Salvador. Fora do estado, o Bahia tem confrontos frequentes com outros clubes do Nordeste, como o [Sport Recife](/times/sport/) e o [Fortaleza](/times/fortaleza/), em especial nas competições regionais. Para ver todos os jogos confirmados do dia, acesse a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Bahia hoje?",
+      "a": "A ficha do topo mostra o jogo do dia quando ele está confirmado oficialmente. Se ela informar que não há partida, consulte o site oficial do Bahia e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Bahia?",
+      "a": "Depende do torneio e dos direitos daquela edição. O canal só aparece na ficha depois de constar na grade oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Bahia quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Bahia, as tabelas da CBF e da FBF e as rádios de Salvador. Aplicativos oficiais de competição trazem o lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Esporte Clube Bahia",
+      "url": "https://www.esporteclubebahia.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Bahiana de Futebol (FBF)",
+      "url": "https://www.fbf.org.br/",
+      "supports": "organização do Campeonato Baiano e tabelas estaduais"
+    }
+  ]
+}

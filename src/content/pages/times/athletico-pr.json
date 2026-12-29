@@ -1,0 +1,89 @@
+{
+  "path": "/times/athletico-pr/",
+  "lead": "O próximo jogo do Athletico-PR ainda não foi confirmado em fonte oficial. Sem data, horário e canal, a ficha desta página aparece vazia. Para saber quando o Furacão joga, consulte o calendário do Club Athletico Paranaense e as tabelas da CBF e da Federação Paranaense de Futebol. Com a confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Athletico Paranaense"
+    },
+    {
+      "label": "Cidade",
+      "value": "Curitiba (PR)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1924"
+    },
+    {
+      "label": "Apelido",
+      "value": "Furacão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paranaense de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Athletico-PR?",
+      "body": "Uma dica de busca antes de tudo: o nome oficial do clube é escrito **Athletico**, com \"h\". Pesquisar \"Atlético-PR\" ainda funciona em muitos lugares, mas tabelas e comunicados oficiais usam a grafia com \"h\". Na ficha acima, o próximo jogo só aparece depois de publicado pelo organizador; hoje ela mostra o aviso de partida não confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, a ficha informa data e horário de Brasília (o mesmo seguido hoje em Curitiba), adversário, competição, rodada e mando. O Athletico costuma mandar jogos na Arena da Baixada, estádio que também é identificado por nome comercial; o local é confirmado em cada partida. Datas e horários podem mudar depois da divulgação da tabela."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Athletico-PR ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, indica onde assistir o Athletico-PR ao vivo quando há confirmação oficial para aquele jogo. Se estiver vazio, nenhum canal foi validado.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de transmissão no Brasil são negociados por competição, e a situação de cada clube pode mudar de uma edição para outra. Para confirmar, procure o jogo na grade oficial da emissora ou do aplicativo, cruze com o anúncio do clube e verifique o seu tipo de acesso (aberto, TV paga, streaming ou pay-per-view). IPTV pirata é ilegal e inseguro. O guia de [onde assistir futebol](/onde-assistir/) e a página de [canais de futebol](/canais/) explicam as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Athletico-PR",
+      "body": "| Competição mais comum | Organizador |\n|---|---|\n| [Campeonato Paranaense](/campeonatos/paranaense/) | Federação Paranaense de Futebol |\n| [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou [Série B](/campeonatos/brasileirao-serie-b/) | CBF |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | CBF |\n| Torneios sul-americanos | Conmebol, quando há vaga |\n\nDivisão e vagas são sempre conferidas na tabela oficial da edição vigente. As partidas do dia ficam em [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Athletico-PR",
+      "body": "O **Athletiba**, contra o [Coritiba](/times/coritiba/), é o grande clássico de Curitiba e do Paraná. O Furacão também tem rivalidade local com o [Paraná Clube](/times/parana/). Clássicos paranaenses costumam ter regras específicas de torcida e segurança definidas pelas autoridades; acompanhe os comunicados oficiais antes de ir ao estádio.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Athletico-PR hoje?",
+      "a": "Veja a ficha do topo: com jogo confirmado, ela mostra data e horário de Brasília. Se indicar que não há partida, consulte o site oficial do Athletico e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Athletico-PR?",
+      "a": "Depende do torneio e dos direitos daquela edição. O canal só aparece na ficha depois de constar na grade oficial da emissora ou em comunicado do clube ou do organizador."
+    },
+    {
+      "q": "Como acompanhar Athletico-PR quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Athletico, as tabelas da CBF e da Federação Paranaense e as rádios de Curitiba. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club Athletico Paranaense",
+      "url": "https://www.athletico.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paranaense de Futebol",
+      "url": "https://federacaopr.com.br/",
+      "supports": "organização do Campeonato Paranaense e tabelas estaduais"
+    }
+  ]
+}

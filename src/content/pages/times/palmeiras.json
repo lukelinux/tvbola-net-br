@@ -1,0 +1,89 @@
+{
+  "path": "/times/palmeiras/",
+  "lead": "Para saber quando o Verdão joga, a melhor referência é o calendário oficial do Palmeiras, junto com as tabelas da CBF e da Federação Paulista. Quando a partida for publicada, a ficha desta página mostra data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sociedade Esportiva Palmeiras"
+    },
+    {
+      "label": "Cidade",
+      "value": "São Paulo (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1914, como Palestra Itália"
+    },
+    {
+      "label": "Apelido",
+      "value": "Verdão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Palmeiras?",
+      "body": "A primeira resposta fica na ficha do próximo jogo, acima. Ela não mostra estimativas: exibe a partida depois que o organizador a publica.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida for confirmada, você encontrará data e horário de Brasília, adversário, competição, rodada e mando. Sobre o mando, o Palmeiras costuma receber os adversários em sua arena na Zona Oeste de São Paulo, conhecida comercialmente como Allianz Parque; shows e outros eventos às vezes levam jogos para outro estádio, então o local vale só para cada partida. Datas e horários também podem mudar depois da tabela inicial."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Palmeiras ao vivo?",
+      "body": "Para saber onde assistir o Palmeiras ao vivo, consulte o painel de transmissões confirmadas acima. Ele mostra o canal quando há confirmação oficial para aquele jogo específico.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Uma checagem rápida evita surpresas:\n\n1. Procure o jogo na grade oficial da emissora ou no aplicativo do serviço.\n2. Confira o anúncio do clube ou do organizador.\n3. Veja se a partida está no seu plano: TV aberta, TV paga, streaming ou pay-per-view.\n\nOs direitos mudam por competição, fase e território. Sinais de IPTV pirata são ilegais e inseguros. O guia de [onde assistir futebol](/onde-assistir/) explica cada formato legal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Palmeiras",
+      "body": "O calendário palmeirense costuma começar no [Campeonato Paulista](/campeonatos/paulistao/), organizado pela FPF, e seguir pelo Campeonato Brasileiro e pela [Copa do Brasil](/campeonatos/copa-do-brasil/), com torneios sul-americanos quando há classificação. Em qual divisão o clube joga e quais vagas tem são informações da edição vigente; confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da Série B. A página de [jogos de hoje](/jogos-hoje/) mostra as partidas confirmadas do dia.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Palmeiras",
+      "body": "O **Derby Paulista**, contra o [Corinthians](/times/corinthians/), é a principal rivalidade do Palmeiras. O **Choque-Rei**, contra o [São Paulo](/times/sao-paulo/), e o duelo com o [Santos](/times/santos/) completam os clássicos estaduais. O clube nasceu como Palestra Itália, ligado à comunidade italiana da cidade, e adotou o nome atual na década de 1940.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Palmeiras hoje?",
+      "a": "A ficha do topo mostra a partida quando ela está confirmada. Se não houver jogo listado, consulte o site oficial do Palmeiras ou a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Palmeiras?",
+      "a": "Depende da competição e do acordo de direitos da edição. O canal aparece aqui quando consta na programação oficial da emissora ou em comunicado oficial do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Palmeiras quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Verdão, as tabelas da CBF e da FPF e a cobertura de rádios. Aplicativos oficiais trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Sociedade Esportiva Palmeiras",
+      "url": "https://www.palmeiras.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "organização do Campeonato Paulista e tabelas estaduais"
+    }
+  ]
+}

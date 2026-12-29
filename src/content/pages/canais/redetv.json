@@ -1,0 +1,73 @@
+{
+  "path": "/canais/redetv/",
+  "lead": "A RedeTV! é uma rede de TV aberta, no ar desde 1999. O sinal é recebido sem custo pela antena, e partidas de futebol só entram na grade quando a emissora tem direitos para aquela edição e praça. Para confirmar um jogo, consulte a programação no [site oficial da RedeTV!](https://www.redetv.uol.com.br/) e o anúncio do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Rede de TV aberta"
+    },
+    {
+      "label": "Fundação",
+      "value": "1999"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Antena, parabólica, operadoras de TV paga e canais digitais oficiais"
+    },
+    {
+      "label": "Alcance",
+      "value": "Nacional, com emissoras próprias e afiliadas"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de RedeTV!?",
+      "body": "A grade nacional é publicada no site oficial; afiliadas podem ter faixas regionais. Futebol em emissoras abertas de menor porte costuma vir de acordos pontuais por competição, então a programação esportiva pode aparecer em uma temporada e não na seguinte.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite RedeTV!, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de RedeTV!?",
+      "body": "Para checar organizador e fontes de uma divisão nacional, veja a página do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e a lista de [campeonatos de futebol](/campeonatos/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O sinal aberto não exige plano. A variação é regional: afiliadas podem trocar a programação em determinados horários. Versões digitais podem pedir cadastro e ter limites territoriais."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar RedeTV! oficialmente no Brasil?",
+      "body": "Pela antena digital ou parabólica, por operadoras de TV paga que incluem os canais abertos e pelos canais digitais oficiais da emissora, cuja oferta ao vivo deve ser conferida no próprio serviço.\n\nPara comparar RedeTV! com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de um jogo na RedeTV!:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Sinal na sua cidade | Site da emissora ou da afiliada local e sintonia da antena |\n| Jogo exibido na sua praça | Programação regional publicada para o dia |\n| Versão digital | App ou site oficial, que pode pedir login e ter limite territorial |\n| Mudança de horário | Grade atualizada perto do início da partida |\n\nEm caso de divergência entre fontes, vale a mais recente publicada pelo organizador ou pela emissora. Sinais não oficiais e IPTV pirata são ilegais e inseguros: o caminho legal é sempre o sinal da própria emissora, por antena, operadora ou canal digital oficial. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "RedeTV! tem transmissão gratuita?",
+      "a": "Sim, o sinal aberto da RedeTV! é gratuito pela antena ou parabólica. Se um jogo será exibido depende dos direitos daquela edição e da grade da emissora da sua região."
+    },
+    {
+      "q": "Como descobrir se RedeTV! mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de RedeTV! e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de RedeTV! é igual em todas as regiões?",
+      "a": "Não necessariamente. Afiliadas podem ter programação regional, e a versão on-line pode ter restrições por evento. Confira a grade da emissora que cobre sua cidade."
+    }
+  ],
+  "sources": [
+    {
+      "label": "RedeTV!",
+      "url": "https://www.redetv.uol.com.br/",
+      "supports": "site oficial da emissora e programação"
+    }
+  ]
+}

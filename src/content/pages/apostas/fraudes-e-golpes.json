@@ -1,0 +1,120 @@
+{
+  "path": "/apostas/fraudes-e-golpes/",
+  "lead": "Os golpes mais comuns após a proibição das apostas de quota fixa pela MP 1.394/2026 (texto consultado em 29/12/2026) são falsas restituições que cobram taxa, perfis de falso suporte e sites ou aplicativos que imitam antigas plataformas ou órgãos públicos. Órgãos oficiais e bancos não pedem senha, código de verificação nem pagamento para devolver saldo. Diante de suspeita, não envie dados e procure canais oficiais.",
+  "facts": [
+    {
+      "label": "Regra de devolução pelo texto da MP",
+      "value": "Integral, vedados descontos de qualquer natureza"
+    },
+    {
+      "label": "Domínio de órgãos federais",
+      "value": "gov.br"
+    },
+    {
+      "label": "Reclamação de consumo",
+      "value": "Consumidor.gov.br e Procon"
+    },
+    {
+      "label": "Crime",
+      "value": "Boletim de ocorrência na Polícia Civil"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são sinais de golpe envolvendo antigas bets?",
+      "body": "Os sinais mais frequentes são:\n\n- **cobrança para liberar saldo**: \"taxa de resgate\", \"imposto de liberação\", \"tarifa de desbloqueio\";\n- **urgência**: \"seu saldo será perdido hoje\", contagem regressiva, ameaça de bloqueio do CPF;\n- **pedido de código**: solicitação do código recebido por SMS, e-mail ou aplicativo;\n- **contato não solicitado**: mensagem em aplicativo de conversa ou rede social em nome de antiga plataforma, banco ou governo;\n- **links e anexos**: endereço parecido com o oficial, arquivos APK, formulários que pedem senha;\n- **promessa de lucro**: \"robôs\", \"grupos de sinais\" ou plataformas que dizem continuar funcionando apesar da proibição.\n\nQualquer um desses sinais já justifica interromper o contato.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "O contexto normativo foi conferido em 29/12/2026 no [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), na [tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) e na [página da SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa). O cronograma oficial de devolução está no [comunicado do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/), e as regras da reserva financeira na [notícia da Secom](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores). Nenhuma dessas fontes prevê cobrança de taxa do apostador."
+        }
+      ]
+    },
+    {
+      "heading": "Como verificar a origem de mensagens?",
+      "body": "Antes de responder a qualquer mensagem:\n\n1. **Confira o domínio.** Órgãos federais usam endereços terminados em gov.br. Letras trocadas, hífens extras e domínios estranhos são sinais de imitação.\n2. **Não use o link recebido.** Digite o endereço oficial no navegador ou abra o aplicativo do banco instalado por você.\n3. **Ligue para o número oficial**, impresso no cartão ou publicado no site oficial, não para o número da mensagem.\n4. **Desconfie de perfis em redes sociais** que se apresentam como \"suporte\" ou \"setor de restituição\".\n\nA [Cartilha de Segurança para Internet do CERT.br](https://cartilha.cert.br/) reúne orientações sobre phishing e golpes digitais.",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "Mensagens antigas podem confundir. Um e-mail de 2025 de uma plataforma que operava legalmente era comunicação histórica; hoje, a mesma marca não pode oferecer apostas. Qualquer mensagem recente que convide a apostar, transferir dinheiro ou \"reativar conta\" contraria o texto vigente da MP.\n\nDa mesma forma, os prazos de devolução de outubro de 2026 já passaram. Golpistas usam datas antigas para criar urgência falsa. Confira sempre a data da informação e a fonte oficial."
+        }
+      ]
+    },
+    {
+      "heading": "O que fazer se houver suspeita de fraude?",
+      "body": "Se você ainda não pagou nem informou dados: interrompa o contato, bloqueie o remetente e guarde prints.\n\nSe já transferiu dinheiro ou informou senha ou código:\n\n1. Fale **imediatamente** com o seu banco pelo canal oficial e peça o bloqueio e a contestação. Para Pix, o [Banco Central](https://www.bcb.gov.br/) prevê o Mecanismo Especial de Devolução (MED), acionado pelo próprio banco.\n2. Troque senhas e ative a verificação em duas etapas nos serviços afetados.\n3. Registre **boletim de ocorrência** na Polícia Civil; muitos estados aceitam registro on-line.\n4. Se houve vazamento de dados pessoais por uma empresa, a [ANPD](https://www.gov.br/anpd/pt-br) informa os direitos do titular.\n\nVeja também [Pix em casas de apostas legislação](/apostas/pagamentos-e-pix/) e [aplicativos de apostas Brasil](/apostas/aplicativos/).",
+      "subsections": []
+    },
+    {
+      "heading": "Onde buscar atendimento institucional?",
+      "body": "Os canais institucionais são:\n\n| Situação | Onde buscar |\n|---|---|\n| Reclamação contra empresa | [Consumidor.gov.br](https://www.consumidor.gov.br/) ou Procon |\n| Transação suspeita | Seu banco, por canal oficial |\n| Crime (estelionato, invasão) | Polícia Civil, boletim de ocorrência |\n| Manifestação ao Ministério da Fazenda | [Ouvidoria da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/ouvidoria) |\n\nPara entender o processo real de devolução, leia [saldo em bet devolução](/apostas/saldos-e-restituicoes/). Se a situação envolve prejuízo recorrente ou dificuldade de parar de jogar, a página [riscos das apostas esportivas](/apostas/jogo-responsavel/) indica serviços de apoio.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "É seguro compartilhar código de acesso?",
+      "a": "Não. Códigos de verificação enviados por SMS, e-mail ou aplicativo servem para confirmar que é você quem está acessando a conta. Quem pede esse código consegue entrar no seu e-mail, aplicativo de mensagens ou banco. Nenhum órgão público, banco ou empresa séria pede esse código para devolver saldo."
+    },
+    {
+      "q": "O que fazer se houver cobrança para liberar saldo?",
+      "a": "Não pague. O texto da MP 1.394/2026 prevê devolução integral, sem descontos, e as normas consultadas não preveem taxa para o apostador. Interrompa o contato, guarde as provas, avise o seu banco e registre boletim de ocorrência. Se já pagou, peça a contestação ao banco imediatamente."
+    },
+    {
+      "q": "Como confirmar um site de atendimento?",
+      "a": "Digite você mesmo o endereço oficial, sem usar links recebidos. Órgãos federais usam domínios gov.br; bancos informam seus canais no aplicativo oficial e no cartão. Desconfie de páginas que pedem senha, código ou pagamento e de perfis de suporte em redes sociais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: notícia sobre o prazo de retirada voluntária de recursos (05/10/2026)",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+      "supports": "cronograma oficial de retirada e devolução de saldos e papel da Caixa; consulta em 29/12/2026"
+    },
+    {
+      "label": "Secom/Governo Federal: regras para uso da reserva financeira na devolução de valores (11/11/2026)",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+      "supports": "Instrução Normativa SPA/MF nº 32 e uso da reserva financeira para restituições; consulta em 29/12/2026"
+    },
+    {
+      "label": "Cartilha de Segurança para Internet (CERT.br/NIC.br)",
+      "url": "https://cartilha.cert.br/",
+      "supports": "boas práticas de segurança digital, golpes e aplicativos"
+    },
+    {
+      "label": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/",
+      "supports": "regras do Pix e orientações ao cidadão sobre golpes e contestação"
+    },
+    {
+      "label": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br",
+      "supports": "direitos do titular de dados pessoais (LGPD)"
+    },
+    {
+      "label": "Consumidor.gov.br (Senacon/Ministério da Justiça)",
+      "url": "https://www.consumidor.gov.br/",
+      "supports": "canal público de reclamação de consumidores"
+    },
+    {
+      "label": "Ministério da Fazenda: Ouvidoria",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/ouvidoria",
+      "supports": "canal oficial para manifestações ao Ministério da Fazenda"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "path": "/times/real-madrid/",
+  "lead": "A data, o adversário e o horário oficiais do próximo jogo do Real Madrid saem primeiro no [site oficial do Real Madrid](https://www.realmadrid.com/) e no calendário da [LaLiga](https://www.laliga.com/). Quando a partida for confirmada, ela aparece na ficha desta página em horário de Brasília; a transmissão no Brasil deve ser conferida na grade oficial de quem detém os direitos.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Real Madrid Club de Fútbol"
+    },
+    {
+      "label": "Cidade",
+      "value": "Madri, Espanha"
+    },
+    {
+      "label": "Fundação",
+      "value": "1902"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Merengues, Blancos"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "LaLiga (Liga Nacional de Fútbol Profesional)"
+    },
+    {
+      "label": "Clássicos",
+      "value": "El Clásico (Barcelona) e dérbi de Madri (Atlético)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Real Madrid?",
+      "body": "O módulo acima é o primeiro lugar para olhar. Quando houver partida confirmada, ele mostra data e horário de Brasília, adversário, competição, mando e a fonte usada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Para o Real Madrid, a sequência de checagem é simples:\n\n1. Calendário do próprio clube, que lista todas as competições em uma única página.\n2. Tabela da LaLiga, que define datas e horários das rodadas do campeonato espanhol, muitas vezes com poucas semanas de antecedência.\n3. Site da [UEFA](https://www.uefa.com/) para jogos europeus, quando o clube estiver inscrito na edição vigente.\n\nO horário publicado aqui segue o fuso de Brasília (America/Sao_Paulo). Como a Espanha adota horário de verão e o Brasil não, a diferença entre Madri e Brasília muda ao longo do ano; por isso convertemos cada jogo a partir do horário local oficial, sem usar um número fixo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Real Madrid ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista um canal ou plataforma depois que a emissora ou o organizador confirma aquele jogo específico do Real Madrid.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de futebol europeu no Brasil são vendidos por competição, e às vezes por pacote de jogos. O fato de um canal exibir a LaLiga não garante que exiba a Champions League, nem todas as partidas de uma mesma rodada. Antes do jogo, confira:\n\n- a grade oficial da emissora ou do serviço de streaming;\n- se o jogo está no sinal aberto, no canal pago ou só no aplicativo;\n- se o seu plano inclui aquele conteúdo.\n\nNossas páginas de [canais de futebol](/canais/) e de [onde assistir futebol](/onde-assistir/) explicam como fazer essa conferência. Sinais não oficiais e listas de IPTV pirata são ilegais e expõem o aparelho a riscos."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Real Madrid",
+      "body": "O Real Madrid disputa tradicionalmente o campeonato espanhol, organizado pela LaLiga, e a Copa do Rei, da Real Federação Espanhola de Futebol (RFEF). A participação em torneios da UEFA depende da classificação de cada temporada, então trate qualquer competição continental como algo a confirmar na edição vigente. Veja também a página da [UEFA Champions League](/campeonatos/champions-league/) e a da [La Liga](/campeonatos/la-liga/).\n\nO clube costuma mandar seus jogos no estádio Santiago Bernabéu, em Madri.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Real Madrid",
+      "body": "Dois confrontos movimentam o calendário merengue. O El Clásico, contra o [Barcelona](/times/barcelona/), opõe Madri e a Catalunha. O dérbi de Madri, contra o [Atlético de Madrid](/times/atletico-madrid/), é o duelo da própria cidade.\n\nNo dia, a página de [jogos de hoje](/jogos-hoje/) reúne as partidas já em horário de Brasília.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Real Madrid hoje?",
+      "a": "Só se a ficha do próximo jogo, no topo da página, mostrar uma partida com a data de hoje. Se ela informar que não há jogo confirmado, verifique o calendário oficial do Real Madrid ou a tabela da LaLiga antes de concluir que não haverá partida."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Real Madrid?",
+      "a": "Quando houver canal confirmado para o próximo jogo do Real Madrid, ele aparece no painel de transmissões com a fonte. Antes disso, consulte a grade oficial das emissoras com direitos da competição no Brasil, que mudam por torneio e por temporada."
+    },
+    {
+      "q": "Como acompanhar Real Madrid quando não há transmissão confirmada?",
+      "a": "Use os canais oficiais do clube e da LaLiga para resultados, escalações e horários, e o site da UEFA nas competições europeias. Destaques autorizados costumam ser publicados pelos próprios organizadores."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Real Madrid",
+      "url": "https://www.realmadrid.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "LaLiga",
+      "url": "https://www.laliga.com/",
+      "supports": "calendário e horários do campeonato espanhol"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário das competições europeias"
+    }
+  ]
+}

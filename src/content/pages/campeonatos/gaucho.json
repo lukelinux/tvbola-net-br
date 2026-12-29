@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/gaucho/",
+  "lead": "A agenda do Campeonato Gaúcho no TVBola mostra os jogos confirmados pela Federação Gaúcha de Futebol, sempre em horário de Brasília. Sem comprovação de quem exibe a partida, a indicação é “transmissão ainda não confirmada”. No Gauchão, o Gre-Nal pesa tanto na tabela quanto na definição de datas e estádios.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Gaúcha de Futebol (FGF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Rio Grande do Sul)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Gre-Nal (Grêmio x Internacional)"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FGF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Gaúcho?",
+      "body": "A agenda acima reúne os jogos do Gauchão confirmados pela FGF. O estadual costuma começar em janeiro e levar o torneio a várias regiões do Rio Grande do Sul, da Serra à Fronteira. Cada item mostra fase, mandante, visitante, cidade e horário de Brasília. Para jogos de outras competições no mesmo dia, consulte [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FGF publica a tabela da primeira fase e confirma horários rodada a rodada. O Gre-Nal costuma exigir planejamento de segurança e definição de estádio (Arena do Grêmio ou Beira-Rio), e isso pode atrasar o anúncio do horário. Partidas no interior podem mudar de local por condições do gramado. Conferimos cada data na fonte oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Gaúcho no Brasil?",
+      "body": "O painel acima só mostra canal comprovado. No Gauchão, a cobertura costuma combinar TV aberta regional, pay-per-view e canais oficiais na internet, com o Gre-Nal recebendo atenção especial na grade. Para entender cada meio, veja [TV Globo](/canais/globo/), [Premiere](/canais/premiere/) e [YouTube oficial](/canais/youtube-oficial/). O detentor do Gauchão em cada temporada depende de anúncio oficial.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Gaúchos que moram em outros estados devem verificar se o jogo aparece na TV aberta local ou apenas no pay-per-view. Em transmissões pela internet, confira se há restrição de região. A grade regional do Rio Grande do Sul costuma ser diferente da nacional. Não use sinal pirata, que é ilegal; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Gaúcho?",
+      "body": "O Campeonato Gaúcho, o Gauchão, é organizado pela FGF. Nas edições recentes, a divisão principal teve uma primeira fase de classificação seguida de mata-mata, com semifinais e final, e rebaixamento para a divisão de acesso.\n\nO Gre-Nal, entre Grêmio e Internacional, é o grande clássico do estado. Clubes do interior, de cidades como Caxias do Sul e Pelotas, completam a competição e buscam vagas em torneios nacionais. A participação de cada clube, o número de vagas e as datas são definidos pela FGF a cada edição.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Gaúcha de Futebol (FGF) |\n| Clássico | Gre-Nal (Grêmio x Internacional) |\n| Formato de referência | Primeira fase + semifinais e final (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FGF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Gaúcho",
+      "body": "O painel acima mostra a classificação da primeira fase, com a linha de corte para o mata-mata e a zona de rebaixamento, e depois o chaveamento. Para checar a situação de Grêmio, Internacional ou de um clube do interior, use a lista de [times de futebol](/times/) e a tabela oficial da FGF.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Gaúcho?",
+      "a": "O TVBola não confirmou canal para a edição atual do Gauchão. A exibição costuma ser regional na TV aberta, com jogos também em pay-per-view e na internet. Confira o anúncio da FGF e a grade da emissora do Rio Grande do Sul; quando houver comprovação, ela aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Gaúcho?",
+      "a": "Tabela, regulamento e resultados ficam no site oficial da Federação Gaúcha de Futebol. Observe a linha de corte para o mata-mata e a zona de rebaixamento. Para comparar o Gauchão com outros estaduais, veja o guia de [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Gaúcho está em Brasília?",
+      "a": "Sim. O TVBola mostra os horários em Brasília, mesmo fuso do Rio Grande do Sul. Assim, o horário exibido é o do estádio. Como o Brasil não adota horário de verão desde 2019, não há ajuste sazonal. Confirme alterações na tabela da FGF."
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,875 @@
+{
+  "$comment": "Rotas aprovadas individualmente para indexação após QA (e parecer jurídico, no caso de /apostas/). Somente essas entram no sitemap em produção. Formato: { \"path\": \"/times/flamengo/\", \"approvedBy\": \"Nome real\", \"approvedAt\": \"AAAA-MM-DD\", \"legalReview\": false } Um path terminado em * aprova todas as rotas com esse prefixo.",
+  "approved": [
+    {
+      "path": "/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/jogos-hoje/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/flamengo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/corinthians/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/palmeiras/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/sao-paulo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/santos/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/vasco/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/fluminense/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/botafogo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/atletico-mg/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/cruzeiro/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/gremio/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/internacional/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/bahia/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/vitoria/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/sport/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/fortaleza/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/ceara/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/athletico-pr/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/coritiba/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/goias/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/atletico-go/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/vila-nova/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/america-mg/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/juventude/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/bragantino/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/mirassol/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/santa-cruz/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/nautico/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/paysandu/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/remo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/avai/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/figueirense/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/chapecoense/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/criciuma/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/ponte-preta/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/guarani/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/novorizontino/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/parana/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/cuiaba/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/abc/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/america-rn/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/crb/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/csa/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/bota-sp/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/real-madrid/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/barcelona/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/atletico-madrid/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/manchester-united/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/manchester-city/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/liverpool/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/arsenal/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/chelsea/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/tottenham/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/newcastle/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/everton/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/aston-villa/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/bayern/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/borussia-dortmund/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/bayer-leverkusen/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/psg/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/marseille/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/lyon/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/juventus/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/inter-milao/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/milan/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/napoli/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/roma/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/lazio/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/benfica/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/sporting/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/porto/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/ajax/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/psv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/feyenoord/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/boca-juniors/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/river-plate/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/racing/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/independiente/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/penarol/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/nacional-uru/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/colo-colo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/inter-miami/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/al-nassr/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/times/al-hilal/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/brasileirao-serie-a/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/brasileirao-serie-b/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/brasileirao-serie-c/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/brasileirao-serie-d/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/copa-do-brasil/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/copa-do-nordeste/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/brasileirao-feminino/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/copinha/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/paulistao/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/carioca/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/mineiro/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/gaucho/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/baiano/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/cearense/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/pernambucano/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/paranaense/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/libertadores/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/sul-americana/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/copa-america/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/champions-league/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/europa-league/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/premier-league/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/la-liga/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/bundesliga/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/serie-a-italiana/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/ligue-1/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/liga-portugal/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/eredivisie/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/mls/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/copa-do-mundo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/eliminatorias/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/mundial-de-clubes/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/campeonatos/selecao-brasileira/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/onde-assistir/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/globo/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/sportv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/premiere/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/globoplay/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/ge-tv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/record/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/cazetv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/prime-video/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/espn/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/disney-plus/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/tnt-sports/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/hbo-max/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/paramount-plus/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/sbt/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/band/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/canal-goat/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/dazn/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/nosso-futebol/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/tv-brasil/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/fifa-plus/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/cbf-tv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/youtube-oficial/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/uol/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/n-sports/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/apple-tv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/tv-cultura/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/tve-bahia/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/canais/redetv/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/apostas/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/casas-de-apostas/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/legislacao/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/bets-autorizadas/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/saldos-e-restituicoes/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/fraudes-e-golpes/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/jogo-responsavel/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/odds/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/bonus/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/pagamentos-e-pix/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/aplicativos/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/apostas/loterias-e-quota-fixa/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "legalReview": true,
+      "note": "Liberado pelo responsável do projeto. Parecer jurídico formal não anexado ao repositório."
+    },
+    {
+      "path": "/sobre/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/politica-editorial/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/privacidade/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/contato/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/fontes/",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29"
+    },
+    {
+      "path": "/jogos/*",
+      "approvedBy": "Responsável do projeto (liberação para produção no chat, 29/12/2026)",
+      "approvedAt": "2026-12-29",
+      "note": "Páginas de partida geradas da agenda."
+    }
+  ]
+}

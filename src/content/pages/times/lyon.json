@@ -1,0 +1,93 @@
+{
+  "path": "/times/lyon/",
+  "lead": "A ficha acima mostra o próximo jogo do Lyon em horário de Brasília assim que houver confirmação oficial, com o canal no Brasil quando a transmissão for anunciada. Para conferir agora, use o [site oficial do Olympique Lyonnais](https://www.ol.fr/) e a [Ligue 1](https://ligue1.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Olympique Lyonnais"
+    },
+    {
+      "label": "Cidade",
+      "value": "Lyon, França"
+    },
+    {
+      "label": "Fundação",
+      "value": "1950"
+    },
+    {
+      "label": "Apelidos",
+      "value": "OL, Les Gones"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Ligue 1"
+    },
+    {
+      "label": "Clássico regional",
+      "value": "Derby du Rhône (Saint-Étienne)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Lyon?",
+      "body": "A ficha é atualizada quando o clube ou o organizador confirma a próxima partida do OL. Datas e horários podem mudar depois da tabela inicial, então confira de novo perto do jogo.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando preenchida, a ficha mostra data e hora já convertidas para Brasília, o adversário, a competição, se o jogo é em Lyon ou fora e a fonte da informação.\n\nLyon segue o horário da Europa Central, com horário de verão. O Brasil não adota essa mudança, então a diferença entre os relógios não é a mesma o ano inteiro."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Lyon ao vivo?",
+      "body": "O painel de transmissões mostra o canal do Lyon quando há confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "| O que conferir | Onde conferir |\n|---|---|\n| Competição | Ficha do próximo jogo |\n| Canal no Brasil | Grade oficial da emissora ou do app |\n| Acesso e plano | Página oficial do serviço |\n\nDireitos variam por competição e temporada. Veja também [canais de futebol](/canais/). Sinais não oficiais são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Lyon",
+      "body": "O Lyon disputa tradicionalmente a [Ligue 1](/campeonatos/ligue-1/) e a Copa da França. A participação em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), depende da classificação e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no estádio de Décines-Charpieu, na região metropolitana de Lyon, cujo nome comercial depende de patrocínio.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Lyon",
+      "body": "O Derby du Rhône, contra o Saint-Étienne, é o clássico regional, disputado quando os dois estão na mesma divisão. Na liga, os duelos com o [Paris Saint-Germain](/times/psg/) e o [Olympique de Marseille](/times/marseille/) estão entre os mais tradicionais.\n\nNo dia, confira os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Lyon hoje?",
+      "a": "Veja a ficha no topo da página. Se houver partida confirmada hoje, ela aparece em horário de Brasília. Se não, consulte o calendário oficial do Lyon ou a tabela da Ligue 1."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Lyon?",
+      "a": "A transmissão no Brasil depende da competição e dos direitos da temporada. Liga, Copa da França e torneios da UEFA podem estar em serviços diferentes. Com a confirmação oficial, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Lyon quando não há transmissão confirmada?",
+      "a": "Acompanhe o site oficial do Olympique Lyonnais e as centrais da Ligue 1 e da UEFA para placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Olympique Lyonnais",
+      "url": "https://www.ol.fr/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Ligue 1",
+      "url": "https://ligue1.com/",
+      "supports": "calendário do campeonato francês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

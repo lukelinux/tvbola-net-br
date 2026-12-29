@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/premier-league/",
+  "lead": "O TVBola mostra os próximos jogos da Premier League depois que a liga publica data e horário oficiais, convertidos para o horário de Brasília. Sem confirmação de quem exibe cada partida no Brasil, a indicação é “transmissão ainda não confirmada”. A tabela da temporada e as mudanças de data saem no site oficial da liga inglesa.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Premier League (liga formada pelos clubes)"
+    },
+    {
+      "label": "País",
+      "value": "Inglaterra"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "20 clubes, pontos corridos, turno e returno"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Premier League"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Premier League?",
+      "body": "A temporada inglesa vai, em geral, de agosto a maio e inclui rodadas na semana do Natal e do Ano-Novo, tradição do futebol local. A agenda acima mostra rodada, mandante, visitante, estádio e horário convertido para Brasília. Jogos de sábado à tarde em Londres costumam cair no fim da manhã ou no meio-dia aqui. Para outras partidas, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A Premier League divulga a tabela da temporada em junho, mas os dias e horários definitivos são fixados em lotes, de acordo com as escolhas das emissoras britânicas e com os compromissos europeus dos clubes. Por isso, um jogo marcado para sábado pode passar para domingo ou segunda. Só confirmamos depois do anúncio oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Premier League no Brasil?",
+      "body": "O painel acima só mostra canal comprovado para o Brasil. A liga inglesa costuma vender os direitos brasileiros em pacote para um grupo de mídia, com jogos em TV fechada e streaming, mas o detentor muda de ciclo para ciclo. Para entender o que cada serviço exige, veja [ESPN](/canais/espn/) e [Disney+](/canais/disney-plus/), sem que isso comprove o ciclo atual.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que verificar: se o plano de TV por assinatura inclui o canal com o jogo, se o streaming exige plano específico de esportes e se a partida está ao vivo ou só em reprise. Em viagens ao Reino Unido, jogos de sábado às 15h locais tradicionalmente não são exibidos lá. IPTV pirata é ilegal; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Premier League?",
+      "body": "A Premier League é a primeira divisão do futebol inglês, organizada pela própria liga, formada pelos clubes participantes. O formato é estável: 20 clubes em pontos corridos, turno e returno, 38 rodadas. Os três últimos são rebaixados para a Championship, a segunda divisão, e três clubes sobem dela.\n\nA temporada segue o calendário europeu, em geral de agosto a maio, com rodadas também no período de festas de fim de ano. As vagas inglesas em competições da UEFA dependem da posição na tabela e de regras da UEFA para cada temporada. Entre os clássicos mais conhecidos estão o dérbi de Manchester (City x United), o dérbi do norte de Londres (Arsenal x Tottenham) e o dérbi de Merseyside (Liverpool x Everton).\n\n| Item | O que saber |\n|---|---|\n| Organizador | Premier League |\n| Formato | 20 clubes, pontos corridos, 38 rodadas |\n| Rebaixamento | Três últimos caem para a Championship |\n| Calendário | Temporada europeia (em geral, agosto a maio) |\n| Temporada vigente | Confirmar no site oficial da Premier League |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Premier League",
+      "body": "A tabela da Premier League é única, com pontos, saldo e gols marcados. O painel acima mostra a classificação com a data da atualização. Na leitura, observe três faixas: o topo, que leva a competições da UEFA; o meio da tabela; e as três últimas posições, de rebaixamento. Confira critérios de desempate no regulamento da liga.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Premier League?",
+      "a": "O TVBola ainda não confirmou canal para a temporada atual. A Premier League licencia os direitos para o Brasil por ciclos de algumas temporadas, normalmente com jogos em TV fechada e streaming. Confira o anúncio do detentor e a grade semanal; quando houver prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Premier League?",
+      "a": "A classificação oficial está no [site oficial da Premier League](https://www.premierleague.com/), com pontos, saldo e gols. Observe as três últimas posições, de rebaixamento para a Championship, e o topo, que leva a torneios da UEFA. Para clubes ingleses, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Premier League está em Brasília?",
+      "a": "Sim. O TVBola converte para o horário de Brasília. Com o Brasil sem horário de verão, a diferença para o Reino Unido é de três horas no inverno britânico e de quatro horas entre o fim de março e o fim de outubro. Um jogo às 15h em Londres, portanto, começa ao meio-dia ou às 11h em Brasília."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário, tabela e regras da Premier League"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+---
+import type { RouteDef } from '../types';
+import EntityCard from './EntityCard.astro';
+import { entityName, slugOf } from '../utils/routes';
+import { channelAccessLabel } from '../data/taxonomy';
+import { initials, hashTone } from '../utils/text';
+import { channelLogo } from '../utils/logos';
+interface Props { route: RouteDef }
+const { route } = Astro.props;
+const name = entityName(route);
+---
+<EntityCard href={route.path} name={name} sub={channelAccessLabel(route.silo)} badge={initials(name)} tone={hashTone(slugOf(route.path)) + 2} img={channelLogo(slugOf(route.path))?.src} />

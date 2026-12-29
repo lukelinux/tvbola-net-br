@@ -1,0 +1,89 @@
+{
+  "path": "/times/america-mg/",
+  "lead": "O próximo jogo do América-MG ainda não foi confirmado em fonte oficial: data, horário e canal seguem em aberto. A ficha desta página fica vazia até que o clube, a CBF ou a Federação Mineira publiquem a partida. Para saber quando o Coelho joga, consulte o calendário oficial do América Mineiro; com a confirmação, o jogo aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "América Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Belo Horizonte (MG)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1912"
+    },
+    {
+      "label": "Apelido",
+      "value": "Coelho"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Mineira de Futebol (FMF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de América-MG?",
+      "body": "O nome oficial do clube é América Futebol Clube; \"América-MG\" e \"América Mineiro\" servem para diferenciá-lo de outros Américas do país, como os de Natal e do Rio. Na ficha acima, o próximo jogo aparece apenas quando é publicado pelo organizador. Hoje ela mostra o aviso de ausência de partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com o jogo confirmado, a ficha informa data e horário de Brasília, adversário, competição, rodada e mando. O América costuma mandar seus jogos no Independência, no bairro Horto, em Belo Horizonte, mas o local é confirmado partida a partida. Horários podem ser alterados pelo organizador depois da tabela."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir América-MG ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só indica onde assistir o América-MG ao vivo quando há confirmação oficial. Clubes que alternam de divisão costumam mudar também de parceiro de transmissão, então nunca presuma que o canal do ano passado vale para este.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Procure o jogo na grade oficial da emissora ou do streaming e confirme no comunicado do clube ou do organizador. Em seguida, verifique o tipo de acesso: sinal aberto, TV paga, streaming por assinatura ou pay-per-view. Os direitos mudam por competição e por edição. IPTV pirata é ilegal e inseguro. A página de [canais de futebol](/canais/) explica cada formato."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de América-MG",
+      "body": "| Competição mais comum | Organizador | Observação |\n|---|---|---|\n| [Campeonato Mineiro](/campeonatos/mineiro/) | FMF | início da temporada |\n| [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou [Série B](/campeonatos/brasileirao-serie-b/) | CBF | divisão definida pela edição anterior |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | CBF | mata-mata nacional |\n\nConfira a divisão e as fases na tabela oficial da edição vigente. As partidas confirmadas do dia ficam na página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar América-MG",
+      "body": "O Coelho divide Belo Horizonte com dois rivais de grande torcida: o [Atlético-MG](/times/atletico-mg/) e o [Cruzeiro](/times/cruzeiro/). Os confrontos com ambos fazem parte da tradição do futebol mineiro, sobretudo no estadual. O verde e branco e o mascote do coelho são as marcas mais reconhecidas do clube.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de América-MG hoje?",
+      "a": "Veja a ficha do topo: com partida confirmada, ela mostra data e horário de Brasília. Se indicar que não há jogo, consulte o site oficial do América e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de América-MG?",
+      "a": "Depende da competição e do acordo de direitos da edição vigente. O canal entra na ficha depois de aparecer na grade oficial da emissora ou em comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar América-MG quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do América, as tabelas da CBF e da FMF e as rádios de Belo Horizonte. Aplicativos oficiais de competição mostram o andamento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do América Futebol Clube",
+      "url": "https://www.americafc.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Mineira de Futebol (FMF)",
+      "url": "https://www.fmf.com.br/",
+      "supports": "organização do Campeonato Mineiro e tabelas estaduais"
+    }
+  ]
+}

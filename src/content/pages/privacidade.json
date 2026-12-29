@@ -1,0 +1,60 @@
+{
+  "path": "/privacidade/",
+  "lead": "O TVBola é um site estático: não usa cookies de análise ou de publicidade e não tem formulários que coletem dados pessoais. A hospedagem pode registrar dados técnicos de acesso para segurança e entrega das páginas. Esta política explica esses registros e os seus direitos pela LGPD.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Quais dados são tratados e por quê?",
+      "body": "O TVBola não pede cadastro, login nem preenchimento de formulário. O único tratamento são os registros técnicos gerados ao acessar qualquer site, como endereço IP, data e hora da requisição e identificação do navegador (user agent). A finalidade é garantir a segurança e a entrega das páginas.",
+      "subsections": [
+        {
+          "heading": "Responsabilidades, evidência e atualização",
+          "body": "Esta política descreve apenas recursos efetivamente ativos no site. Se um novo recurso que trate dados for adicionado, esta página será atualizada antes de ele entrar no ar, com a finalidade e a base legal do tratamento."
+        }
+      ]
+    },
+    {
+      "heading": "Há cookies, terceiros ou retenção?",
+      "body": "- **Cookies**: o site não usa cookies de análise de audiência nem de publicidade.\n- **Terceiros**: a hospedagem é feita pela Cloudflare Pages, que pode processar registros técnicos de acesso para segurança, prevenção de abusos e entrega de conteúdo, conforme a [política de privacidade da Cloudflare](https://www.cloudflare.com/privacypolicy/).\n- **Retenção**: o TVBola não mantém base própria de dados pessoais; o prazo de guarda dos registros técnicos segue a política do provedor de hospedagem."
+    },
+    {
+      "heading": "Quais direitos o titular possui?",
+      "body": "A [Lei Geral de Proteção de Dados (Lei nº 13.709/2018)](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm) garante ao titular, entre outros, os direitos de confirmar a existência de tratamento, acessar, corrigir e pedir a eliminação de dados, e obter informações sobre compartilhamento. Orientações oficiais estão no site da [Autoridade Nacional de Proteção de Dados (ANPD)](https://www.gov.br/anpd/pt-br)."
+    },
+    {
+      "heading": "Como falar com o responsável?",
+      "body": "Pedidos sobre privacidade seguem pela página [Contato e correções](/contato/). Saiba mais sobre o projeto em [Sobre o TVBola](/sobre/) e sobre nossas práticas na [Política editorial](/politica-editorial/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "O site utiliza cookies?",
+      "a": "Não. O TVBola não usa cookies de análise de audiência nem de publicidade. Se algum cookie for adicionado no futuro, esta política será atualizada antes, informando finalidade e opções de controle."
+    },
+    {
+      "q": "Como exercer direitos de titular?",
+      "a": "Faça o pedido pelo canal oficial da página de contato. Como o site não mantém cadastro, os registros técnicos de acesso ficam com o provedor de hospedagem, conforme a política dele."
+    },
+    {
+      "q": "Como é feita a retenção de dados?",
+      "a": "O TVBola não guarda base própria de dados pessoais. Os registros técnicos de acesso são processados pela hospedagem, e o prazo de retenção segue a política do provedor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Lei nº 13.709/2018 (LGPD), Planalto",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm",
+      "supports": "direitos do titular de dados pessoais"
+    },
+    {
+      "label": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br",
+      "supports": "orientações oficiais sobre proteção de dados"
+    },
+    {
+      "label": "Política de privacidade da Cloudflare",
+      "url": "https://www.cloudflare.com/privacypolicy/",
+      "supports": "tratamento de registros técnicos pelo provedor de hospedagem"
+    }
+  ]
+}

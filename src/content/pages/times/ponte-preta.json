@@ -1,0 +1,88 @@
+{
+  "path": "/times/ponte-preta/",
+  "lead": "O próximo jogo da Ponte Preta aparece na ficha abaixo assim que for confirmado por fonte oficial: data, horário de Brasília, adversário, competição e mando. Para o calendário da Macaca, consulte os canais oficiais do clube de Campinas, a Federação Paulista de Futebol e a CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Associação Atlética Ponte Preta"
+    },
+    {
+      "label": "Cidade",
+      "value": "Campinas (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1900"
+    },
+    {
+      "label": "Apelido",
+      "value": "Macaca"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Dérbi Campineiro, contra o Guarani"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Ponte Preta?",
+      "body": "A ficha do topo é o ponto de partida. Ela mostra a partida quando está publicada na tabela oficial, sem estimativas.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando houver jogo confirmado, a ficha mostra:\n\n- data e horário de Brasília, o mesmo fuso de Campinas;\n- adversário e rodada, conforme a tabela do organizador;\n- competição, seja o estadual, o Brasileiro ou a Copa do Brasil;\n- mando, indicando se a Macaca joga em casa ou fora.\n\nSemana de Dérbi Campineiro costuma ter atenção redobrada a horários, porque segurança pública e organizador podem ajustar data e portões. Para o panorama do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Ponte Preta ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, lista o canal quando houver confirmação oficial daquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "A Ponte Preta já disputou diferentes séries do Campeonato Brasileiro, e cada série tem acordos de transmissão próprios. Em divisões inferiores, a exibição pode ser mais fragmentada, com jogos em streaming, em canal pago ou sem transmissão. No Paulistão, vale o contrato da FPF para a edição.\n\nPara conferir um jogo específico, procure o anúncio do clube ou do detentor dos direitos e confirme na grade oficial da emissora ou plataforma, observando se o acesso é aberto ou pago. O guia de [onde assistir futebol](/onde-assistir/) explica esses formatos. IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Ponte Preta",
+      "body": "| Competição | Organizador | Observação |\n|---|---|---|\n| [Campeonato Paulista](/campeonatos/paulistao/) | FPF | a divisão estadual também depende da edição anterior |\n| Campeonato Brasileiro | CBF | série definida por acesso e rebaixamento |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | CBF | vaga conforme critérios de cada ano |\n\nPara a série nacional, confira a edição vigente nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou na tabela da CBF.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Ponte Preta",
+      "body": "O grande clássico da Ponte Preta é o Dérbi Campineiro, contra o [Guarani](/times/guarani/), rival da mesma cidade. O confronto só acontece quando os dois clubes estão na mesma competição e divisão, por isso nem toda temporada tem Dérbi.\n\nAs cores são o preto e o branco. A Ponte costuma mandar jogos no Estádio Moisés Lucarelli, em Campinas, conhecido como Majestoso; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Ponte Preta hoje?",
+      "a": "Veja a ficha do próximo jogo no topo. Se houver partida com a data de hoje, ela está confirmada por fonte oficial, com horário de Brasília. Se não houver jogo listado, os canais oficiais do clube informam mudanças."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Ponte Preta?",
+      "a": "O canal é informado quando o detentor dos direitos ou o clube anuncia a transmissão. A partir daí, o painel de transmissões confirmadas mostra o nome e a fonte. Contratos variam por competição, série e fase."
+    },
+    {
+      "q": "Como acompanhar Ponte Preta quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais da Ponte Preta para escalação e atualizações, confira data e local na tabela da FPF ou da CBF e procure narração em rádios de Campinas com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "path": "/times/vila-nova/",
+  "lead": "Para saber quando o Tigrão joga, consulte o calendário do Vila Nova Futebol Clube e as tabelas da CBF e da Federação Goiana. Quando a partida for publicada, a ficha desta página mostra data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Vila Nova Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Goiânia (GO)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1943"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Tigrão, Colorado goiano"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Goiana de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Vila Nova?",
+      "body": "O nome vem do bairro Vila Nova, em Goiânia, onde o clube tem sua casa. A ficha acima mostra o próximo compromisso do Tigrão quando ele é publicado oficialmente.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida for confirmada, a ficha informará data e horário de Brasília (o fuso seguido hoje em Goiânia), adversário, competição, rodada e mando. O Vila Nova costuma mandar jogos no Estádio Onésio Brasileiro Alvarenga, o OBA, mas pode levar partidas para outros estádios da capital. O local é confirmado em cada jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Vila Nova ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, indica onde assistir o Vila Nova ao vivo quando há confirmação oficial do canal.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "- Procure a partida na grade oficial da emissora ou do serviço de streaming.\n- Confira o comunicado do clube ou do organizador.\n- Verifique se o seu acesso (aberto, TV paga, streaming ou pay-per-view) cobre a exibição.\n\nDireitos mudam por competição, fase e edição. IPTV pirata é ilegal e inseguro. A página de [canais de futebol](/canais/) e o guia de [onde assistir futebol](/onde-assistir/) explicam as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Vila Nova",
+      "body": "O calendário colorado costuma reunir o Campeonato Goiano, organizado pela Federação Goiana de Futebol, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional muda conforme a campanha anterior e deve ser conferida nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). A tabela oficial de cada torneio confirma a participação.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Vila Nova",
+      "body": "O clássico contra o [Goiás](/times/goias/) é a rivalidade mais antiga e popular do Vila Nova. O Tigrão também enfrenta o [Atlético-GO](/times/atletico-go/) nos duelos entre os grandes de Goiânia. O vermelho do uniforme explica o apelido Colorado goiano. Para ver as partidas confirmadas do dia, use [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Vila Nova hoje?",
+      "a": "A ficha no topo mostra o jogo do dia quando ele é confirmado oficialmente. Se ela indicar que não há partida, consulte o site oficial do Vila Nova e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Vila Nova?",
+      "a": "Depende do torneio e dos direitos daquela edição. O canal aparece aqui depois de conferido na grade oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Vila Nova quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Vila Nova, as tabelas da CBF e da Federação Goiana e as rádios de Goiânia. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Vila Nova Futebol Clube",
+      "url": "https://www.vilanovafc.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/",
+      "supports": "organização do Campeonato Goiano e tabelas estaduais"
+    }
+  ]
+}

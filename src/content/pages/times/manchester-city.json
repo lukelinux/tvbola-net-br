@@ -1,0 +1,89 @@
+{
+  "path": "/times/manchester-city/",
+  "lead": "A ficha acima mostra o próximo jogo do Manchester City com data, horário de Brasília e fonte assim que houver confirmação, e o canal no Brasil quando a transmissão for anunciada. Para conferir antes, use o [site oficial do Manchester City](https://www.mancity.com/) e a tabela da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Manchester City Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Manchester, Inglaterra"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Citizens, Sky Blues"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Manchester derby (Manchester United)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Manchester City?",
+      "body": "A ficha do próximo jogo, acima, exibe uma partida do City depois que data, horário e local são confirmados oficialmente.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando preenchida, a ficha mostra:\n\n- **Data e horário** já convertidos para Brasília;\n- **Adversário** e **mando** (em casa ou fora);\n- **Competição** e fase ou rodada;\n- **Fonte** da confirmação.\n\nA Inglaterra adota horário de verão em parte do ano, e o Brasil não. Assim, a diferença entre Manchester e Brasília muda conforme a época; o horário que mostramos parte sempre da hora local oficial, convertida para America/Sao_Paulo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Manchester City ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando a emissora, a plataforma ou o organizador confirma o jogo do Manchester City no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Cada competição tem seu próprio contrato de direitos no Brasil, e esses contratos mudam com o tempo. Um jogo da Premier League pode estar em um serviço; uma partida europeia, em outro. Por isso, confira a grade oficial no dia, ver se o acesso é aberto, pago ou por streaming e se o plano inclui o jogo.\n\nO guia [onde assistir futebol](/onde-assistir/) mostra esse passo a passo. Evite sinais piratas: são ilegais e expõem o aparelho a golpes."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Manchester City",
+      "body": "Os Citizens disputam tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas nacionais da FA. A participação na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio da UEFA depende da classificação e deve ser checada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Etihad Stadium, no leste de Manchester.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Manchester City",
+      "body": "O Manchester derby, contra o [Manchester United](/times/manchester-united/), é o clássico da cidade. Nos últimos anos, os confrontos com o [Liverpool](/times/liverpool/) também ganharam peso na disputa do campeonato inglês.\n\nNo dia do jogo, confira a lista de [jogos de hoje](/jogos-hoje/) para ver o horário de Brasília já convertido.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Manchester City hoje?",
+      "a": "Veja a ficha no topo da página. Se ela mostrar uma partida com a data de hoje, o jogo está confirmado; se indicar que não há jogo confirmado, consulte o calendário oficial do Manchester City ou da Premier League."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Manchester City?",
+      "a": "A transmissão no Brasil depende da competição e dos direitos vigentes. Assim que houver confirmação oficial, o canal aparece no painel de transmissões com a fonte."
+    },
+    {
+      "q": "Como acompanhar Manchester City quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e o aplicativo oficiais do clube e a central de partidas da Premier League ou da UEFA. Placar, escalações e melhores momentos autorizados costumam ser publicados ali."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Manchester City",
+      "url": "https://www.mancity.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

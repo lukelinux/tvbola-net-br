@@ -1,0 +1,50 @@
+{
+  "path": "/times/",
+  "lead": "Este diretório reúne times de futebol do Brasil e do exterior, organizados por estado e por país. Procure pelo nome oficial ou pelo apelido mais conhecido e abra a página do clube para ver a agenda confirmada e as formas oficiais de acompanhar cada partida, sempre com horário de Brasília.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Times brasileiros por estado",
+      "body": "Os cards acima agrupam os clubes brasileiros pelo estado da sede, de São Paulo e Rio de Janeiro a Pará, Rio Grande do Norte e Mato Grosso. Assim você encontra rápido, por exemplo, o [Flamengo](/times/flamengo/) no Rio, o [Bahia](/times/bahia/) em Salvador ou o [Paysandu](/times/paysandu/) em Belém.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na página de cada clube, a ficha do próximo jogo mostra data, horário de Brasília, adversário, competição e mando de campo, quando confirmados pelo organizador. Se a tabela ainda não saiu, a ficha aparece sem partida até a publicação oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Clubes internacionais por país",
+      "body": "Clubes da Europa, da América do Sul e de outros países aparecem separados por país, como Espanha, Inglaterra, Itália, Argentina e Uruguai. Exemplos: [Real Madrid](/times/real-madrid/), [Liverpool](/times/liverpool/) e [Boca Juniors](/times/boca-juniors/). Os horários desses jogos são exibidos já convertidos para Brasília.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O canal de uma partida só aparece quando a transmissão no Brasil foi confirmada pelo organizador ou pela grade oficial da emissora. Indicamos também o tipo de acesso: TV aberta, assinatura ou streaming. Direitos mudam por competição, fase e plano; veja os [canais de futebol](/canais/) e o guia [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como encontrar os jogos do seu clube?",
+      "body": "1. Localize o clube no diretório ou pela busca.\n2. Abra a página do time e confira a ficha do próximo jogo.\n3. Verifique o status (confirmado, adiado, cancelado ou pendente) e o horário da última verificação.\n4. Confirme pelo link da fonte oficial.\n\nPara ver todas as partidas do dia, acesse [jogos de hoje](/jogos-hoje/). O passo a passo da checagem está em [Como verificamos as fontes](/fontes/)."
+    },
+    {
+      "heading": "Campeonatos relacionados",
+      "body": "A participação de cada clube muda a cada edição, com acessos, rebaixamentos e vagas continentais. Por isso, as competições da temporada vigente são indicadas na página do clube conforme a tabela oficial. Navegue por torneio em [campeonatos de futebol](/campeonatos/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como procurar um clube por apelido?",
+      "a": "Digite o apelido na busca do site, como \"Timão\", \"Verdão\" ou \"Galo\". A busca reconhece o nome oficial e apelidos tradicionais cadastrados e leva à página do clube correspondente."
+    },
+    {
+      "q": "O diretório inclui futebol internacional?",
+      "a": "Sim. Além dos times brasileiros, o diretório inclui clubes da Europa, da América do Sul e de outras ligas, separados por país. Os horários dos jogos no exterior aparecem convertidos para o horário de Brasília."
+    },
+    {
+      "q": "Onde conferir o próximo jogo?",
+      "a": "Na página do clube, a ficha do próximo jogo mostra data, horário, adversário, competição e fonte. Confirme sempre no site oficial do organizador ou do clube, especialmente perto da data, porque horários podem mudar."
+    }
+  ],
+  "sources": []
+}

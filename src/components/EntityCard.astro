@@ -1,0 +1,11 @@
+---
+interface Props { href: string; name: string; sub?: string; badge: string; tone?: number; img?: string | null }
+const { href, name, sub, badge, tone = 0, img = null } = Astro.props;
+const tones = ['#16233a', '#0a6b43', '#3a2f6b', '#7a3412', '#14535e', '#5b2240', '#2f4f1a', '#40464f'];
+---
+<a class="entity-card" href={href}>
+  {img
+    ? <img class="crest" src={img} width="40" height="40" alt="" loading="lazy" decoding="async" />
+    : <span class="badge" style={`background:${tones[tone % tones.length]}`} aria-hidden="true">{badge}</span>}
+  <span><span class="name">{name}</span>{sub && <span class="sub">{sub}</span>}</span>
+</a>

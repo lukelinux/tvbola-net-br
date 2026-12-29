@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/brasileirao-feminino/",
+  "lead": "O TVBola mostra os jogos do Brasileirão Feminino confirmados no calendário oficial da CBF, com horário de Brasília. Sem canal comprovado para a partida, a indicação é “transmissão ainda não confirmada”. A competição é dividida em séries, e a cobertura costuma se espalhar entre TV, streaming e canais oficiais, e a divisão de exibição pode mudar de uma série para outra.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional (Brasil)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Futebol feminino, séries A1, A2 e A3"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Brasileirão Feminino?",
+      "body": "A agenda acima reúne os jogos das séries femininas confirmados pela CBF. Como A1, A2 e A3 podem ter rodadas no mesmo fim de semana, cada item informa a série, além de fase, mandante, visitante, estádio e horário de Brasília. Jogos femininos às vezes acontecem em estádios menores ou em centros de treinamento dos clubes. Para o panorama do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CBF publica a tabela de cada série separadamente e detalha os horários por rodada. Pausas para datas FIFA da seleção feminina interrompem o calendário, e jogos podem ser remarcados para encaixe na grade de exibição. Só marcamos como confirmada a data presente no detalhamento oficial; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Brasileirão Feminino no Brasil?",
+      "body": "No futebol feminino, a cobertura costuma ser mais pulverizada: parte dos jogos em TV aberta ou fechada, parte em streaming, emissoras públicas ou canais oficiais na internet. O painel acima só mostra canal com comprovação. Para conhecer os meios citados com frequência, veja [SporTV](/canais/sportv/), [TV Brasil](/canais/tv-brasil/), [N Sports](/canais/n-sports/) e [CBF TV](/canais/cbf-tv/). Quem exibe cada jogo da edição atual depende do anúncio oficial.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que conferir: se o jogo da sua série favorita tem exibição, se ela é aberta para todo o país e se o serviço de streaming exige cadastro ou assinatura. Na A2 e na A3, a transmissão pode ficar a cargo de clubes e canais institucionais. Evite sinais piratas, que são ilegais; orientações em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Brasileirão Feminino?",
+      "body": "O Campeonato Brasileiro Feminino é organizado pela CBF e dividido em séries (A1, A2 e, nas edições recentes, A3), com acesso e rebaixamento entre elas. Na A1, a elite, o regulamento das edições recentes previu uma primeira fase em pontos corridos e, depois, mata-mata entre as mais bem colocadas até a final.\n\nA CBF também organiza outras competições femininas, como torneios de base e a Supercopa, cujas datas e formatos mudam a cada temporada. Número de clubes, classificados para o mata-mata, critérios de desempate e datas valem somente para a edição descrita no regulamento oficial.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Futebol feminino adulto |\n| Divisões | A1 (elite), A2 e A3 nas edições recentes |\n| Formato de referência da A1 | Pontos corridos + mata-mata (edições recentes) |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Brasileirão Feminino",
+      "body": "Na A1, a primeira fase tem uma tabela de pontos corridos; depois vem o chaveamento entre as classificadas. As séries A2 e A3 costumam ter fórmulas próprias, com grupos e mata-mata. O painel acima mostra a fase em andamento e a data de atualização. Para acompanhar um clube específico, consulte a lista de [times de futebol](/times/) e o site da CBF.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Brasileirão Feminino?",
+      "a": "Não há canal confirmado para a edição atual. A exibição das competições femininas costuma se espalhar entre TV, streaming e canais oficiais, e pode variar por série e por fase. Confira o anúncio da CBF ou do serviço antes da rodada; com comprovação, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como consultar a tabela atual de Brasileirão Feminino?",
+      "a": "Veja as tabelas de cada série no [site oficial da CBF](https://www.cbf.com.br/), que também publica o regulamento. Confirme qual série e qual fase estão em andamento antes de interpretar a classificação. Para seguir um clube específico, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Brasileirão Feminino está em Brasília?",
+      "a": "Sim. Todo horário exibido no TVBola está em Brasília. Partidas em estados com fuso diferente continuam listadas no horário de Brasília. Jogos do Brasileirão Feminino às vezes têm horário ajustado pela grade de exibição; confira o detalhamento oficial da CBF perto da data."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

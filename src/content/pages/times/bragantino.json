@@ -1,0 +1,84 @@
+{
+  "path": "/times/bragantino/",
+  "lead": "Quando o Red Bull Bragantino tiver partida confirmada, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela informar que não há jogo confirmado, ainda não existe partida ou canal comprovado por fonte oficial. Nesse cenário, as referências de calendário são os canais oficiais do clube de Bragança Paulista, a tabela da CBF e a da Federação Paulista de Futebol.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Red Bull Bragantino"
+    },
+    {
+      "label": "Cidade",
+      "value": "Bragança Paulista (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1928, como Clube Atlético Bragantino"
+    },
+    {
+      "label": "Apelido",
+      "value": "Massa Bruta"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Red Bull Bragantino?",
+      "body": "A ficha é alimentada apenas com informação confirmada. Sem confirmação, o espaço mostra um aviso em vez de uma previsão.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, confira na ficha:\n\n- **Data e horário**: sempre em horário de Brasília, o mesmo de Bragança Paulista;\n- **Adversário e rodada**: conforme a tabela publicada pelo organizador;\n- **Competição**: estadual, Brasileiro, Copa do Brasil ou torneio continental, quando o clube estiver na edição;\n- **Mando**: se o Massa Bruta joga em casa ou como visitante.\n\nPartidas disputadas fora do Brasil também aparecem convertidas para Brasília. A página de [jogos de hoje](/jogos-hoje/) reúne todas as partidas do dia."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Red Bull Bragantino ao vivo?",
+      "body": "O painel acima desta seção só lista uma transmissão quando o canal estiver confirmado para aquele jogo. Painel vazio significa ausência de confirmação, não necessariamente ausência de transmissão.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O vínculo com o grupo Red Bull não faz os jogos irem automaticamente para canais próprios da empresa: quem exibe cada partida é definido pelo contrato da competição. Por isso, a verificação muda conforme o torneio.\n\n| Situação | O que verificar |\n|---|---|\n| Jogo do estadual | anúncio da FPF e do clube sobre a transmissão |\n| Jogo do Brasileiro ou da Copa do Brasil | comunicado do detentor dos direitos e grade oficial |\n| Jogo continental | comunicado do organizador e da emissora no Brasil |\n\nConfira também se o acesso é aberto, pago ou exige plano de streaming. O guia de [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/) ajudam nessa checagem. Não use IPTV pirata ou links não autorizados."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Red Bull Bragantino",
+      "body": "No início da temporada, o [Campeonato Paulista](/campeonatos/paulistao/) costuma ocupar as datas do clube; depois entram as competições nacionais. A série do Brasileiro depende do desempenho na edição anterior, então confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/). A [Copa do Brasil](/campeonatos/copa-do-brasil/) e eventuais torneios continentais dependem de classificação ou de critério do organizador.\n\nDatas de rodada podem ser alteradas para encaixar jogos de outras competições. Quando isso ocorre, a ficha do próximo jogo é atualizada somente depois da publicação oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Red Bull Bragantino",
+      "body": "O clube não tem um rival da mesma cidade com histórico equivalente aos grandes clássicos paulistas. Pela proximidade geográfica, os jogos contra [Ponte Preta](/times/ponte-preta/) e [Guarani](/times/guarani/), de Campinas, têm apelo regional no interior.\n\nO clube adotou o nome Red Bull Bragantino após a parceria com o grupo Red Bull, no fim da década de 2010; em buscas antigas, ainda aparece como Bragantino ou Clube Atlético Bragantino. Costuma mandar jogos no Estádio Nabi Abi Chedid, em Bragança Paulista, mas o local de cada partida deve ser confirmado na ficha oficial do jogo.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Red Bull Bragantino hoje?",
+      "a": "A ficha do próximo jogo responde: se houver partida confirmada para hoje, ela aparece com horário de Brasília e competição. Se a ficha disser que não há jogo confirmado, não há partida do Red Bull Bragantino anunciada para a data. Confira também os canais oficiais do clube para mudanças de última hora."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Red Bull Bragantino?",
+      "a": "Depende do anúncio oficial para aquela partida. O painel de transmissões confirmadas mostra o canal assim que o detentor dos direitos ou o clube divulgar a informação. Até lá, a emissora fica em aberto, porque os direitos variam por competição, fase e plano de acesso."
+    },
+    {
+      "q": "Como acompanhar Red Bull Bragantino quando não há transmissão confirmada?",
+      "a": "Acompanhe os perfis e o site oficial do clube, que costumam divulgar escalação e atualizações durante o jogo, e consulte a tabela da FPF ou da CBF para data e local. Programas esportivos e rádios podem trazer narração ou boletins; confira a programação oficial de cada um."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

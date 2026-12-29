@@ -1,0 +1,89 @@
+{
+  "path": "/times/psv/",
+  "lead": "O calendário do **PSV Eindhoven** está no site oficial do clube e no da Eredivisie; os jogos europeus, na UEFA. Quando houver confirmação, a ficha abaixo mostra data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "PSV Eindhoven"
+    },
+    {
+      "label": "Cidade",
+      "value": "Eindhoven, Países Baixos"
+    },
+    {
+      "label": "Fundação",
+      "value": "1913"
+    },
+    {
+      "label": "Origem",
+      "value": "Clube ligado historicamente à Philips"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Philips Stadion"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de PSV Eindhoven?",
+      "body": "A ficha acima é a fonte rápida: com partida confirmada, mostra data, horário de Brasília, adversário, competição, mando e fonte. Antes disso, consulte as fontes oficiais abaixo.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O PSV costuma mandar seus jogos no Philips Stadion, em Eindhoven, no sul dos Países Baixos. A sigla vem de Philips Sport Vereniging, associação esportiva criada no ambiente da empresa. Na Eredivisie, a liga pode alterar dia e hora de uma rodada por causa de competições europeias; confirme o horário perto da data."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir PSV Eindhoven ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há anúncio oficial para o jogo do PSV no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de liga holandesa e de torneios europeus mudam por edição, fase e território, e nem todo jogo tem transmissão no Brasil. Para confirmar:\n\n- comunicado de direitos da emissora ou plataforma;\n- grade oficial do dia;\n- exigência de assinatura ou plano.\n\nVeja como fazer em [onde assistir futebol](/onde-assistir/) e consulte [canais de futebol](/canais/). Sinais não oficiais e IPTV pirata são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de PSV Eindhoven",
+      "body": "O PSV disputa tradicionalmente a [Eredivisie](/campeonatos/eredivisie/) e a KNVB Beker, organizada pela federação holandesa. A participação na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio europeu depende da classificação anterior: verifique a edição vigente no site da UEFA.\n\nNo TVBola, todos os horários estão em horário de Brasília (America/Sao_Paulo). Como os Países Baixos adotam horário de verão, a diferença não é constante durante o ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar PSV Eindhoven",
+      "body": "Os jogos contra o [Ajax](/times/ajax/) e o [Feyenoord](/times/feyenoord/) são os grandes clássicos holandeses para o PSV: os três clubes formam o grupo que tradicionalmente disputa a liderança da Eredivisie. Contra o Ajax, o duelo opõe Eindhoven à capital.\n\n| Para quê | Fonte |\n| --- | --- |\n| Calendário do clube | Site oficial do PSV |\n| Rodadas da liga | Eredivisie |\n| Jogos europeus | UEFA |\n\nVeja também [jogos de hoje](/jogos-hoje/) e [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de PSV Eindhoven hoje?",
+      "a": "Confira a ficha desta página: jogo confirmado hoje aparece com horário de Brasília. Sem confirmação, consulte o calendário oficial do PSV ou o site da Eredivisie."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de PSV Eindhoven?",
+      "a": "A transmissão no Brasil depende de quem tem os direitos da competição naquela edição. Verifique o anúncio oficial e a grade da emissora."
+    },
+    {
+      "q": "Como acompanhar PSV Eindhoven quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do PSV e o site da Eredivisie para escalações e placar. Em jogos europeus, a UEFA também publica escalações e resultados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do PSV",
+      "url": "https://www.psv.nl/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Eredivisie",
+      "url": "https://eredivisie.nl/",
+      "supports": "calendário e horários oficiais da liga holandesa"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

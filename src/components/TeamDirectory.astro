@@ -1,0 +1,28 @@
+---
+import TeamCard from './TeamCard.astro';
+import { byTemplate } from '../utils/routes';
+import { STATE_NAMES } from '../data/taxonomy';
+import type { RouteDef } from '../types';
+
+/** Diretório de clubes: brasileiros por estado ou internacionais por país (silo aprovado). */
+interface Props { scope: 'brasil' | 'internacional'; headingLevel?: 'h3' | 'p' }
+const { scope, headingLevel = 'h3' } = Astro.props;
+const teams = byTemplate('team').filter((t) => (scope === 'brasil') === t.silo.startsWith('Brasil'));
+const groupKey = (t: RouteDef) => {
+  const loc = t.silo.split('/').pop()!.trim();
+  if (scope === 'brasil') {
+    const uf = loc.split(',').pop()!.trim();
+    return STATE_NAMES[uf] ? `${STATE_NAMES[uf]} (${uf})` : uf;
+  }
+  return loc.split(',').pop()!.trim();
+};
+const groups = new Map<string, RouteDef[]>();
+for (const t of teams) groups.set(groupKey(t), [...(groups.get(groupKey(t)) ?? []), t]);
+const H = headingLevel;
+---
+{[...groups.entries()].map(([g, ts]) => (
+  <div class="dir-group">
+    <H class="group-title">{g}</H>
+    <div class="grid grid-tight">{ts.map((t) => <TeamCard route={t} />)}</div>
+  </div>
+))}

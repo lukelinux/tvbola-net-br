@@ -1,0 +1,83 @@
+{
+  "path": "/times/remo/",
+  "lead": "O próximo jogo do Remo aparece na ficha abaixo assim que for confirmado por fonte oficial: data, horário de Brasília, adversário, competição e mando. O calendário do Leão Azul pode ser conferido nos canais do clube, na Federação Paraense de Futebol e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Clube do Remo"
+    },
+    {
+      "label": "Cidade",
+      "value": "Belém (PA)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1905"
+    },
+    {
+      "label": "Apelido",
+      "value": "Leão Azul"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paraense de Futebol"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Re-Pa, contra o Paysandu"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Remo?",
+      "body": "A ficha do topo é preenchida com a partida publicada pelo organizador.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo da ficha | O que mostra |\n|---|---|\n| Data e horário | horário de Brasília, o mesmo de Belém |\n| Adversário | conforme a tabela oficial |\n| Competição | Parazão, Brasileiro, Copa do Brasil ou torneio regional |\n| Mando | se o Leão joga em casa ou fora |\n\nSe a ficha estiver vazia, pode haver intervalo entre competições ou tabela ainda não detalhada. Para a agenda completa do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Remo ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista um canal quando há confirmação oficial daquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O Remo já disputou diferentes divisões nacionais, e a forma de exibição muda com a série. Fora da elite, é comum a transmissão ser regional ou fragmentada, com partidas em emissoras locais do Pará, em streaming, em canal pago ou sem exibição. O Parazão e os torneios regionais têm contratos próprios.\n\nPor isso, antes de procurar o jogo, confirme o anúncio do clube ou do detentor dos direitos, a grade oficial da emissora ou plataforma e o tipo de acesso. O guia de [onde assistir futebol](/onde-assistir/) explica os formatos. Sinais piratas são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Remo",
+      "body": "A temporada combina o Campeonato Paraense, organizado pela Federação Paraense de Futebol, com o Campeonato Brasileiro na série definida pela edição anterior. Confira a série vigente na tabela da CBF; as páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) servem de referência quando o clube estiver nelas.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) e a Copa Verde dependem de vaga obtida em cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Remo",
+      "body": "O grande clássico do Remo é o Re-Pa, contra o [Paysandu](/times/paysandu/), rivalidade centenária de Belém que mobiliza a cidade a cada encontro, seja no estadual, seja no Brasileiro quando os dois dividem a mesma série.\n\nO Remo usa o azul-marinho como cor principal, de onde vem o apelido Leão Azul. O clube costuma mandar jogos no Estádio Evandro Almeida, o Baenão, ou no Mangueirão em partidas de maior público; confirme o local na ficha oficial de cada jogo.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Remo hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela foi confirmada por fonte oficial. Se não houver jogo listado, os canais oficiais do clube informam mudanças."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Remo?",
+      "a": "O canal aparece no painel de transmissões confirmadas quando o clube ou o detentor dos direitos anunciar a partida. Os direitos variam por competição, série e região."
+    },
+    {
+      "q": "Como acompanhar Remo quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Remo para escalação e atualizações, confira data e local na tabela da Federação Paraense ou da CBF e procure narração em rádios de Belém com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

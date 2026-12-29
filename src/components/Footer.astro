@@ -1,0 +1,39 @@
+---
+import Logo from './Logo.astro';
+import { SITE } from '../data/site';
+import { byTemplate } from '../utils/routes';
+const year = new Date().getFullYear();
+const institutional = byTemplate('institutional');
+---
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="/"><Logo height={28} /></a>
+        <p>{SITE.tagline}.</p>
+      </div>
+      <nav aria-label="Navegue pelo TVBola">
+        <h2>Navegue</h2>
+        <ul>
+          <li><a href="/jogos-hoje/">Jogos de hoje</a></li>
+          <li><a href="/times/">Times de futebol</a></li>
+          <li><a href="/campeonatos/">Campeonatos</a></li>
+          <li><a href="/onde-assistir/">Onde assistir futebol</a></li>
+          <li><a href="/canais/">Canais oficiais</a></li>
+          <li><a href="/busca/">Buscar</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Institucional">
+        <h2>Institucional</h2>
+        <ul>{institutional.map((r) => <li><a href={r.path}>{r.h1}</a></li>)}</ul>
+      </nav>
+      <nav aria-label="Informação regulatória">
+        <h2>Regulação</h2>
+        <ul><li><a href="/apostas/">Apostas no Brasil: legislação, riscos e direitos</a></li></ul>
+      </nav>
+    </div>
+    <div class="footer-note">
+      <p>© {year} {SITE.name}. Horários no fuso de Brasília.</p>
+    </div>
+  </div>
+</footer>

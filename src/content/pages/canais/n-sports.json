@@ -1,0 +1,63 @@
+{
+  "path": "/canais/n-sports/",
+  "lead": "N Sports é um serviço esportivo (plataforma ou canal) cujo modelo de acesso deve ser confirmado nos canais oficiais do próprio serviço. Se uma partida está disponível depende dos direitos da edição vigente. Antes de procurar ou contratar, confirme com a fonte oficial do N Sports e com o organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma ou canal esportivo"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Canais indicados oficialmente pelo serviço"
+    },
+    {
+      "label": "Exigência",
+      "value": "A confirmar na fonte oficial"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de N Sports?",
+      "body": "Consulte a agenda nos perfis e no site que o próprio serviço indicar como oficiais. Marcas esportivas recentes ainda têm pouca presença em buscadores, o que facilita a ação de páginas imitadoras; confira o endereço antes de fazer login ou pagamento.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite N Sports, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de N Sports?",
+      "body": "Para checar torneios relacionados, veja a página do [Brasileirão Feminino](/campeonatos/brasileirao-feminino/) e a lista de [campeonatos de futebol](/campeonatos/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Como o modelo ainda deve ser confirmado na fonte oficial, verifique antes se é preciso cadastro, assinatura ou pacote de operadora, e se há bloqueio regional ou por país."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar N Sports oficialmente no Brasil?",
+      "body": "Somente pelos canais oficiais do serviço. Links recebidos por mensagem ou redes sociais sem verificação devem ser ignorados.\n\nPara comparar N Sports com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de contar com o N Sports:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o canal é o oficial | Selo de verificação e link a partir do site oficial |\n| Restrição de país ou idade | Aviso exibido na própria transmissão |\n| Conteúdo restrito a membros ou assinantes | Descrição do vídeo ou da página do evento |\n| Horário confirmado | Aba de transmissões programadas do canal |\n\nNa dúvida sobre um link, volte à fonte oficial e siga o caminho a partir dela. Espelhos de transmissão e IPTV pirata são ilegais e frequentemente trazem golpes. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "N Sports tem transmissão gratuita?",
+      "a": "Verifique as condições de acesso nos canais oficiais do serviço e na página de cada transmissão. Gratuidade, cadastro ou assinatura podem mudar de um evento para outro."
+    },
+    {
+      "q": "Como descobrir se N Sports mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de N Sports e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de N Sports é igual em todas as regiões?",
+      "a": "Não necessariamente. Transmissões digitais podem ter restrição territorial e regras por evento. Confirme com a fonte oficial."
+    }
+  ],
+  "sources": []
+}

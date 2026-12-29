@@ -1,0 +1,89 @@
+{
+  "path": "/times/colo-colo/",
+  "lead": "O próximo jogo do **Colo-Colo** ainda não foi confirmado, e nenhum canal no Brasil anunciou a transmissão. Para saber quando o Cacique joga, consulte o site oficial do clube e a ANFP; em torneios continentais, a CONMEBOL. Com a partida confirmada, a ficha desta página traz o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Colo-Colo"
+    },
+    {
+      "label": "Cidade",
+      "value": "Santiago, Chile"
+    },
+    {
+      "label": "Fundação",
+      "value": "1925"
+    },
+    {
+      "label": "Apelido",
+      "value": "Cacique"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estadio Monumental David Arellano"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Colo-Colo?",
+      "body": "A ficha acima mostra o próximo compromisso do Colo-Colo quando ele estiver confirmado: data, horário de Brasília, adversário, competição, rodada, mando e fonte. Sem confirmação oficial, a ficha diz isso de forma clara.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Colo-Colo costuma mandar seus jogos no Estadio Monumental David Arellano, em Santiago. O nome do clube homenageia um líder mapuche, origem do apelido Cacique. No Chile, a ANFP define a programação das rodadas, que pode mudar por motivos de segurança ou calendário; confira na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Colo-Colo ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só preenche canal com fonte oficial. Hoje não há transmissão de jogo do Colo-Colo confirmada no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O campeonato chileno e os torneios da CONMEBOL têm contratos de direitos próprios, por edição e território, e muitos jogos da liga chilena não têm transmissão prevista no Brasil. Confira o comunicado da detentora, a grade do dia e o plano exigido. O passo a passo está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Colo-Colo",
+      "body": "O Colo-Colo disputa tradicionalmente o campeonato chileno da primeira divisão, organizado pela ANFP, e a Copa Chile. Quando se classifica na edição vigente, joga a [Copa Libertadores](/campeonatos/libertadores/) ou a [Copa Sul-Americana](/campeonatos/sul-americana/), da CONMEBOL; confirme no site da confederação.\n\nAqui o fuso pede atenção: a agenda exibe tudo em horário de Brasília (America/Sao_Paulo), mas o Chile adota horário de verão em parte do ano. Por isso, a diferença entre Santiago e Brasília muda conforme a época. Use o horário já convertido pela ficha.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Colo-Colo",
+      "body": "O principal clássico do Colo-Colo é o **Superclásico do Chile**, contra a Universidad de Chile, jogo que mobiliza Santiago. Os duelos com a Universidad Católica também são tradicionais.\n\nPara o torcedor brasileiro, o clube aparece com mais frequência em jogos continentais, quando cruza com equipes como [River Plate](/times/river-plate/) ou [Boca Juniors](/times/boca-juniors/) se estiverem na mesma edição. Para acompanhar, use o site oficial do clube, a ANFP e a CONMEBOL; o resumo diário está em [jogos de hoje](/jogos-hoje/), e nossos critérios em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Colo-Colo hoje?",
+      "a": "Veja a ficha no topo da página: com jogo confirmado hoje, ele aparece com horário de Brasília. Sem confirmação, consulte o site oficial do Colo-Colo ou o calendário da ANFP."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Colo-Colo?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende de quem tem os direitos da competição naquela edição. Verifique o anúncio oficial e a grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Colo-Colo quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Colo-Colo e a CONMEBOL em jogos continentais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Colo-Colo",
+      "url": "https://www.colocolo.cl/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "ANFP",
+      "url": "https://www.anfp.cl/",
+      "supports": "campeonato chileno e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

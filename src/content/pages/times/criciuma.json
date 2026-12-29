@@ -1,0 +1,83 @@
+{
+  "path": "/times/criciuma/",
+  "lead": "A ficha abaixo mostra o próximo jogo do Criciúma quando houver partida confirmada por fonte oficial: data, horário de Brasília, adversário, competição e mando. Se ela indicar que não há jogo confirmado, partida e canal ainda não foram anunciados. Consulte o calendário nos canais oficiais do Tigre, na Federação Catarinense de Futebol (FCF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Criciúma Esporte Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Criciúma (SC), sul catarinense"
+    },
+    {
+      "label": "Fundação",
+      "value": "1947"
+    },
+    {
+      "label": "Apelido",
+      "value": "Tigre"
+    },
+    {
+      "label": "Título nacional histórico",
+      "value": "Copa do Brasil de 1991"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Catarinense de Futebol (FCF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Criciúma?",
+      "body": "Se a ficha do topo estiver vazia, o Criciúma ainda não tem partida publicada pelo organizador. Para acompanhar a divulgação, consulte a tabela oficial da competição.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida estiver confirmada, a ficha mostra a data, o horário de Brasília (o mesmo do sul catarinense), o adversário, a competição e o mando, junto com a fonte.\n\nFique atento a mudanças de data: a CBF e a federação podem desmembrar rodadas ou remarcar jogos por conflito de calendário. A ficha só muda depois da publicação oficial. Para todas as partidas do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Criciúma ao vivo?",
+      "body": "O painel de transmissões confirmadas só exibe o canal quando há confirmação oficial daquela partida. Sem confirmação, informa isso de forma explícita.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O tipo de transmissão depende da competição e da série em que o Tigre joga na edição. Nas séries inferiores, a exibição costuma ser mais fragmentada; no estadual, vale o contrato da FCF. Confira:\n\n| Etapa | Onde verificar |\n|---|---|\n| Anúncio da transmissão | canais oficiais do Criciúma ou do detentor dos direitos |\n| Canal ou plataforma | grade oficial da emissora |\n| Acesso | condições da plataforma (aberto, pago ou plano) |\n\nO guia de [onde assistir futebol](/onde-assistir/) e a página de [canais de futebol](/canais/) ajudam na checagem. Sinais piratas são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Criciúma",
+      "body": "O Criciúma disputa o Campeonato Catarinense, organizado pela FCF, e o Campeonato Brasileiro na série definida pela edição anterior. O clube já passou por diferentes divisões nacionais; confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) ou na tabela da CBF.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) tem lugar especial na história do clube, campeão da edição de 1991, mas a participação em cada ano depende dos critérios de vaga.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Criciúma",
+      "body": "O Criciúma representa o sul catarinense, e seus confrontos estaduais mais marcantes são contra os clubes de Florianópolis, como o [Avaí](/times/avai/), e do oeste, como a [Chapecoense](/times/chapecoense/), sempre que estiverem na mesma competição.\n\nConhecido como Tigre, o clube usa as cores amarelo, preto e branco e costuma mandar jogos no Estádio Heriberto Hülse, em Criciúma; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Criciúma hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Partida com a data de hoje significa jogo confirmado por fonte oficial. Se a ficha mostrar que não há jogo confirmado, não há partida do Criciúma anunciada para hoje; os canais oficiais do clube trazem alterações."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Criciúma?",
+      "a": "O canal aparece no painel de transmissões confirmadas quando o detentor dos direitos ou o clube anunciar a partida. Os direitos variam por competição, série e fase, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar Criciúma quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Criciúma para escalação e atualizações, confirme data e local na tabela da FCF ou da CBF e procure narração em rádios do sul catarinense com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

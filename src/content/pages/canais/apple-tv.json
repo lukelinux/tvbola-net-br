@@ -1,0 +1,73 @@
+{
+  "path": "/canais/apple-tv/",
+  "lead": "Apple TV é o nome do app e do serviço de vídeo da Apple, disponível em aparelhos da marca, em várias smart TVs e no navegador. Conteúdo esportivo ao vivo, quando existe, pode exigir assinatura específica e segue os direitos por país. Para confirmar uma partida, consulte a página do evento no app oficial.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "App e serviço de streaming"
+    },
+    {
+      "label": "Grupo",
+      "value": "Apple"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App Apple TV e site oficial"
+    },
+    {
+      "label": "Exigência",
+      "value": "Conta; conteúdos esportivos podem exigir assinatura específica"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Apple TV?",
+      "body": "No app, os eventos esportivos ficam em área própria, com agenda e horário. O horário é mostrado no fuso do aparelho; para jogos nos Estados Unidos, confira se o dispositivo está no horário de Brasília para evitar confusão.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a Apple TV: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Apple TV?",
+      "body": "Para checar organizador e fontes oficiais da liga dos Estados Unidos e do Canadá, veja a página da [Major League Soccer](/campeonatos/mls/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O app é gratuito para instalar, mas o conteúdo depende de assinatura, e esportes podem ser vendidos como passe ou serviço à parte. Confira na página do evento o que é exigido."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Apple TV oficialmente no Brasil?",
+      "body": "Pelo app Apple TV em iPhone, iPad, Mac, aparelhos Apple TV e smart TVs compatíveis, ou pelo site [tv.apple.com](https://tv.apple.com/). Faça login com a conta Apple.\n\nPara comparar Apple TV com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Checklist para um evento no Apple TV:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o seu plano inclui o evento | Página oficial do serviço e central de ajuda |\n| Dispositivo compatível | Lista de aparelhos na central de ajuda |\n| Território da conta | Termos de uso; acesso fora do país pode ser bloqueado |\n| Horário e página do evento | Aba de esportes ou agenda dentro do app |\n\nSe a partida não aparecer no app perto do horário, confira o comunicado do organizador: o jogo pode estar com outro detentor. Apps de IPTV pirata que prometem o catálogo de Apple TV são ilegais e inseguros. Os critérios usados para confirmar canal e horário estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Apple TV tem transmissão gratuita?",
+      "a": "Não como regra. Instalar o app não tem custo, mas o conteúdo esportivo ao vivo costuma depender de assinatura. Condições promocionais, quando existem, são definidas pela Apple; confira na página do evento."
+    },
+    {
+      "q": "Como descobrir se Apple TV mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de Apple TV e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de Apple TV é igual em todas as regiões?",
+      "a": "A oferta é definida por país. Dentro do Brasil, a regra tende a ser a mesma, mas confirme na página do evento se há restrição."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Apple TV",
+      "url": "https://tv.apple.com/",
+      "supports": "site oficial do serviço"
+    }
+  ]
+}

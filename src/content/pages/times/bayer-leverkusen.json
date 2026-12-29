@@ -1,0 +1,89 @@
+{
+  "path": "/times/bayer-leverkusen/",
+  "lead": "Não há jogo do Bayer Leverkusen confirmado neste momento, nem canal brasileiro anunciado. A ficha acima será preenchida com data, horário de Brasília e fonte assim que a partida for oficial. Até lá, consulte o [site oficial do Bayer 04 Leverkusen](https://www.bayer04.de/) e a [Bundesliga](https://www.bundesliga.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Bayer 04 Leverkusen"
+    },
+    {
+      "label": "Cidade",
+      "value": "Leverkusen, Renânia do Norte-Vestfália (Alemanha)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1904"
+    },
+    {
+      "label": "Apelido",
+      "value": "Werkself"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Bundesliga"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Bayer Leverkusen?",
+      "body": "A ficha acima ainda não traz partida do Leverkusen. Ela será atualizada quando o clube ou o organizador confirmar o próximo compromisso.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O nome Werkself (\"time da fábrica\") lembra a origem do clube, ligado aos funcionários da empresa Bayer. Para o torcedor brasileiro, o mais importante na ficha é: data e horário de Brasília, adversário, competição, mando e fonte.\n\nLeverkusen segue o horário da Europa Central e adota horário de verão; o Brasil não. Por isso, a diferença entre os relógios muda ao longo do ano e convertemos cada jogo individualmente."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Bayer Leverkusen ao vivo?",
+      "body": "Ainda não há canal confirmado para o Bayer Leverkusen. O painel de transmissões só exibe canal com confirmação oficial daquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "| Etapa | Onde conferir |\n|---|---|\n| Competição | Ficha do próximo jogo |\n| Transmissão no Brasil | Grade oficial do canal ou do app |\n| Tipo de acesso e plano | Página oficial do serviço |\n\nDireitos mudam por competição e temporada. O guia [onde assistir futebol](/onde-assistir/) explica a checagem. Sinais piratas são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Bayer Leverkusen",
+      "body": "O Leverkusen disputa tradicionalmente a [Bundesliga](/campeonatos/bundesliga/) e a Copa da Alemanha. Participação em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), depende da classificação e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos na BayArena, em Leverkusen.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Bayer Leverkusen",
+      "body": "O clássico regional mais tradicional é o dérbi do Reno, contra o Colônia, cidade vizinha. Na Bundesliga, os duelos com [Bayern de Munique](/times/bayern/) e [Borussia Dortmund](/times/borussia-dortmund/) costumam pesar na disputa pelas primeiras posições.\n\nNo dia, confira os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Bayer Leverkusen hoje?",
+      "a": "Confira a ficha no início da página. Se não houver partida confirmada hoje, ela vai indicar isso; consulte então o calendário oficial do Bayer Leverkusen."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Bayer Leverkusen?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende da competição e dos direitos da temporada. O painel de transmissões mostrará o canal assim que houver confirmação."
+    },
+    {
+      "q": "Como acompanhar Bayer Leverkusen quando não há transmissão confirmada?",
+      "a": "Use o site oficial do Bayer 04 e as centrais de jogos da Bundesliga e da UEFA, que publicam placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Bayer 04 Leverkusen",
+      "url": "https://www.bayer04.de/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Bundesliga",
+      "url": "https://www.bundesliga.com/",
+      "supports": "calendário do campeonato alemão"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

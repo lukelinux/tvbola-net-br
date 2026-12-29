@@ -1,0 +1,28 @@
+---
+import type { PageContent } from '../types';
+import { md } from '../utils/markdown';
+import { headingId } from '../utils/text';
+import SectionImages from './SectionImages.astro';
+
+/**
+ * Renderiza as seções H2/H3 exatamente como no brief. Módulos dinâmicos (agenda, transmissões,
+ * diretórios) entram pela prop modules ("m0", "m1"...) antes do texto da seção de mesmo índice.
+ */
+interface Props { content: PageContent; modules?: Record<string, string>; path?: string }
+const { content, modules = {}, path } = Astro.props;
+const rendered = content.sections.map((_, i) => modules[`m${i}`] ?? '');
+---
+{content.sections.map((s, i) => (
+  <section aria-labelledby={headingId(s.heading)}>
+    <h2 id={headingId(s.heading)}>{s.heading}</h2>
+    {path && <SectionImages path={path} heading={s.heading} />}
+    {rendered[i] && <Fragment set:html={rendered[i]} />}
+    <Fragment set:html={md(s.body)} />
+    {s.subsections.map((sub) => (
+      <>
+        <h3 id={headingId(sub.heading)}>{sub.heading}</h3>
+        <Fragment set:html={md(sub.body)} />
+      </>
+    ))}
+  </section>
+))}

@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/copa-america/",
+  "lead": "O TVBola mostra os jogos da Copa América somente quando uma edição tem datas, sedes e horários oficiais publicados pela CONMEBOL, sempre convertidos para o horário de Brasília. Como o torneio não tem calendário fixo, pode não haver partida listada por longos períodos. Sem canal comprovado, a indicação é “transmissão ainda não confirmada”.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Sul-Americana de Futebol (CONMEBOL)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Continental (seleções)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Seleções masculinas principais"
+    },
+    {
+      "label": "Próxima edição",
+      "value": "Sede, datas e participantes: confirmar na CONMEBOL"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa América?",
+      "body": "Diferente de uma liga, a Copa América só tem jogos quando há uma edição anunciada, e todos se concentram em poucas semanas. Nessa janela, a agenda acima mostra grupo, seleções, cidade-sede e horário convertido para Brasília. Fora dela, a lista fica vazia. Para jogos de outras competições hoje, consulte [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CONMEBOL define sede e período, realiza o sorteio dos grupos e depois divulga a tabela completa com estádios e horários. O mata-mata já costuma estar desenhado no regulamento, cruzando grupos específicos. Mudanças de horário podem ocorrer por exigências de TV ou clima. Conferimos tudo na publicação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa América no Brasil?",
+      "body": "O painel acima mostra canal apenas quando houver comprovação para o Brasil. Em torneios de seleções, os direitos costumam ser negociados por edição, e é comum haver exibição em TV aberta para os jogos do Brasil e em serviços pagos ou streaming para o restante. Confira isso a cada torneio. O guia de [canais de futebol](/canais/) explica os tipos de acesso.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Quando houver edição, confira se todos os jogos ou só os da Seleção estarão na TV aberta e qual serviço pago ou digital cobre as demais partidas. Se a sede for fora da América do Sul, o horário pode cair de madrugada ou no meio da tarde. Fuja de sinais piratas, que são ilegais; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa América?",
+      "body": "A Copa América é o torneio continental de seleções da CONMEBOL, considerado o mais antigo do gênero ainda em disputa. Reúne as dez seleções sul-americanas e, em várias edições, seleções convidadas de outras confederações.\n\nPeriodicidade, país-sede, número de participantes e formato não são fixos: dependem de decisões da CONMEBOL para cada edição. Nas edições recentes, o modelo foi fase de grupos seguida de mata-mata a partir das quartas de final. Antes de planejar qualquer coisa, confira no site oficial se há edição anunciada, onde e com quais seleções.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CONMEBOL |\n| Participantes | Dez seleções sul-americanas e, em algumas edições, convidadas |\n| Periodicidade | Não fixa; definida pela CONMEBOL |\n| Formato de referência | Grupos + mata-mata (edições recentes) |\n| Próxima edição | Confirmar sede, datas e participantes na CONMEBOL |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa América",
+      "body": "Durante uma edição, o painel acima mostra as tabelas dos grupos e o chaveamento do mata-mata, com data de atualização. Fora do período do torneio, ele aparece vazio. Para acompanhar a Seleção Brasileira entre uma edição e outra, as eliminatórias e os amistosos são os compromissos a observar.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa América?",
+      "a": "Não há canal confirmado, inclusive porque pode não haver edição em andamento. Os direitos da Copa América são negociados por edição e por território; jogos do Brasil e das outras seleções podem ficar em meios diferentes. Quando o torneio for anunciado, confira o comunicado oficial; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa América?",
+      "a": "Durante uma edição, o [site oficial da CONMEBOL](https://www.conmebol.com/) publica grupos, resultados e chaveamento. Fora do período do torneio, use o site para saber se há edição anunciada. Para outros torneios de seleções e clubes, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa América está em Brasília?",
+      "a": "Sim. O TVBola converte todos os horários para Brasília. A diferença depende do país-sede: em edições disputadas fora da América do Sul ou em países com vários fusos, o horário local pode variar até dentro do mesmo torneio. Confirme sempre no site da CONMEBOL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário, regulamentos e tabelas dos torneios sul-americanos"
+    }
+  ]
+}

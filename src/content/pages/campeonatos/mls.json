@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/mls/",
+  "lead": "A agenda da Major League Soccer no TVBola mostra os jogos confirmados pela MLS, convertidos para o horário de Brasília. Se ainda não houver comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. A liga dos Estados Unidos e do Canadá se divide em conferências e termina com playoffs.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Major League Soccer (MLS)"
+    },
+    {
+      "label": "Países",
+      "value": "Estados Unidos e Canadá"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "Duas conferências, temporada regular + playoffs"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da MLS"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Major League Soccer?",
+      "body": "A temporada da MLS segue o ano-calendário, começando entre fevereiro e março e terminando com a final no fim do ano. A agenda acima mostra rodada, mandante, visitante, cidade e horário convertido para Brasília. Muitos jogos acontecem no sábado à noite nos Estados Unidos, o que dá tarde da noite ou madrugada no Brasil quando o jogo é na Costa Oeste. Para outros jogos, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A MLS divulga o calendário completo da temporada regular antes do início, com datas e horários. As séries dos playoffs só ganham datas quando os cruzamentos são definidos. A liga pausa em datas FIFA e pode ajustar jogos por clima, como calor intenso ou tempestades. Confirmamos cada partida no site oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Major League Soccer no Brasil?",
+      "body": "O painel acima só mostra canal com prova para o Brasil. Nos ciclos recentes, a MLS concentrou a exibição internacional em uma plataforma de streaming, com pacote próprio de assinatura, mas esse arranjo deve ser verificado a cada temporada. Para entender esse tipo de acesso, veja [Apple TV](/canais/apple-tv/); o guia de [canais de futebol](/canais/) explica os demais meios.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que verificar: se o serviço exige assinatura específica da liga além da assinatura básica da plataforma, se há jogos gratuitos e se a narração está disponível em português. Como a plataforma pode ser global, confira se a oferta muda por país. Não use IPTV pirata, que é ilegal; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Major League Soccer?",
+      "body": "A Major League Soccer é a principal liga de futebol dos Estados Unidos e do Canadá. Diferente das ligas europeias, não tem rebaixamento: os clubes são divididos em duas conferências, Leste e Oeste, e disputam uma temporada regular seguida dos playoffs, que terminam na MLS Cup. O clube com melhor campanha na temporada regular recebe o Supporters’ Shield.\n\nA temporada da MLS segue, em geral, o ano-calendário, começando no início do ano e terminando no fim, com pausas para datas FIFA e outros torneios. Número de clubes, classificados para os playoffs e formato das séries mudam ao longo das temporadas; confira no site oficial da liga.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Major League Soccer |\n| Estrutura | Conferências Leste e Oeste, sem rebaixamento |\n| Decisão | Playoffs até a MLS Cup |\n| Calendário | Em geral, ano-calendário |\n| Temporada vigente | Confirmar no site oficial da MLS |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Major League Soccer",
+      "body": "A MLS tem tabelas por conferência, e a posição dentro da conferência é o que define quem vai aos playoffs. Há ainda uma classificação geral, usada para o Supporters’ Shield. O painel acima mostra essas tabelas e depois o chaveamento dos playoffs.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Major League Soccer?",
+      "a": "Não há canal confirmado. A MLS tem negociado direitos internacionais em acordos de longo prazo com plataformas digitais, mas a forma de acesso no Brasil (assinatura, pacote e jogos incluídos) deve ser conferida a cada temporada. Veja o anúncio oficial; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Major League Soccer?",
+      "a": "O [site oficial da MLS](https://www.mlssoccer.com/) publica as tabelas por conferência, a classificação geral e o chaveamento dos playoffs. A vaga nos playoffs depende da posição dentro da conferência. Para outras ligas fora da Europa, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Major League Soccer está em Brasília?",
+      "a": "Sim. O TVBola converte todos os jogos da Major League Soccer para o horário de Brasília. Os Estados Unidos e o Canadá têm vários fusos e adotam horário de verão em boa parte do território, então a diferença para Brasília muda conforme a cidade e a época do ano. Convertemos a partir do horário local oficial de cada jogo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Major League Soccer",
+      "url": "https://www.mlssoccer.com/",
+      "supports": "calendário, tabelas e playoffs da MLS"
+    }
+  ]
+}

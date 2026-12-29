@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/libertadores/",
+  "lead": "O TVBola mostra os próximos jogos da Copa Libertadores depois que a CONMEBOL publica data, horário e estádio, sempre convertidos para o horário de Brasília. Sem confirmação oficial de quem exibe cada partida no Brasil, a indicação é “transmissão ainda não confirmada”. O torneio vai da fase preliminar à final, com datas de cada etapa no calendário da CONMEBOL.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Sul-Americana de Futebol (CONMEBOL)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Continental (clubes da América do Sul)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CONMEBOL"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa Libertadores?",
+      "body": "A agenda acima segue o ritmo continental: rodadas da fase de grupos em semanas alternadas e, no mata-mata, ida e volta separadas por cerca de uma semana. Cada item traz fase, grupo ou chave, mandante, visitante, país, estádio e horário já convertido para Brasília. Depois de cada sorteio, os confrontos novos entram na lista. Para o resto do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CONMEBOL sorteia grupos e chaves em cerimônias próprias e só depois publica a programação com datas e horários. Estádios podem ser vetados por falta de requisitos, e jogos em cidades de altitude ou com problemas de segurança podem mudar de local. Conferimos cada partida no calendário oficial da entidade; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa Libertadores no Brasil?",
+      "body": "O painel acima só mostra canal confirmado para o Brasil. No torneio continental, os direitos costumam ser vendidos em pacotes para o território brasileiro, e jogos da mesma rodada podem ficar em TV aberta, TV fechada ou streaming. Para entender esses meios, consulte [TV Globo](/canais/globo/), [ESPN](/canais/espn/), [Disney+](/canais/disney-plus/) e [Paramount+](/canais/paramount-plus/). Quem exibe a edição atual se confirma no anúncio das emissoras.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que verificar antes do jogo: se a partida do seu clube está no pacote da TV aberta ou só no serviço pago, e se o streaming contratado inclui o torneio. Viajando a outro país sul-americano, o detentor local é outro, e o aplicativo brasileiro pode não funcionar. Contornar bloqueios com VPN pode violar termos de uso; IPTV pirata é ilegal. Veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa Libertadores?",
+      "body": "A CONMEBOL Libertadores é o principal torneio de clubes da América do Sul, organizado pela CONMEBOL e aberto a clubes das dez associações nacionais filiadas. Nas edições recentes, o regulamento previu fases preliminares, uma fase de grupos com 32 clubes em oito chaves de quatro e mata-mata em ida e volta a partir das oitavas de final, até uma final em jogo único, em sede definida previamente pela entidade.\n\nOs terceiros colocados dos grupos seguiram para a Sul-Americana. O número de vagas por país, a sede da final e os critérios de desempate mudam a cada edição; quem representa o Brasil depende do Brasileirão, da Copa do Brasil e de outros resultados da temporada anterior.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CONMEBOL |\n| Abrangência | Clubes das dez associações sul-americanas |\n| Formato de referência | Fases preliminares + grupos + mata-mata; final em jogo único (edições recentes) |\n| Vagas do Brasil | Definidas pelos resultados nacionais e pelo regulamento |\n| Edição vigente | Confirmar no regulamento oficial da CONMEBOL |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa Libertadores",
+      "body": "A Libertadores tem duas leituras: na fase de grupos, oito tabelas pequenas com pontos e saldo; no mata-mata, o chaveamento definido por sorteio. O painel acima mostra a fase em andamento e a data de atualização. O terceiro lugar no grupo não elimina o clube de vez: nas edições recentes, ele levou à Sul-Americana.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa Libertadores?",
+      "a": "Nenhum canal está confirmado pelo TVBola para a edição atual. A CONMEBOL negocia direitos por território e por ciclo, e no Brasil eles costumam ser repartidos entre TV aberta, TV fechada e streaming, com escolha de jogos rodada a rodada. Consulte o anúncio do detentor e a grade da semana; com prova, o canal entra no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa Libertadores?",
+      "a": "O [site oficial da CONMEBOL](https://www.conmebol.com/) publica grupos, chaveamento, resultados e regulamento. Na fase de grupos, veja também o terceiro colocado de cada chave, que nas edições recentes seguiu para a Sul-Americana. Para os clubes brasileiros envolvidos, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa Libertadores está em Brasília?",
+      "a": "Sim. No TVBola, todos os horários estão em Brasília. A Libertadores tem jogos em vários países com fusos diferentes do brasileiro, e alguns deles mudam o relógio em parte do ano. Ao consultar o site da CONMEBOL ou de um clube estrangeiro, verifique a qual fuso o horário se refere antes de comparar."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário, regulamentos e tabelas dos torneios sul-americanos"
+    }
+  ]
+}

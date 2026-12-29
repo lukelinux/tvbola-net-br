@@ -1,0 +1,88 @@
+{
+  "path": "/times/independiente/",
+  "lead": "O calendário do **Independiente** sai nos canais oficiais do Club Atlético Independiente e na AFA; os jogos continentais, na CONMEBOL. Quando a partida estiver confirmada, a ficha abaixo mostra data, horário de Brasília, adversário e o canal no Brasil, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Atlético Independiente"
+    },
+    {
+      "label": "Cidade",
+      "value": "Avellaneda (Grande Buenos Aires), Argentina"
+    },
+    {
+      "label": "Fundação",
+      "value": "1905"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Rojo, Rey de Copas"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estadio Libertadores de América"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clásico de Avellaneda (contra o Racing)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Independiente?",
+      "body": "Com partida confirmada, a ficha acima mostra data, horário de Brasília, adversário, competição, mando e fonte. Ela é atualizada quando a AFA ou a CONMEBOL publica a rodada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Independiente costuma mandar seus jogos no Estadio Libertadores de América, em Avellaneda, pertinho do estádio do Racing. Como em toda a liga argentina, a programação exata de cada rodada sai perto da data e pode ser alterada. Para não ser pego de surpresa, confira a ficha ou os canais oficiais do clube na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Independiente ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando a emissora ou o organizador anuncia o jogo do Independiente no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Campeonato argentino, Copa Argentina e torneios da CONMEBOL têm contratos separados, que mudam por edição e território:\n\n- confira o comunicado de direitos da emissora ou plataforma;\n- veja a grade oficial do dia;\n- confirme se o jogo exige assinatura ou plano.\n\nO roteiro completo está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). Sinais não oficiais e IPTV pirata são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Independiente",
+      "body": "O Independiente disputa tradicionalmente o campeonato argentino da primeira divisão e a Copa Argentina. Quando se classifica na edição vigente, participa da [Copa Libertadores](/campeonatos/libertadores/) ou da [Copa Sul-Americana](/campeonatos/sul-americana/), organizadas pela CONMEBOL; confirme no site da confederação.\n\nO TVBola mostra os horários em horário de Brasília (America/Sao_Paulo). Buenos Aires costuma estar no mesmo horário de Brasília, mas não trate isso como regra fixa: confira o horário convertido na ficha ou no site oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Independiente",
+      "body": "O **Clásico de Avellaneda**, contra o [Racing Club](/times/racing/), opõe vizinhos de cidade e de rua. O apelido **Rey de Copas** nasceu da longa história do Independiente em competições continentais, e **Rojo** vem da camisa vermelha.\n\n| Para quê | Fonte |\n| --- | --- |\n| Calendário e notícias | Canais oficiais do Independiente |\n| Campeonato nacional | AFA |\n| Torneios continentais | CONMEBOL |\n\nVeja também [jogos de hoje](/jogos-hoje/) e [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Independiente hoje?",
+      "a": "Se houver, a partida aparece na ficha desta página com horário de Brasília. Sem jogo confirmado, consulte os canais oficiais do Independiente ou o calendário da AFA."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Independiente?",
+      "a": "O canal depende do detentor dos direitos da competição no Brasil, na edição vigente. Confirme pelo comunicado oficial e pela grade do dia. Quando houver anúncio, ele aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Independiente quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do clube para escalação e placar, e a CONMEBOL em jogos continentais. O site da AFA traz a tabela e os resultados de cada rodada."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Asociación del Fútbol Argentino (AFA)",
+      "url": "https://www.afa.com.ar/",
+      "supports": "competições nacionais argentinas e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

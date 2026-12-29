@@ -1,0 +1,84 @@
+{
+  "path": "/times/al-nassr/",
+  "lead": "Ainda não há próximo jogo do **Al Nassr** confirmado, nem canal anunciado no Brasil. O calendário do clube de Riade deve ser conferido nos canais oficiais do Al-Nassr e da Saudi Pro League; jogos continentais, na AFC. Com a confirmação, a ficha abaixo mostra o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Al-Nassr FC"
+    },
+    {
+      "label": "Cidade",
+      "value": "Riade, Arábia Saudita"
+    },
+    {
+      "label": "Fundação",
+      "value": "1955"
+    },
+    {
+      "label": "Liga",
+      "value": "Saudi Pro League"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clássico de Riade (contra o Al Hilal)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Al Nassr?",
+      "body": "Sem jogo confirmado, a ficha acima avisa isso de forma explícita. Quando houver partida confirmada, ela mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Al Nassr manda seus jogos em Riade, mas o estádio pode variar de temporada para temporada; confira o local no comunicado oficial do clube. A liga saudita costuma divulgar a programação em blocos de rodadas e ajustá-la por conta de datas FIFA, copas nacionais e torneios da AFC. Durante o Ramadã, horários também podem mudar."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Al Nassr ao vivo?",
+      "body": "O painel de transmissões confirmadas fica vazio até haver confirmação oficial. Hoje não há canal confirmado para jogos do Al Nassr no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O interesse brasileiro pelo futebol saudita cresceu, mas isso não garante transmissão: os direitos da liga, das copas e dos torneios da AFC são vendidos por edição e território, e podem estar em streaming, TV paga ou em nenhum serviço no Brasil. Confira o comunicado da detentora, a grade do dia e o plano exigido. Veja como em [onde assistir futebol](/onde-assistir/) e na lista de [canais de futebol](/canais/). Sinais não oficiais e IPTV pirata são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Al Nassr",
+      "body": "O Al Nassr disputa a Saudi Pro League, primeira divisão da Arábia Saudita, e a Copa do Rei (King's Cup), organizada pela federação saudita. Quando se classifica na edição vigente, joga torneios da AFC, a confederação asiática. A presença no [Mundial de Clubes FIFA](/campeonatos/mundial-de-clubes/) depende dos critérios de cada edição definidos pela FIFA; confira antes de procurar o jogo.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). A Arábia Saudita não adota horário de verão, então a diferença para Riade tende a ser estável. Mesmo assim, confie no horário já convertido pela ficha.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Al Nassr",
+      "body": "O **clássico de Riade**, contra o [Al Hilal](/times/al-hilal/), é o jogo de maior rivalidade do futebol saudita: dois clubes grandes da capital, com torcidas enormes. As cores amarelo e azul identificam o Al Nassr.\n\n| Para quê | Fonte |\n| --- | --- |\n| Calendário e comunicados | Canais oficiais do Al Nassr |\n| Rodadas da liga | Saudi Pro League |\n| Torneios continentais | AFC |\n\nVeja também [jogos de hoje](/jogos-hoje/) e [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Al Nassr hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Sem confirmação, consulte os canais oficiais do Al Nassr ou da Saudi Pro League."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Al Nassr?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende de quem tem os direitos da competição naquela edição. Confirme pelo comunicado oficial e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar Al Nassr quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do clube e da liga para escalação e placar, e a AFC em jogos continentais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Asian Football Confederation (AFC)",
+      "url": "https://www.the-afc.com/",
+      "supports": "competições continentais asiáticas de clubes"
+    },
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "Mundial de Clubes FIFA e participantes de cada edição"
+    }
+  ]
+}

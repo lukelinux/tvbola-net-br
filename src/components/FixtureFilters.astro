@@ -1,0 +1,52 @@
+---
+import type { Fixture } from '../types';
+import { competitionLabel, teamLabel } from '../utils/fixtures';
+
+/**
+ * Filtros por campeonato e time na própria página (sem parâmetros de URL indexáveis).
+ * Atuam sobre os cards renderizados (data-competition / data-teams). Sem partidas, ficam desativados.
+ */
+interface Props { fixtures: Fixture[] }
+const { fixtures } = Astro.props;
+const comps = [...new Set(fixtures.map((f) => f.competition))].map((s) => ({ v: s, l: competitionLabel(s).name })).sort((a, b) => a.l.localeCompare(b.l, 'pt-BR'));
+const teams = [...new Set(fixtures.flatMap((f) => [f.home, f.away]))].map((s) => ({ v: s, l: teamLabel(s).name })).sort((a, b) => a.l.localeCompare(b.l, 'pt-BR'));
+const disabled = fixtures.length === 0;
+---
+<form class="filters" data-fixture-filters aria-label="Filtrar partidas">
+  <p class="panel-title">Filtrar agenda</p>
+  <div class="search-form">
+    <label>Campeonato<br />
+      <select name="competition" disabled={disabled}>
+        <option value="">Todos os campeonatos</option>
+        {comps.map((c) => <option value={c.v}>{c.l}</option>)}
+      </select>
+    </label>
+    <label>Time<br />
+      <select name="team" disabled={disabled}>
+        <option value="">Todos os times</option>
+        {teams.map((t) => <option value={t.v}>{t.l}</option>)}
+      </select>
+    </label>
+  </div>
+  <p class="pending" data-filter-status aria-live="polite">{disabled ? 'Os filtros ficam disponíveis quando houver partidas na agenda.' : ''}</p>
+</form>
+<script>
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-fixture-filters]')) {
+    const status = form.querySelector('[data-filter-status]');
+    const apply = () => {
+      const comp = (form.elements.namedItem('competition') as HTMLSelectElement).value;
+      const team = (form.elements.namedItem('team') as HTMLSelectElement).value;
+      let shown = 0;
+      for (const li of document.querySelectorAll<HTMLElement>('.fixture[data-competition]')) {
+        const ok = (!comp || li.dataset.competition === comp) && (!team || (li.dataset.teams ?? '').split(' ').includes(team));
+        li.hidden = !ok;
+        if (ok) shown++;
+      }
+      for (const g of document.querySelectorAll<HTMLElement>('.fixture-group')) {
+        g.hidden = !g.querySelector('.fixture:not([hidden])');
+      }
+      if (status) status.textContent = `${shown} partida(s) exibida(s).`;
+    };
+    form.addEventListener('change', apply);
+  }
+</script>

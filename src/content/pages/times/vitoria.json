@@ -1,0 +1,89 @@
+{
+  "path": "/times/vitoria/",
+  "lead": "Para saber quando o Leão da Barra joga, consulte o calendário oficial do Esporte Clube Vitória e as tabelas da CBF e da Federação Bahiana. Quando a partida for publicada, a ficha desta página mostra data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Esporte Clube Vitória"
+    },
+    {
+      "label": "Cidade",
+      "value": "Salvador (BA)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1899"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Leão da Barra, Rubro-Negro baiano"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Bahiana de Futebol (FBF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Vitória?",
+      "body": "Fundado em 1899, o Vitória é um dos clubes mais antigos do Nordeste, e o apelido Leão da Barra remete ao bairro da Barra, em Salvador, ligado à origem do clube. Na ficha acima, o próximo jogo aparece quando é publicado oficialmente.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "A ficha confirmada traz data e horário de Brasília (o mesmo seguido hoje em Salvador), adversário, competição, rodada e mando. Como mandante, o Vitória costuma jogar no Barradão, o Estádio Manoel Barradas, mas o local é confirmado em cada partida. Remarcações após a divulgação da tabela são comuns."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Vitória ao vivo?",
+      "body": "Para saber onde assistir o Vitória ao vivo, veja o painel de transmissões confirmadas, acima. Ele mostra o canal quando há confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel ainda não tiver canal, procure a partida na grade oficial da emissora ou do serviço de streaming e confira o anúncio do clube. Avalie também as condições de acesso: sinal aberto, TV paga, streaming por assinatura ou pay-per-view, além de possíveis restrições regionais. Os direitos mudam por competição e edição. IPTV pirata é ilegal e inseguro. A página de [canais de futebol](/canais/) mostra como cada tipo de canal funciona."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Vitória",
+      "body": "O calendário rubro-negro costuma combinar o [Campeonato Baiano](/campeonatos/baiano/), organizado pela FBF, competições regionais, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional varia conforme a campanha anterior: confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Vitória",
+      "body": "O **Ba-Vi**, contra o [Bahia](/times/bahia/), é a grande rivalidade do Leão e o jogo mais esperado do futebol baiano. O Vitória também tem duelos tradicionais com clubes de Pernambuco, como o [Sport Recife](/times/sport/), outro rubro-negro nordestino. Use a página de [jogos de hoje](/jogos-hoje/) para ver as partidas confirmadas do dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Vitória hoje?",
+      "a": "Se houver partida confirmada, ela aparece na ficha do topo com horário de Brasília. Se não houver partida listada, consulte o site oficial do Vitória e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Vitória?",
+      "a": "O canal depende da competição e do acordo de direitos da edição vigente. A emissora ou plataforma aparece aqui depois de conferida na grade oficial ou em comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar Vitória quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Vitória, as tabelas da CBF e da FBF e as rádios de Salvador. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Esporte Clube Vitória",
+      "url": "https://ecvitoria.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Bahiana de Futebol (FBF)",
+      "url": "https://www.fbf.org.br/",
+      "supports": "organização do Campeonato Baiano e tabelas estaduais"
+    }
+  ]
+}

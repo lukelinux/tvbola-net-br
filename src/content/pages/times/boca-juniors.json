@@ -1,0 +1,93 @@
+{
+  "path": "/times/boca-juniors/",
+  "lead": "O próximo jogo do **Boca Juniors** ainda não foi confirmado, e nenhum canal no Brasil anunciou a transmissão. Para saber quando os Xeneizes jogam, consulte o site oficial do clube e a AFA; em torneios continentais, a CONMEBOL. Com a partida confirmada, a ficha desta página mostra o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Atlético Boca Juniors"
+    },
+    {
+      "label": "Cidade",
+      "value": "Buenos Aires (bairro de La Boca), Argentina"
+    },
+    {
+      "label": "Fundação",
+      "value": "1905"
+    },
+    {
+      "label": "Apelido",
+      "value": "Xeneizes"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos na La Bombonera (Estadio Alberto J. Armando)"
+    },
+    {
+      "label": "Clássico",
+      "value": "Superclásico (contra o River Plate)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Boca Juniors?",
+      "body": "A ficha acima responde primeiro: com partida confirmada, ela mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte. Se informar que não há jogo confirmado, é porque não há dado oficial para publicar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Boca costuma mandar seus jogos na La Bombonera, no bairro de La Boca, em Buenos Aires. No futebol argentino, dia e hora de cada rodada costumam ser definidos poucos dias antes, e mudanças de última hora não são raras. Para o Brasil, isso significa conferir a ficha ou o site oficial na própria semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Boca Juniors ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só lista canal com fonte oficial. Hoje ele está vazio, porque nenhuma transmissão de jogos do Boca Juniors no Brasil foi confirmada.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos do campeonato argentino e os das competições da CONMEBOL são contratos distintos, renovados por edição e divididos por território. Um jogo do Boca pela liga pode não ter transmissão no Brasil, enquanto um continental pode estar em TV aberta, paga ou streaming. Confira o comunicado de direitos, a grade do dia e o plano exigido. O roteiro está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Boca Juniors",
+      "body": "O Boca disputa tradicionalmente o campeonato argentino da primeira divisão, ligado à AFA, e a Copa Argentina. Quando o clube se classifica na edição vigente, joga também a [Copa Libertadores](/campeonatos/libertadores/) ou a [Copa Sul-Americana](/campeonatos/sul-americana/), organizadas pela CONMEBOL. Confirme a participação no site da confederação antes de procurar o jogo.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). Buenos Aires costuma estar no mesmo horário de Brasília, mas não trate isso como regra fixa: confira o horário convertido na ficha ou no site oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Boca Juniors",
+      "body": "O **Superclásico**, contra o [River Plate](/times/river-plate/), é um dos clássicos mais conhecidos do futebol mundial e para Buenos Aires inteira. O apelido Xeneizes remete aos imigrantes genoveses que povoaram La Boca, e as cores azul e amarelo são marca do clube.\n\nPara acompanhar no dia a dia:\n\n- comunicados e calendário: site oficial do Boca;\n- campeonato nacional: AFA;\n- torneios continentais: CONMEBOL;\n- resumo do dia: [jogos de hoje](/jogos-hoje/).\n\nNossos critérios estão em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Boca Juniors hoje?",
+      "a": "Confira a ficha desta página: jogo confirmado hoje aparece ali com horário de Brasília. Sem confirmação, consulte o site oficial do Boca Juniors ou o calendário da AFA."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Boca Juniors?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende do detentor dos direitos da competição naquela edição. Verifique o comunicado oficial e a grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Boca Juniors quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube para escalação e placar, e a CONMEBOL em jogos continentais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club Atlético Boca Juniors",
+      "url": "https://www.bocajuniors.com.ar/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Asociación del Fútbol Argentino (AFA)",
+      "url": "https://www.afa.com.ar/",
+      "supports": "competições nacionais argentinas e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

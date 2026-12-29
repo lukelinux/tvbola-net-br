@@ -1,0 +1,88 @@
+{
+  "path": "/times/bota-sp/",
+  "lead": "A ficha abaixo mostra o próximo jogo do Botafogo-SP, de Ribeirão Preto, quando houver partida confirmada por fonte oficial, com data, horário de Brasília, adversário, competição e mando. Se ela indicar que não há jogo confirmado, partida e canal ainda não foram anunciados. Confira o calendário nos canais oficiais do clube, na Federação Paulista de Futebol e na CBF.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Botafogo Futebol Clube (Ribeirão Preto)"
+    },
+    {
+      "label": "Cidade",
+      "value": "Ribeirão Preto (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1918"
+    },
+    {
+      "label": "Apelido",
+      "value": "Pantera"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Come-Fogo, contra o Comercial"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Botafogo-SP?",
+      "body": "Atenção ao nome: esta página trata do Botafogo de Ribeirão Preto, não do Botafogo do Rio de Janeiro. A ficha do próximo jogo usa apenas a tabela oficial das competições do clube paulista.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando houver partida confirmada, a ficha traz data e horário de Brasília (o mesmo de Ribeirão Preto), adversário, competição e mando, além da fonte da informação. Se ela estiver vazia, é sinal de que nenhuma partida foi publicada ainda ou de que o clube está entre competições.\n\nNa hora de buscar o jogo em outros sites, use Botafogo-SP ou Botafogo de Ribeirão Preto para evitar confusão com o homônimo carioca. A página de [jogos de hoje](/jogos-hoje/) mostra a agenda completa do dia."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Botafogo-SP ao vivo?",
+      "body": "O painel de transmissões confirmadas só exibe um canal depois de confirmação oficial para a partida. Painel vazio quer dizer que essa confirmação ainda não existe.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Nas divisões nacionais intermediárias e inferiores, a transmissão costuma ser mais pulverizada: há rodadas com vários jogos em streaming, alguns em canal pago e outros sem exibição. O estadual paulista segue contrato próprio. Em qualquer caso, verifique:\n\n- o anúncio oficial do Pantera ou do detentor dos direitos;\n- a grade oficial da emissora ou plataforma;\n- as condições de acesso (aberto, assinatura ou plano específico).\n\nMais detalhes no guia de [onde assistir futebol](/onde-assistir/). Sinais piratas são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Botafogo-SP",
+      "body": "O calendário costuma começar pelo [Campeonato Paulista](/campeonatos/paulistao/), organizado pela FPF, e seguir com o Campeonato Brasileiro na série definida pela edição anterior. Confira a série vigente na tabela da CBF e nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/). A [Copa do Brasil](/campeonatos/copa-do-brasil/) depende das vagas distribuídas a cada ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Botafogo-SP",
+      "body": "O clássico tradicional do Botafogo-SP é o Come-Fogo, contra o Comercial, também de Ribeirão Preto. No cenário do interior paulista, os jogos contra os campineiros [Ponte Preta](/times/ponte-preta/) e [Guarani](/times/guarani/) são confrontos frequentes nas competições estaduais e nacionais, conforme a edição.\n\nO clube costuma mandar jogos no Estádio Santa Cruz, em Ribeirão Preto. Confira o local e o horário na ficha oficial de cada partida, porque mudanças de mando podem ocorrer.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Botafogo-SP hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Se houver partida confirmada com a data de hoje, ela aparece com horário de Brasília. Se a ficha indicar que não há jogo confirmado, não há partida do Botafogo-SP anunciada para hoje; os canais oficiais do clube trazem eventuais mudanças."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Botafogo-SP?",
+      "a": "Só após o anúncio oficial do detentor dos direitos ou do clube. Nesse momento, o painel de transmissões confirmadas mostra o canal e a fonte. Os direitos variam por competição, série e fase, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar Botafogo-SP quando não há transmissão confirmada?",
+      "a": "Siga as redes e o site oficial do Botafogo-SP para escalação e atualizações, confirme data e local na tabela da FPF ou da CBF e procure narração em rádios de Ribeirão Preto com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

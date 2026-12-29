@@ -1,0 +1,29 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import FixtureList from '../FixtureList.astro';
+import { upcoming, forChannel } from '../../utils/fixtures';
+import { entityName, slugOf } from '../../utils/routes';
+import { SITE } from '../../data/site';
+import { channelAccessLabel } from '../../data/taxonomy';
+import { graph, organization, website, webPage, sportsEvent } from '../../utils/schema';
+import { channelLogo } from '../../utils/logos';
+import type { PageContent, RouteDef } from '../../types';
+
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const slug = slugOf(route.path);
+const name = entityName(route);
+const games = upcoming(forChannel(slug));
+const lastVerified = games.map((g) => g.verifiedAt).sort().at(-1) ?? null;
+const page = webPage(route, { dateModified: lastVerified ?? SITE.contentPreparedAt }) as Record<string, unknown>;
+// Referência factual à emissora/plataforma, sem atribuir propriedade de direitos.
+page.about = { '@type': 'Organization', name };
+const jsonLd = graph([organization(), website(), page, ...games.slice(0, 10).map(sportsEvent)]);
+const facts = content.facts.length ? content.facts : [{ label: 'Tipo de acesso', value: channelAccessLabel(route.silo) }];
+---
+<ArticleLayout route={route} content={{ ...content, facts }} jsonLd={jsonLd} factsTitle={`Ficha: ${name}`} factsImage={channelLogo(slug)} dataVerifiedAt={lastVerified}>
+  <div slot="m0" class="panel">
+    <p class="panel-title">Próximos jogos de competições exibidas</p>
+    <FixtureList fixtures={games} emptyTitle={`Nenhuma partida publicada para ${name}`} groupByDate limit={20} />
+  </div>
+</ArticleLayout>

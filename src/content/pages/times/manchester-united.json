@@ -1,0 +1,93 @@
+{
+  "path": "/times/manchester-united/",
+  "lead": "Quando a data e o horário do próximo jogo do Manchester United forem oficiais, eles aparecem na ficha acima, em horário de Brasília, com o canal no Brasil se a transmissão estiver anunciada. Para conferir antes, veja o [site oficial do Manchester United](https://www.manutd.com/) e o calendário da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Manchester United Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Manchester, Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1878, como Newton Heath"
+    },
+    {
+      "label": "Apelido",
+      "value": "Red Devils"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Manchester derby (Manchester City)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Manchester United?",
+      "body": "O Man United aparece na ficha acima assim que houver um jogo com data, hora e local confirmados por fonte oficial.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na Inglaterra, a Premier League publica a tabela da temporada antes do início e depois ajusta dias e horários conforme as escolhas das emissoras britânicas e os compromissos em copas. Por isso, um jogo pode mudar de sábado para domingo semanas depois da divulgação inicial.\n\nO Reino Unido usa um fuso próprio, diferente do restante da Europa ocidental continental, e também adota horário de verão. Como o Brasil não muda o relógio, a diferença para Brasília varia ao longo do ano; convertemos sempre a partir do horário oficial britânico."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Manchester United ao vivo?",
+      "body": "O painel de transmissões mostra o canal do próximo jogo dos Red Devils depois da confirmação da emissora, da plataforma ou do organizador.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos da Premier League, das copas inglesas e das competições da UEFA são negociados separadamente para o Brasil. Antes do jogo:\n\n1. procure o jogo na grade oficial do canal ou do aplicativo;\n2. verifique se o acesso é aberto, pago ou por streaming;\n3. confirme se o seu plano inclui aquela competição.\n\nNa página de [canais de futebol](/canais/) explicamos cada tipo de acesso. Transmissões não oficiais são ilegais e colocam seus dados em risco."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Manchester United",
+      "body": "O clube disputa tradicionalmente a [Premier League](/campeonatos/premier-league/), além das copas organizadas pela The Football Association (FA). A vaga em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), depende da campanha anterior; confirme sempre no site da [UEFA](https://www.uefa.com/).\n\nO Manchester United costuma mandar jogos em Old Trafford, em Manchester.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Manchester United",
+      "body": "O Manchester derby, contra o [Manchester City](/times/manchester-city/), divide a cidade. Fora dela, a rivalidade mais antiga é com o [Liverpool](/times/liverpool/), no confronto entre as duas principais cidades do noroeste inglês.\n\nComo jogos ingleses podem ser remarcados, confira a página de [jogos de hoje](/jogos-hoje/) no próprio dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Manchester United hoje?",
+      "a": "Só se a ficha do próximo jogo mostrar uma partida confirmada para hoje. Se não houver, consulte o calendário oficial do clube ou o da Premier League. Lembre que horários na Inglaterra podem ser alterados por decisão da liga."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Manchester United?",
+      "a": "O responsável pela transmissão no Brasil depende da competição e da temporada. O painel de transmissões mostra o canal assim que houver confirmação oficial para a partida."
+    },
+    {
+      "q": "Como acompanhar Manchester United quando não há transmissão confirmada?",
+      "a": "Use o site e o aplicativo oficiais do clube, a central de jogos da Premier League e o site da UEFA em partidas europeias. Eles trazem escalações, placar e lances autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Manchester United",
+      "url": "https://www.manutd.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário e horários do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

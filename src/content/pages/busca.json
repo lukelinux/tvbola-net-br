@@ -1,0 +1,23 @@
+{
+  "path": "/busca/",
+  "lead": "Digite o nome ou o apelido de um time, campeonato ou canal para encontrar a página correspondente no TVBola.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Resultados da busca",
+      "body": "Os resultados aparecem abaixo do campo, agrupados em times, campeonatos e canais.",
+      "subsections": [
+        {
+          "heading": "Nenhum resultado ou erro de consulta",
+          "body": "Não encontramos páginas para esse termo. Confira a grafia, tente sem acentos ou use outro nome, como o apelido do clube ou a sigla do campeonato."
+        }
+      ]
+    },
+    {
+      "heading": "Sugestões de times, campeonatos e canais",
+      "body": "Prefere navegar? Veja os [times de futebol](/times/), os [campeonatos de futebol](/campeonatos/), os [canais de futebol](/canais/) ou os [jogos de hoje](/jogos-hoje/)."
+    }
+  ],
+  "faqs": [],
+  "sources": []
+}

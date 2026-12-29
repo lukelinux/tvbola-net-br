@@ -1,0 +1,89 @@
+{
+  "path": "/times/ceara/",
+  "lead": "Até agora, o próximo jogo do Ceará não foi confirmado em fonte oficial, e a ficha desta página continua sem data, horário e canal. Para saber quando o Vozão joga, consulte o calendário do Ceará Sporting Club e as tabelas da CBF e da Federação Cearense de Futebol. Com a confirmação, o jogo aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Ceará Sporting Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Fortaleza (CE)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1914"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Vozão, Alvinegro de Porangabuçu"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Cearense de Futebol (FCF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Ceará?",
+      "body": "Apesar do nome, o Ceará é um clube da cidade de Fortaleza. A ficha acima mostra o próximo jogo do Vozão somente quando ele é publicado pelo organizador; nesta versão, ela exibe o aviso de que não há partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida for confirmada, a ficha informará data e horário de Brasília (o mesmo seguido hoje no Ceará), adversário, competição, rodada e mando. O Ceará costuma mandar jogos na Arena Castelão, estádio que divide com o rival; Porangabuçu, bairro da sede alvinegra, dá nome a um dos apelidos. O local de cada jogo é confirmado partida a partida."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Ceará ao vivo?",
+      "body": "Para assistir o Ceará ao vivo por meio legal, consulte o painel de transmissões confirmadas acima. Ele só lista um canal com confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel estiver vazio:\n\n- procure a partida na grade oficial da emissora ou do streaming;\n- confira o comunicado do clube ou do organizador;\n- veja se o seu acesso (aberto, TV paga, streaming ou pay-per-view) cobre a exibição.\n\nOs direitos mudam por competição e edição, e torneios regionais costumam ter acordos próprios. IPTV pirata é ilegal e inseguro. O guia de [onde assistir futebol](/onde-assistir/) explica as alternativas legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Ceará",
+      "body": "O Ceará costuma disputar o [Campeonato Cearense](/campeonatos/cearense/), organizado pela FCF, competições regionais do Nordeste, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional deve ser conferida a cada temporada nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). Nenhuma participação é tratada como certa antes da tabela oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Ceará",
+      "body": "O **Clássico-Rei**, contra o [Fortaleza](/times/fortaleza/), é a rivalidade que define o futebol cearense. Fora do estado, o Vozão tem confrontos recorrentes com clubes como o [Sport Recife](/times/sport/) nas competições regionais. Para ver as partidas confirmadas do dia, acesse [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Ceará hoje?",
+      "a": "Se houver jogo confirmado, ele aparece na ficha do topo com horário de Brasília. Quando a ficha indicar que não há partida, consulte o site oficial do Ceará e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Ceará?",
+      "a": "O canal depende da competição e dos direitos da edição vigente. A emissora ou plataforma entra na ficha depois de aparecer na grade oficial ou em comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar Ceará quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Ceará, as tabelas da CBF e da FCF e as rádios de Fortaleza. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Ceará Sporting Club",
+      "url": "https://www.cearasc.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Cearense de Futebol (FCF)",
+      "url": "https://www.futebolcearense.com.br/",
+      "supports": "organização do Campeonato Cearense e tabelas estaduais"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "path": "/politica-editorial/",
+  "lead": "O TVBola publica apenas informações de futebol que possam ser verificadas em fontes oficiais, mostra a origem e a data de cada checagem e corrige erros de forma rastreável. Não reproduzimos conteúdo protegido sem autorização e não aceitamos publicidade de apostas.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Como verificamos jogos e canais?",
+      "body": "Uma partida só aparece como confirmada quando data, horário e local foram publicados por fonte oficial. A ordem de prioridade é:\n\n| Prioridade | Fonte | O que confirma |\n|---|---|---|\n| 1 | Organizador da competição | tabela, data, horário, local |\n| 2 | Clube ou federação | mando, alterações, comunicados |\n| 3 | Grade oficial da emissora com direitos | canal e tipo de acesso |\n\nTodos os horários são exibidos no horário de Brasília.",
+      "subsections": [
+        {
+          "heading": "Responsabilidades, evidência e atualização",
+          "body": "Cada jogo guarda a fonte consultada e o horário da verificação, exibidos na ficha da partida. O status indica a situação: confirmado, adiado, cancelado ou pendente. A apuração e a revisão ficam com a equipe do TVBola. Detalhes em [Fontes e metodologia](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como atualizamos e corrigimos o conteúdo?",
+      "body": "Quando uma fonte oficial muda um horário, adia ou cancela um jogo, atualizamos o status e a data de verificação. Erros apontados por leitores são conferidos na fonte original antes de qualquer alteração. Para pedir uma correção, envie:\n\n- o endereço (URL) da página;\n- o que está errado;\n- a fonte oficial com a informação correta.\n\nO envio é feito pela página [Contato e correções](/contato/)."
+    },
+    {
+      "heading": "Como tratamos conflitos de interesse?",
+      "body": "O TVBola não exibe publicidade de apostas e não usa links de afiliados. A indicação de um canal depende apenas da confirmação oficial de direitos, não de acordo comercial. Qualquer parceria futura será declarada de forma visível aqui e em [Sobre o TVBola](/sobre/)."
+    },
+    {
+      "heading": "Que conteúdo não publicamos?",
+      "body": "- player, transmissão ou retransmissão de partidas;\n- links para IPTV pirata ou sinais não autorizados;\n- textos, imagens ou vídeos copiados sem licença;\n- jogos, resultados ou direitos sem confirmação oficial;\n- avaliações, depoimentos ou selos fictícios."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como sugerir uma correção?",
+      "a": "Informe a URL da página, o dado incorreto e a fonte oficial que comprova a informação certa. Use a página de contato para o envio. Toda sugestão é conferida na fonte original."
+    },
+    {
+      "q": "O site usa transmissões próprias?",
+      "a": "Não. Indicamos a fonte oficial (organizador, clube ou emissora com direitos) onde o jogo pode ser acompanhado legalmente."
+    },
+    {
+      "q": "Como identificar conteúdo atualizado?",
+      "a": "Cada partida mostra o horário da última verificação e o status atual. Se a checagem for antiga ou o status estiver pendente, confirme no site do organizador ou na grade da emissora antes do jogo."
+    }
+  ],
+  "sources": []
+}

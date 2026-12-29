@@ -1,0 +1,83 @@
+{
+  "path": "/times/paysandu/",
+  "lead": "Se o Paysandu tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. O calendário oficial do Papão está nos canais do clube, na Federação Paraense de Futebol e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Paysandu Sport Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Belém (PA)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1914"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Papão, Bicolor"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paraense de Futebol"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Re-Pa, contra o Remo"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Paysandu?",
+      "body": "A ficha do topo mostra o jogo assim que o organizador publica a partida, sem palpite de data.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Uma ficha preenchida responde: quando (data e horário de Brasília, o mesmo de Belém), contra quem, por qual competição e com que mando. A fonte aparece junto.\n\nBelém fica longe da maior parte dos adversários nacionais, e a logística de viagem às vezes leva o organizador a ajustar datas. Confira a tabela oficial perto do jogo. Para ver todas as partidas do dia, use [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Paysandu ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, exibe o canal quando há confirmação oficial para a partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Nas divisões nacionais inferiores e nos torneios regionais do Norte, a transmissão costuma ser fragmentada e muitas vezes regional: há jogos em emissoras locais, em plataformas de streaming, em canal pago ou sem exibição. O Parazão segue contrato próprio.\n\nRoteiro rápido:\n\n1. anúncio do Paysandu ou do detentor dos direitos;\n2. grade oficial da emissora ou plataforma, incluindo a grade regional do Pará;\n3. condições de acesso (aberto, pago ou plano).\n\nVeja também [onde assistir futebol](/onde-assistir/) e [canais de futebol](/canais/). IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Paysandu",
+      "body": "O calendário reúne o Campeonato Paraense, organizado pela Federação Paraense de Futebol, o Campeonato Brasileiro e, conforme a vaga, a [Copa do Brasil](/campeonatos/copa-do-brasil/) e a Copa Verde. A série nacional muda com acesso e rebaixamento; confira a edição vigente na tabela da CBF e nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quando o clube estiver nessas séries.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Paysandu",
+      "body": "O Re-Pa, contra o [Remo](/times/remo/), é o clássico de Belém e um dos mais tradicionais do futebol brasileiro. Ele se repete no Parazão e, quando os dois estão na mesma série, também no Brasileiro.\n\nBicolor por causa das cores azul-celeste e branco, o Paysandu também é chamado de Papão da Curuzu, referência ao Estádio Leônidas Castro, a Curuzu. O clube costuma mandar jogos ali ou no Mangueirão, especialmente em partidas de grande público; confirme o local na ficha oficial de cada jogo.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Paysandu hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Partida com a data de hoje significa confirmação oficial, com horário de Brasília, igual ao de Belém. Se não houver jogo listado, confira os canais oficiais do clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Paysandu?",
+      "a": "O canal aparece após o anúncio oficial do clube ou do detentor dos direitos, e o painel de transmissões confirmadas mostra então o nome e a fonte. Em divisões inferiores e torneios regionais, a exibição pode ser regional ou não existir."
+    },
+    {
+      "q": "Como acompanhar Paysandu quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Paysandu para escalação e atualizações, confirme data e local na tabela da Federação Paraense ou da CBF e procure narração em rádios de Belém com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

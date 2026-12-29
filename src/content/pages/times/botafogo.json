@@ -1,0 +1,85 @@
+{
+  "path": "/times/botafogo/",
+  "lead": "Por enquanto, o próximo jogo do Botafogo não foi confirmado em fonte oficial: data, horário e canal seguem em aberto. A ficha desta página continua vazia até a publicação pelo clube, pela CBF ou pela FERJ. Para saber quando o Glorioso joga, consulte o calendário oficial; quando houver partida confirmada, ela aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Botafogo de Futebol e Regatas"
+    },
+    {
+      "label": "Cidade",
+      "value": "Rio de Janeiro (RJ)"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Glorioso, Estrela Solitária"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "FERJ"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Botafogo?",
+      "body": "A ficha acima resume o próximo compromisso assim que ele é confirmado. Hoje ela mostra o aviso de que não há jogo validado. Para acompanhar a divulgação, consulte os canais do clube, da CBF ou da FERJ.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Ao ser preenchida, a ficha informa data, horário de Brasília, adversário, competição, rodada e mando. O mando indica quem recebe a partida; o Botafogo costuma jogar em casa no Estádio Nilton Santos, no Engenho de Dentro, mas a escolha do local é confirmada em cada jogo. Horários podem mudar depois da divulgação da tabela, por isso vale conferir de novo na véspera."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Botafogo ao vivo?",
+      "body": "Para assistir o Botafogo ao vivo por meio legal, comece pelo painel de transmissões confirmadas, acima. Ele só lista um canal quando há prova oficial de que aquele jogo será exibido.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel estiver vazio, faça a checagem você mesmo em duas etapas: procure a partida na grade oficial da emissora ou plataforma e confirme no site ou nas redes oficiais do clube. Depois, verifique as condições de acesso: sinal aberto, assinatura, plano de streaming ou pay-per-view. Direitos mudam por competição e até por fase. Não use IPTV pirata: é ilegal e inseguro. O guia de [onde assistir futebol](/onde-assistir/) ajuda a comparar as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Botafogo",
+      "body": "A temporada do Botafogo normalmente inclui:\n\n- o [Campeonato Carioca](/campeonatos/carioca/), organizado pela FERJ;\n- o Campeonato Brasileiro, na divisão definida pela edição anterior; veja as páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/);\n- a [Copa do Brasil](/campeonatos/copa-do-brasil/);\n- torneios continentais, quando há classificação.\n\nNenhuma dessas participações é tratada como certa antes da confirmação na tabela oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Botafogo",
+      "body": "O duelo com o [Fluminense](/times/fluminense/), conhecido como Clássico Vovô, é um dos mais antigos do futebol brasileiro. O Botafogo também enfrenta [Flamengo](/times/flamengo/) e [Vasco da Gama](/times/vasco/) nos grandes clássicos do Rio. A Estrela Solitária do escudo é a marca mais reconhecida do clube e dá nome a um de seus apelidos.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Botafogo hoje?",
+      "a": "Veja a ficha do topo: ela mostra o jogo do dia quando há confirmação oficial. Se não houver, consulte o site oficial do Botafogo ou a tabela da competição. A página de jogos de hoje lista todas as partidas confirmadas."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Botafogo?",
+      "a": "Só é possível responder com a confirmação da edição vigente. Cada competição tem seu acordo de direitos. O canal entra na ficha quando consta da grade oficial da emissora ou de comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar Botafogo quando não há transmissão confirmada?",
+      "a": "Acompanhe os perfis oficiais do clube, a tabela do organizador e a cobertura de rádios esportivas. Aplicativos oficiais de competição trazem lances e placar."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Botafogo de Futebol e Regatas",
+      "url": "https://www.botafogo.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação de Futebol do Estado do Rio de Janeiro (FERJ)",
+      "url": "https://www.fferj.com.br/",
+      "supports": "organização do Campeonato Carioca e tabelas estaduais"
+    }
+  ]
+}

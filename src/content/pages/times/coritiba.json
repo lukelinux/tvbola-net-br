@@ -1,0 +1,89 @@
+{
+  "path": "/times/coritiba/",
+  "lead": "No momento, o próximo jogo do Coritiba não foi confirmado em fonte oficial. Sem data, horário e canal, a ficha desta página está vazia. Para saber quando o Coxa joga, consulte o calendário do Coritiba Foot Ball Club e as tabelas da CBF e da Federação Paranaense de Futebol. Assim que houver confirmação, o jogo aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Coritiba Foot Ball Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Curitiba (PR)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1909"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Coxa, Coxa-Branca"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paranaense de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Coritiba?",
+      "body": "Repare na grafia: o clube é **Coritiba**, com \"o\", enquanto a cidade é Curitiba. A ficha acima mostra o próximo jogo do Coxa-Branca apenas quando ele é publicado oficialmente. Nesta versão, ela exibe o aviso de que não há partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "- **Data e horário**: sempre em horário de Brasília, que Curitiba segue hoje; podem ser alterados pelo organizador.\n- **Adversário e rodada**: conforme a tabela oficial.\n- **Competição**: conferida na edição vigente.\n- **Mando**: o Coritiba costuma mandar jogos no Couto Pereira, no Alto da Glória; o estádio é confirmado partida a partida."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Coritiba ao vivo?",
+      "body": "Para assistir o Coritiba ao vivo de forma legal, use o painel de transmissões confirmadas, logo acima. Ele só mostra o canal quando há confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel estiver vazio, procure a partida na grade oficial da emissora ou do serviço de streaming e confira o comunicado do clube ou do organizador. Depois, veja se o seu acesso inclui a exibição: TV aberta, TV paga, streaming ou pay-per-view. Direitos mudam por competição, fase e edição. IPTV pirata é ilegal e inseguro. Veja o guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Coritiba",
+      "body": "O ano do Coritiba costuma começar no [Campeonato Paranaense](/campeonatos/paranaense/), organizado pela Federação Paranaense de Futebol, e seguir com o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). Como a divisão nacional depende da campanha anterior, confira em qual delas o clube está nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). A página de [jogos de hoje](/jogos-hoje/) reúne as partidas confirmadas do dia.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Coritiba",
+      "body": "O **Athletiba**, contra o [Athletico-PR](/times/athletico-pr/), é o clássico de maior rivalidade do Paraná. O Coxa também enfrenta o [Paraná Clube](/times/parana/) em duelos tradicionais da capital. O apelido Coxa-Branca é usado com orgulho pela torcida e remete à origem do clube, ligada à comunidade de imigrantes alemães de Curitiba.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Coritiba hoje?",
+      "a": "A ficha no topo mostra o jogo do dia quando ele está confirmado. Se ela informar que não há partida, consulte o site oficial do Coritiba e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Coritiba?",
+      "a": "O canal depende da competição e do acordo de direitos da edição vigente. A emissora ou plataforma entra na ficha depois de aparecer na grade oficial ou em comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar Coritiba quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Coritiba, as tabelas da CBF e da Federação Paranaense e as rádios de Curitiba. Aplicativos oficiais de competição mostram o andamento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Coritiba Foot Ball Club",
+      "url": "https://www.coritiba.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paranaense de Futebol",
+      "url": "https://federacaopr.com.br/",
+      "supports": "organização do Campeonato Paranaense e tabelas estaduais"
+    }
+  ]
+}

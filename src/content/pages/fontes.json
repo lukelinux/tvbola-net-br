@@ -1,0 +1,60 @@
+{
+  "path": "/fontes/",
+  "lead": "O TVBola confirma jogos e transmissões em fontes oficiais, nesta ordem: organizador da competição, clube ou federação e, para o canal, a grade oficial da emissora com direitos. Cada partida mostra a fonte e o horário da verificação. Informação sem confirmação oficial aparece como pendente, nunca como certa.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Que fontes oficiais consultamos?",
+      "body": "| Tipo de fonte | Exemplos | Usada para |\n|---|---|---|\n| Organizador | [CBF](https://www.cbf.com.br/), [CONMEBOL](https://www.conmebol.com/), [FIFA](https://www.fifa.com/), federações estaduais, ligas estrangeiras | tabela, data, horário, local |\n| Clube | site e canais oficiais do clube | mando, alterações, comunicados |\n| Emissora com direitos | grade oficial e app da TV ou do streaming | canal e tipo de acesso |\n\nSites de terceiros, redes sociais não oficiais e listas antigas de direitos não servem como confirmação.",
+      "subsections": [
+        {
+          "heading": "Responsabilidades, evidência e atualização",
+          "body": "Para cada partida registramos a fonte consultada, a data e a hora da consulta e o status resultante. Esses dados aparecem na ficha do jogo, e a apuração e a revisão são feitas pela equipe do TVBola."
+        }
+      ]
+    },
+    {
+      "heading": "Como validamos horários e transmissão?",
+      "body": "O horário vale quando publicado pelo organizador e é convertido para o horário de Brasília. O canal só é exibido quando há confirmação do organizador ou da grade oficial da emissora para aquele jogo, no Brasil. Uma emissora ter direitos sobre um torneio não garante que exiba todas as partidas: a escolha pode variar por rodada, fase e plano."
+    },
+    {
+      "heading": "Como tratamos divergências e mudanças?",
+      "body": "Se duas fontes divergirem, prevalece a de maior prioridade, em geral o organizador. Enquanto a divergência não se resolve, o status fica como pendente. Adiamentos e cancelamentos recebem o status correspondente e nova data de verificação. Consulte a agenda atualizada em [jogos de hoje](/jogos-hoje/) e o guia [onde assistir futebol](/onde-assistir/)."
+    },
+    {
+      "heading": "Como reportar erro?",
+      "body": "Envie a URL da página, o dado incorreto e a fonte oficial com a informação certa. O envio é feito pela página [Contato e correções](/contato/). As regras de correção estão na [Política editorial](/politica-editorial/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "O canal listado garante transmissão?",
+      "a": "Não totalmente. O canal reflete a confirmação oficial no momento da verificação, mas emissoras podem alterar a grade. Confira o horário da checagem na ficha e, perto do jogo, a grade oficial ou o app da emissora."
+    },
+    {
+      "q": "Como é registrada a data de consulta?",
+      "a": "Cada partida guarda a data e a hora em que a fonte foi consultada, no horário de Brasília. Essa informação aparece na ficha do jogo como última verificação e muda sempre que a checagem é refeita."
+    },
+    {
+      "q": "Como identificar a fonte de uma partida?",
+      "a": "Na ficha de cada jogo, o campo de fonte indica quem publicou a informação (organizador, clube ou emissora), com link para o site oficial. Assim você pode conferir o dado diretamente na origem."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "organizadora das competições nacionais"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "organizadora das competições sul-americanas"
+    },
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "organizadora de competições mundiais"
+    }
+  ]
+}

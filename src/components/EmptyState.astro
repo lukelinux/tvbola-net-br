@@ -1,0 +1,12 @@
+---
+/** Estado vazio honesto: nunca preenche com dados inventados. */
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<div class="empty-state" role="status">
+  <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="24" height="20" rx="4" /><path d="M4 12h24M11 3v6M21 3v6" stroke-linecap="round" /><path d="M12 19h8" stroke-linecap="round" /></svg>
+  <div>
+    <p><strong>{title}</strong></p>
+    <p><slot /></p>
+  </div>
+</div>

@@ -1,0 +1,51 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import FixtureList from '../FixtureList.astro';
+import EmptyState from '../EmptyState.astro';
+import { upcoming, forTeam, channelLabel, formatDateTime, teamLabel } from '../../utils/fixtures';
+import { entityName, slugOf } from '../../utils/routes';
+import { SITE } from '../../data/site';
+import { crestFor } from '../../utils/crests';
+import { graph, organization, website, webPage, sportsTeam, sportsEvent } from '../../utils/schema';
+import type { PageContent, RouteDef } from '../../types';
+
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const slug = slugOf(route.path);
+const name = entityName(route);
+const crest = crestFor(slug);
+const games = upcoming(forTeam(slug));
+const next = games.slice(0, 1);
+const broadcasts = games.flatMap((f) => f.broadcasts.filter((b) => b.confirmed).map((b) => ({ f, b })));
+const lastVerified = games.map((g) => g.verifiedAt).sort().at(-1) ?? null;
+const jsonLd = graph([
+  organization(), website(),
+  webPage(route, { dateModified: lastVerified ?? SITE.contentPreparedAt }),
+  sportsTeam(route, content),
+  ...next.map(sportsEvent),
+]);
+---
+<ArticleLayout route={route} content={content} jsonLd={jsonLd} factsTitle={`Ficha: ${name}`} factsImage={crest} dataVerifiedAt={lastVerified}>
+  <div slot="m0" class="panel">
+    <p class="panel-title">Próximo jogo confirmado</p>
+    <FixtureList fixtures={next} emptyTitle={`Nenhum jogo de ${name} publicado no momento`} />
+  </div>
+  <div slot="m1" class="panel">
+    <p class="panel-title">Transmissões confirmadas</p>
+    {broadcasts.length ? (
+      <ul>{broadcasts.map(({ f, b }) => {
+        const ch = channelLabel(b.channel, b.name);
+        const rival = teamLabel(f.home === slug ? f.away : f.home);
+        return <li>{ch.href ? <a href={ch.href}>{ch.name}</a> : ch.name}: {name} x {rival.name}, {formatDateTime(f.kickoff)} (Brasília){b.scope && `, ${b.scope}`}. Fonte: <a href={b.source.url} rel="noopener external" class="ext">{b.source.label}</a></li>;
+      })}</ul>
+    ) : (
+      <EmptyState title="Nenhuma transmissão publicada">O canal de cada jogo aparece aqui assim que for anunciado.</EmptyState>
+    )}
+  </div>
+  {games.length > 1 && (
+    <div slot="m2" class="panel">
+      <p class="panel-title">Próximas partidas</p>
+      <FixtureList fixtures={games} emptyTitle="" groupByDate />
+    </div>
+  )}
+</ArticleLayout>

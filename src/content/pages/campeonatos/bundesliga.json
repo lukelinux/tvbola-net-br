@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/bundesliga/",
+  "lead": "O TVBola mostra os próximos jogos da Bundesliga depois que a liga alemã confirma data e horário, convertidos para o horário de Brasília. Sem comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. Na Alemanha, só os dois últimos caem direto; o 16º colocado ainda disputa um playoff.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "DFL (Deutsche Fußball Liga)"
+    },
+    {
+      "label": "País",
+      "value": "Alemanha"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "18 clubes, pontos corridos, 34 rodadas"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Bundesliga"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Bundesliga?",
+      "body": "O sábado concentra a rodada alemã, com vários jogos ao mesmo tempo no meio da tarde europeia, além de partidas na sexta à noite e no domingo. Em Brasília, isso costuma significar jogos no fim da manhã e no começo da tarde. A agenda acima traz rodada, mandante, visitante e estádio. Para o restante do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A DFL divulga o calendário-base no início do verão europeu e fixa os horários exatos em blocos de rodadas, considerando jogos europeus dos clubes. A pausa de inverno, curta, costuma cair entre o fim de dezembro e o começo de janeiro. Conferimos cada partida no site oficial da liga antes de marcá-la; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Bundesliga no Brasil?",
+      "body": "O painel acima só exibe canal com prova para o Brasil. Nos ciclos recentes, a liga alemã apostou em exibição digital no território brasileiro, com jogos em plataformas online, mas o arranjo muda por temporada. Para entender esse tipo de acesso, veja [CazéTV](/canais/cazetv/) e [Canal GOAT](/canais/canal-goat/), páginas que não confirmam direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Com vários jogos simultâneos no sábado, verifique quais partidas serão exibidas no Brasil e em qual plataforma. Serviços digitais podem exigir cadastro, ter janelas gratuitas limitadas ou bloquear o acesso fora do país. Não recorra a sinais piratas, que são ilegais; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Bundesliga?",
+      "body": "A Bundesliga é a primeira divisão do futebol alemão, organizada pela DFL (Deutsche Fußball Liga). Tem 18 clubes em pontos corridos, turno e returno, num total de 34 rodadas. Os dois últimos caem diretamente para a 2. Bundesliga, e o 16º colocado disputa um playoff em ida e volta contra o terceiro da segunda divisão.\n\nA temporada segue o calendário europeu e costuma ter uma pausa de inverno curta na virada do ano. O Klassiker, entre Bayern de Munique e Borussia Dortmund, é o confronto de maior apelo nas temporadas recentes; o Revierderby, entre Dortmund e Schalke, é o grande dérbi regional quando os dois estão na elite.\n\n| Item | O que saber |\n|---|---|\n| Organizador | DFL |\n| Formato | 18 clubes, pontos corridos, 34 rodadas |\n| Rebaixamento | Dois diretos + playoff do 16º colocado |\n| Calendário | Temporada europeia, com pausa de inverno curta |\n| Temporada vigente | Confirmar no site oficial da Bundesliga |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Bundesliga",
+      "body": "A Bundesliga tem uma tabela única de 18 clubes. O painel acima mostra pontos, saldo e data de atualização. Na leitura, observe o topo (vagas europeias), a 16ª posição, que leva ao playoff contra o terceiro da segunda divisão, e as duas últimas, de rebaixamento direto.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Bundesliga?",
+      "a": "O TVBola não confirmou canal para a temporada atual. A Bundesliga costuma licenciar os direitos brasileiros por temporada ou ciclo, com forte presença de plataformas digitais nos anos recentes. Confira o anúncio oficial e a programação da plataforma antes da rodada; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Bundesliga?",
+      "a": "A classificação está no [site oficial da Bundesliga](https://www.bundesliga.com/). Observe a 16ª posição, que leva ao playoff contra o terceiro da 2. Bundesliga, e as duas últimas, de queda direta. Para seguir clubes alemães, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Bundesliga está em Brasília?",
+      "a": "Sim. Convertemos para Brasília. A Alemanha usa a hora da Europa Central, quatro horas à frente de Brasília no inverno europeu e cinco no verão europeu. A tradicional rodada de sábado às 15h30 locais, por exemplo, começa às 11h30 ou às 10h30 em Brasília, conforme a época."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Bundesliga",
+      "url": "https://www.bundesliga.com/",
+      "supports": "calendário e tabela da Bundesliga"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

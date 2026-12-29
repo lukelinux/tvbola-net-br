@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/liga-portugal/",
+  "lead": "A agenda da Liga Portugal no TVBola mostra os jogos confirmados pela Liga Portuguesa de Futebol Profissional, convertidos para o horário de Brasília. Se ainda não houver comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. Em Portugal, a rodada é chamada de jornada.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Liga Portuguesa de Futebol Profissional (Liga Portugal)"
+    },
+    {
+      "label": "País",
+      "value": "Portugal"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "18 clubes, pontos corridos, 34 rodadas"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Liga Portugal"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Liga Portugal?",
+      "body": "Por ter muitos jogadores brasileiros, a liga portuguesa atrai público aqui, e o fuso ajuda: jogos à noite em Lisboa caem no fim da tarde em Brasília. A agenda acima mostra jornada (rodada), mandante, visitante, estádio e horário convertido. As rodadas costumam ir de sexta a segunda-feira. Para outras partidas, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A Liga Portugal sorteia o calendário antes da temporada e confirma dias e horários de cada jornada algumas semanas antes. Clubes em competições europeias, como os três grandes, costumam ter jogos ajustados. Partidas nas ilhas da Madeira e dos Açores podem sofrer alteração por condições de voo. Confirmamos no site oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Liga Portugal no Brasil?",
+      "body": "O painel acima só mostra canal com comprovação. Em Portugal, os direitos de transmissão costumam ser negociados pelos clubes, o que torna a cobertura internacional mais fragmentada; no Brasil, os jogos costumam aparecer em TV fechada e streaming, conforme o ciclo. Para entender esses meios, veja [ESPN](/canais/espn/) e [Disney+](/canais/disney-plus/), sem prova de direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Como os direitos são negociados clube a clube em Portugal, verifique se o jogo que você procura está no pacote do serviço brasileiro: pode haver partidas de alguns clubes fora da cobertura. Em viagem a Portugal, o acesso é outro. IPTV pirata é ilegal e insegura; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Liga Portugal?",
+      "body": "A primeira divisão portuguesa é organizada pela Liga Portuguesa de Futebol Profissional, a Liga Portugal (o nome comercial da competição muda conforme o patrocinador). Tem 18 clubes em pontos corridos, turno e returno, 34 rodadas. Nas temporadas recentes, os dois últimos caíram diretamente e o 16º disputou um playoff contra um clube da segunda divisão.\n\nO campeonato é marcado pelos chamados “três grandes”: Benfica, Porto e Sporting. Benfica x Porto é conhecido como O Clássico, e Benfica x Sporting como o dérbi de Lisboa. Como há muitos brasileiros nos elencos portugueses, a liga costuma atrair público no Brasil.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Liga Portugal |\n| Formato | 18 clubes, pontos corridos, 34 rodadas |\n| Rebaixamento | Dois diretos + playoff do 16º (temporadas recentes) |\n| Clássicos | Benfica, Porto e Sporting entre si |\n| Temporada vigente | Confirmar no site oficial da Liga Portugal |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Liga Portugal",
+      "body": "O painel acima mostra a classificação da Liga Portugal, com pontos, saldo e data de atualização. Na tabela portuguesa, a disputa pelo título e pelas vagas da UEFA costuma se concentrar nos clubes do topo, enquanto a 16ª posição leva ao playoff de permanência; confira critérios de desempate no regulamento.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Liga Portugal?",
+      "a": "Não há canal confirmado. Na liga portuguesa, os direitos costumam pertencer aos clubes, e a cobertura no Brasil depende de acordos que podem não incluir todos os jogos. Confira o anúncio do serviço brasileiro antes da jornada; quando houver comprovação, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Liga Portugal?",
+      "a": "O [site oficial da Liga Portugal](https://www.ligaportugal.pt/) traz classificação, resultados e calendário. Observe a disputa entre Benfica, Porto e Sporting no topo e a 16ª posição, ligada ao playoff de permanência. Para comparar com outras ligas, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Liga Portugal está em Brasília?",
+      "a": "Sim. O TVBola converte para Brasília. Portugal continental tem três horas a mais que Brasília no inverno europeu e quatro entre o fim de março e o fim de outubro, quando adota horário de verão. Os Açores ficam uma hora atrás de Lisboa. Um jogo às 20h30 em Lisboa começa às 17h30 ou às 16h30 em Brasília."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Liga Portugal",
+      "url": "https://www.ligaportugal.pt/",
+      "supports": "calendário e tabela da primeira divisão portuguesa"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

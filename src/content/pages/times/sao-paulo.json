@@ -1,0 +1,89 @@
+{
+  "path": "/times/sao-paulo/",
+  "lead": "O calendário do clube e as tabelas da CBF e da Federação Paulista mostram quando o Tricolor Paulista joga. Quando a partida for confirmada, ela aparece na ficha desta página com data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "São Paulo Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "São Paulo (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1930"
+    },
+    {
+      "label": "Apelido",
+      "value": "Tricolor Paulista"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de São Paulo?",
+      "body": "A ficha acima é atualizada com jogos publicados oficialmente pelo organizador.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo da ficha | O que observar |\n|---|---|\n| Data e horário | Sempre em horário de Brasília; sujeitos a remarcação |\n| Adversário | Conforme a tabela oficial |\n| Competição e rodada | Conferidas na edição vigente |\n| Mando | O São Paulo costuma mandar jogos no Morumbi, mas o local é confirmado em cada partida |\n\nPartidas fora do Brasil são exibidas com conversão para Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir São Paulo ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, indica o canal de um jogo do São Paulo quando há confirmação oficial. Canal citado em redes sociais sem anúncio oficial não vale como confirmação.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de transmissão no Brasil são negociados por competição e podem mudar por fase ou por plano de assinatura. Para ter certeza, procure o jogo na grade oficial da emissora ou do aplicativo, confirme no comunicado do clube e verifique se o seu acesso cobre aquela exibição (aberto, TV paga, streaming ou pay-per-view). IPTV pirata é ilegal e inseguro. A lista de [canais de futebol](/canais/) ajuda a entender cada opção."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de São Paulo",
+      "body": "O ano do São Paulo costuma reunir o [Campeonato Paulista](/campeonatos/paulistao/), o Campeonato Brasileiro, a [Copa do Brasil](/campeonatos/copa-do-brasil/) e, com classificação, torneios da Conmebol. A presença em cada um é conferida na edição vigente: a página do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e a da Série B mostram a divisão de cada clube no ano. Para acompanhar o dia a dia, use a página de [jogos de hoje](/jogos-hoje/) e o guia de [onde assistir futebol](/onde-assistir/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar São Paulo",
+      "body": "Os clássicos do Tricolor Paulista têm nomes próprios: **Majestoso** contra o [Corinthians](/times/corinthians/), **Choque-Rei** contra o [Palmeiras](/times/palmeiras/) e **San-São** contra o [Santos](/times/santos/). São os jogos de maior procura do calendário estadual e, com frequência, os que mais sofrem ajustes de data e horário. Confira a ficha na véspera.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de São Paulo hoje?",
+      "a": "Olhe a ficha do próximo jogo no topo. Se não houver partida listada, consulte o site oficial do São Paulo e a tabela da competição. A página de jogos de hoje lista as partidas confirmadas do dia."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de São Paulo?",
+      "a": "O canal depende do torneio e dos direitos daquela edição. A emissora ou plataforma aparece aqui depois de conferida na programação oficial ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar São Paulo quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube, as tabelas da CBF e da FPF e as rádios esportivas. Aplicativos oficiais de competição trazem o lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do São Paulo Futebol Clube",
+      "url": "https://www.saopaulofc.net/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "organização do Campeonato Paulista e tabelas estaduais"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/serie-a-italiana/",
+  "lead": "A agenda da Serie A Italiana no TVBola mostra os jogos confirmados pela Lega Serie A, convertidos para o horário de Brasília. Se ainda não houver comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. Dérbis como Inter x Milan e Roma x Lazio estão entre os jogos mais procurados da temporada italiana.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Lega Serie A"
+    },
+    {
+      "label": "País",
+      "value": "Itália"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "20 clubes, pontos corridos, 38 rodadas"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Lega Serie A"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Serie A Italiana?",
+      "body": "O campeonato italiano costuma distribuir cada rodada em vários horários entre sábado e segunda-feira, com jogos no almoço e à noite na Itália. Em Brasília, isso vai do início da manhã ao fim da tarde. A agenda acima mostra rodada, mandante, visitante, estádio e fonte. Para jogos de outras ligas, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A Lega Serie A divulga o calendário da temporada com as rodadas e anuncia os horários em lotes, às vezes com poucas semanas de antecedência. Dérbis podem ter horário fixado pela segurança pública local. Rodadas em meio de semana são comuns em períodos de calendário apertado. Confirmamos no site oficial da liga; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Serie A Italiana no Brasil?",
+      "body": "O painel acima fica vazio enquanto não há canal comprovado. A Serie A costuma ser licenciada no Brasil em pacote para um grupo de mídia, com transmissão em TV fechada e streaming, mas isso pode mudar no ciclo seguinte. Para entender o que cada serviço exige, veja [ESPN](/canais/espn/) e [Disney+](/canais/disney-plus/), sem que isso prove direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se o plano inclui o canal esportivo com a rodada italiana e se o streaming exibe todos os jogos ou apenas uma seleção. Jogos no horário de almoço italiano caem cedo no Brasil e às vezes ficam só no streaming. Em viagem, o detentor é outro. IPTV pirata é ilegal; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Serie A Italiana?",
+      "body": "A Serie A é a primeira divisão do futebol italiano, organizada pela Lega Serie A. O formato é de 20 clubes em pontos corridos, turno e returno, com 38 rodadas; os três últimos caem para a Serie B.\n\nA temporada segue o calendário europeu, em geral de agosto a maio. Entre os confrontos mais tradicionais estão o Derby della Madonnina (Inter x Milan), o Derby della Capitale (Roma x Lazio) e o Derby d’Italia (Juventus x Inter). As vagas italianas na Champions e na Europa League dependem da posição final e de regras da UEFA para cada temporada; o regulamento da liga detalha critérios de desempate.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Lega Serie A |\n| Formato | 20 clubes, pontos corridos, 38 rodadas |\n| Rebaixamento | Três últimos caem para a Serie B |\n| Calendário | Temporada europeia (em geral, agosto a maio) |\n| Temporada vigente | Confirmar no site oficial da Lega Serie A |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Serie A Italiana",
+      "body": "O painel acima mostra a classificação da Serie A Italiana, com pontos, saldo e data de atualização. Assim como em outras ligas europeias, a Itália usa o confronto direto entre clubes empatados como critério importante; confira a ordem exata no regulamento da Lega Serie A antes de interpretar empates na tabela.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Serie A Italiana?",
+      "a": "Ainda não há canal confirmado. A liga italiana negocia os direitos para o Brasil por ciclo, normalmente com jogos em TV fechada e streaming, e a seleção de partidas pode variar por rodada. Confira o anúncio do detentor; quando houver prova, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como consultar a tabela atual de Serie A Italiana?",
+      "a": "Use o [site oficial da Lega Serie A](https://www.legaseriea.it/) para classificação, resultados e calendário. Em empates na tabela, o confronto direto costuma ser critério importante; confira a ordem no regulamento. Para outras ligas, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Serie A Italiana está em Brasília?",
+      "a": "Sim, em Brasília. A Itália segue a hora da Europa Central: são quatro horas de diferença no inverno europeu e cinco no verão europeu. Jogos das 12h30 italianas, comuns no domingo, começam às 8h30 ou às 7h30 em Brasília, conforme a época do ano."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário e tabela da Serie A Italiana"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "_doc": "Alterações aprovadas pelo responsável sobre a planilha SEO. Aplicadas em src/utils/routes.ts sobre routes.json e internal-links.json.",
+  "routes": {
+    "/privacidade/": {
+      "approvedAt": "2026-12-29",
+      "title": "Política de privacidade",
+      "h1": "Política de privacidade",
+      "description": "Conheça as práticas de privacidade do TVBola, os dados tratados e os direitos do titular.",
+      "breadcrumbs": [
+        "Início",
+        "Política de privacidade"
+      ]
+    },
+    "/contato/": {
+      "approvedAt": "2026-12-29",
+      "description": "Fale com o TVBola para corrigir horário, jogo ou canal, tirar dúvidas editoriais e fazer pedidos sobre privacidade. Veja o que enviar para agilizar a checagem."
+    }
+  },
+  "anchors": {
+    "Política de privacidade (prévia)": "Política de privacidade"
+  }
+}

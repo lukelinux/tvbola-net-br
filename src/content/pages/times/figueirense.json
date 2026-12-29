@@ -1,0 +1,79 @@
+{
+  "path": "/times/figueirense/",
+  "lead": "O próximo jogo do Figueirense aparece na ficha abaixo assim que for confirmado por fonte oficial, com data, horário de Brasília, adversário, competição e mando. Se a ficha disser que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário pode ser conferido nos canais do clube, na Federação Catarinense de Futebol (FCF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Figueirense Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Florianópolis (SC), bairro do Estreito"
+    },
+    {
+      "label": "Fundação",
+      "value": "1921"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Figueira, Furacão do Estreito"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Catarinense de Futebol (FCF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Figueirense?",
+      "body": "Clubes que transitam entre séries nacionais podem ter calendários com mais pausas, e a ficha reflete isso: sem partida publicada, ela mostra o aviso de jogo não confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, a ficha traz:\n\n- **quando**: data e horário de Brasília, o mesmo de Florianópolis;\n- **contra quem**: o adversário da tabela oficial;\n- **por qual torneio**: estadual, Brasileiro ou Copa do Brasil;\n- **onde**: o mando, indicando se o Figueira joga em casa ou fora.\n\nPara ver os demais jogos do dia, consulte [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Figueirense ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra o canal somente quando há confirmação oficial para a partida. Sem ela, aparece o aviso correspondente.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Em divisões nacionais inferiores, a transmissão costuma ser mais fragmentada: parte dos jogos vai para plataformas de streaming, parte para canal pago e alguns ficam sem exibição. O Catarinense segue contrato próprio, definido a cada edição.\n\n| Pergunta | Onde confirmar |\n|---|---|\n| O jogo terá transmissão? | anúncio do Figueirense ou da federação |\n| Em qual canal ou plataforma? | grade oficial do detentor dos direitos |\n| É aberto ou pago? | página oficial da emissora ou plataforma |\n\nVeja o guia de [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/). Sinais piratas são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Figueirense",
+      "body": "O Campeonato Catarinense, organizado pela FCF, abre o calendário. Depois, o clube disputa o Campeonato Brasileiro na série que conquistou ou manteve na edição anterior. O Figueirense já esteve em diferentes divisões, então não presuma a série: confira a tabela da CBF e as páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quando o clube estiver nessas séries.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende de classificação em cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Figueirense",
+      "body": "O clássico do Figueirense é contra o [Avaí](/times/avai/), rival da mesma cidade. O Figueira fica no Estreito, na parte continental de Florianópolis, origem do apelido Furacão do Estreito; o Avaí tem a sede na ilha. No estadual, a [Chapecoense](/times/chapecoense/) é outro adversário frequente, conforme a edição.\n\nAs cores são o preto e o branco. O clube costuma mandar jogos no Estádio Orlando Scarpelli, no Estreito; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Figueirense hoje?",
+      "a": "A ficha do próximo jogo responde. Partida com a data de hoje indica jogo confirmado por fonte oficial; o aviso de jogo não confirmado indica que não há partida do Figueirense anunciada para hoje. Confira também os canais oficiais do clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Figueirense?",
+      "a": "O canal é exibido no painel de transmissões confirmadas depois do anúncio oficial do clube ou do detentor dos direitos. Em divisões inferiores, pode não haver transmissão."
+    },
+    {
+      "q": "Como acompanhar Figueirense quando não há transmissão confirmada?",
+      "a": "Acompanhe as redes e o site oficial do Figueirense, que costumam publicar escalação e atualizações, e confirme data e local na tabela da FCF ou da CBF. Rádios de Florianópolis podem narrar a partida; verifique a programação oficial delas."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

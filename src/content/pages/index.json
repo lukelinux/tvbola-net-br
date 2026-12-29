@@ -1,0 +1,56 @@
+{
+  "path": "/",
+  "lead": "Veja os jogos de futebol de hoje com horário de Brasília, encontre o seu time pela busca e acesse campeonatos e canais oficiais em poucos cliques. Em cada partida, o TVBola mostra quando o jogo começa e qual fonte oficial confirma onde assistir.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Quais são os jogos de hoje?",
+      "body": "O módulo acima lista as partidas do dia com data, horário de Brasília, mandante, visitante, competição e canal, sempre que esses dados estiverem confirmados. Quando nenhum jogo aparece, o aviso indica que ainda não há partida verificada para a data, e não que o dia esteja sem futebol. A lista completa, com filtros, fica em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Dados confirmados e última atualização",
+          "body": "Cada partida exibida traz a fonte consultada e o horário da última verificação. Os status possíveis são:\n\n- **Confirmado**: data, horário e local publicados pelo organizador;\n- **Adiado** ou **cancelado**: alteração oficial registrada;\n- **Pendente**: informação ainda sem confirmação oficial.\n\nSe a verificação for antiga, confira a fonte indicada antes do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir futebol ao vivo no Brasil?",
+      "body": "Futebol ao vivo no Brasil chega por TV aberta, canais por assinatura e serviços de streaming. Os direitos mudam conforme competição, edição, fase e plano, por isso o TVBola só mostra um canal quando há confirmação do organizador ou da grade oficial da emissora. O guia [onde assistir futebol](/onde-assistir/) explica cada forma de acesso.",
+      "subsections": [
+        {
+          "heading": "Como navegar para a fonte oficial",
+          "body": "Na ficha da partida, use o link da fonte para abrir o site do organizador, do clube ou da emissora. Antes de assinar qualquer serviço, confirme no app ou site oficial se o jogo está incluído no seu plano. Se a ficha ainda não mostrar canal, consulte a grade da emissora perto do horário."
+        }
+      ]
+    },
+    {
+      "heading": "Times de futebol por região",
+      "body": "O diretório acima organiza os clubes por estado, no Brasil, e por país, no exterior. Cada página de clube reúne a agenda filtrada pelo time e as formas oficiais de acompanhar os jogos. Veja todos os [times de futebol](/times/) ou use a [busca](/busca/) para procurar pelo nome ou apelido."
+    },
+    {
+      "heading": "Campeonatos e canais oficiais",
+      "body": "Os atalhos de competições levam a páginas com organizador, formato e calendário a conferir na edição vigente. Os cards de emissoras separam TV aberta, assinatura e streaming, sem prometer direitos que não foram confirmados. Navegue pelos [campeonatos de futebol](/campeonatos/) e pelos [canais de futebol](/canais/). Para entender os critérios de checagem, consulte [Fontes e metodologia](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "O TVBola transmite os jogos?",
+      "a": "Não. O TVBola é um guia de futebol: informa a agenda confirmada e indica a fonte oficial (organizador, clube ou emissora com direitos) para você assistir por um meio autorizado."
+    },
+    {
+      "q": "Como saber se um jogo está confirmado?",
+      "a": "Veja o status na ficha da partida: \"confirmado\" significa que data, horário e local foram publicados pelo organizador. A ficha também mostra a fonte e o horário da última verificação. Status \"pendente\" indica que ainda falta confirmação oficial."
+    },
+    {
+      "q": "Como encontrar o meu time?",
+      "a": "Use a busca pelo nome oficial ou pelo apelido do clube, ou navegue pelo diretório de times, organizado por estado e por país. A página do clube concentra a agenda filtrada e as orientações para encontrar a transmissão oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "organizadora das competições nacionais e fonte primária de tabelas e horários"
+    }
+  ]
+}

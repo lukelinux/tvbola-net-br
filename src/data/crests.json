@@ -1,0 +1,885 @@
+{
+  "flamengo": {
+    "src": "/images/escudos/escudo-flamengo.webp",
+    "alt": "Escudo do Clube de Regatas do Flamengo",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Clube de Regatas do Flamengo logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Clube_de_Regatas_do_Flamengo_logo.svg",
+      "license": "Public domain",
+      "artist": "Clube de Regatas do Flamengo"
+    }
+  },
+  "corinthians": {
+    "src": "/images/escudos/escudo-corinthians.webp",
+    "alt": "Escudo do Sport Club Corinthians Paulista",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Official Logo of Sport Club Corinthians Paulista crest 2026.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Official_Logo_of_Sport_Club_Corinthians_Paulista_crest_2026.png",
+      "license": "CC BY-SA 4.0",
+      "artist": "Fratino.koko"
+    }
+  },
+  "palmeiras": {
+    "src": "/images/escudos/escudo-palmeiras.webp",
+    "alt": "Escudo da Sociedade Esportiva Palmeiras",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Palmeiras logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Palmeiras_logo.svg",
+      "license": "Public domain",
+      "artist": "Sociedade Esportiva Palmeiras"
+    }
+  },
+  "sao-paulo": {
+    "src": "/images/escudos/escudo-sao-paulo.webp",
+    "alt": "Escudo do São Paulo Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "São Paulo Futebol Clube logo (2022).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Paulo_Futebol_Clube_logo_(2022).svg",
+      "license": "Public domain",
+      "artist": "São Paulo FC"
+    }
+  },
+  "santos": {
+    "src": "/images/escudos/escudo-santos.webp",
+    "alt": "Escudo do Santos Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Santos Futebol Clube logo (with stars and crown).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Santos_Futebol_Clube_logo_(with_stars_and_crown).png",
+      "license": "Public domain",
+      "artist": "Santos F.C."
+    }
+  },
+  "fluminense": {
+    "src": "/images/escudos/escudo-fluminense.webp",
+    "alt": "Escudo do Fluminense Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Fluminense Football Club.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fluminense_Football_Club.svg",
+      "license": "Public domain",
+      "artist": "Fluminense FC"
+    }
+  },
+  "botafogo": {
+    "src": "/images/escudos/escudo-botafogo.webp",
+    "alt": "Escudo do Botafogo de Futebol e Regatas",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Botafogo de Futebol e Regatas logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Botafogo_de_Futebol_e_Regatas_logo.svg",
+      "license": "Public domain",
+      "artist": "Botafogo de Futebol e Regatas"
+    }
+  },
+  "atletico-mg": {
+    "src": "/images/escudos/escudo-atletico-mg.webp",
+    "alt": "Escudo do Clube Atlético Mineiro",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Clube Atlético Mineiro logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Clube_Atl%C3%A9tico_Mineiro_logo.svg",
+      "license": "Public domain",
+      "artist": "Clube Atlético Mineiro"
+    }
+  },
+  "cruzeiro": {
+    "src": "/images/escudos/escudo-cruzeiro.webp",
+    "alt": "Escudo do Cruzeiro Esporte Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Cruzeiro Esporte Clube (logo).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cruzeiro_Esporte_Clube_(logo).svg",
+      "license": "Public domain",
+      "artist": "Cruzeiro Esporte Clube"
+    }
+  },
+  "gremio": {
+    "src": "/images/escudos/escudo-gremio.webp",
+    "alt": "Escudo do Grêmio Foot-Ball Porto Alegrense",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Gremio logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gremio_logo.svg",
+      "license": "Public domain",
+      "artist": "Grêmio Foot-Ball Porto Alegrense"
+    }
+  },
+  "internacional": {
+    "src": "/images/escudos/escudo-internacional.webp",
+    "alt": "Escudo do Sport Club Internacional",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Escudo do Sport Club Internacional.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Escudo_do_Sport_Club_Internacional.svg",
+      "license": "Public domain",
+      "artist": "Sport Club Internacional"
+    }
+  },
+  "bahia": {
+    "src": "/images/escudos/escudo-bahia.webp",
+    "alt": "Escudo do Esporte Clube Bahia",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Esporte Clube Bahia logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Bahia_logo.svg",
+      "license": "Public domain",
+      "artist": "Esporte Clube Bahia"
+    }
+  },
+  "vitoria": {
+    "src": "/images/escudos/escudo-vitoria.webp",
+    "alt": "Escudo do Esporte Clube Vitória",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Esporte Clube Vitória (2024).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Vit%C3%B3ria_(2024).svg",
+      "license": "Public domain",
+      "artist": "Esporte Clube Vitória"
+    }
+  },
+  "fortaleza": {
+    "src": "/images/escudos/escudo-fortaleza.webp",
+    "alt": "Escudo do Fortaleza Esporte Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Fortaleza Esporte Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fortaleza_Esporte_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Fortaleza Esporte Clube"
+    }
+  },
+  "ceara": {
+    "src": "/images/escudos/escudo-ceara.webp",
+    "alt": "Escudo do Ceará Sporting Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Ceará Sporting Club logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cear%C3%A1_Sporting_Club_logo.svg",
+      "license": "Public domain",
+      "artist": "Ceará Sporting Club"
+    }
+  },
+  "athletico-pr": {
+    "src": "/images/escudos/escudo-athletico-pr.webp",
+    "alt": "Escudo do Club Athletico Paranaense",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Club Athletico Paranaense logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Club_Athletico_Paranaense_logo.svg",
+      "license": "Public domain",
+      "artist": "Club Athletico Paranaense"
+    }
+  },
+  "coritiba": {
+    "src": "/images/escudos/escudo-coritiba.webp",
+    "alt": "Escudo do Coritiba Foot Ball Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Coritiba Foot Ball Club logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Coritiba_Foot_Ball_Club_logo.svg",
+      "license": "Public domain",
+      "artist": "Coritiba Foot Ball Club"
+    }
+  },
+  "goias": {
+    "src": "/images/escudos/escudo-goias.webp",
+    "alt": "Escudo do Goiás Esporte Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Goiás Esporte Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Goi%C3%A1s_Esporte_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Goiás Esporte Clube"
+    }
+  },
+  "atletico-go": {
+    "src": "/images/escudos/escudo-atletico-go.webp",
+    "alt": "Escudo do Atlético Clube Goianiense",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Atlético Clube Goianiense logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Clube_Goianiense_logo.svg",
+      "license": "Public domain",
+      "artist": "Futbox"
+    }
+  },
+  "vila-nova": {
+    "src": "/images/escudos/escudo-vila-nova.webp",
+    "alt": "Escudo do Vila Nova Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Vila Nova Logo Oficial.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vila_Nova_Logo_Oficial.svg",
+      "license": "Public domain",
+      "artist": "Vila Nova Futebol Clube"
+    }
+  },
+  "america-mg": {
+    "src": "/images/escudos/escudo-america-mg.webp",
+    "alt": "Escudo do América Futebol Clube (MG)",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "América Futebol Clube (Belo Horizonte, Minas Gerais) logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_(Belo_Horizonte,_Minas_Gerais)_logo.svg",
+      "license": "Public domain",
+      "artist": "América Futebol Clube (Belo Horizonte)"
+    }
+  },
+  "juventude": {
+    "src": "/images/escudos/escudo-juventude.webp",
+    "alt": "Escudo do Esporte Clube Juventude",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Esporte Clube Juventude logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Esporte_Clube_Juventude_logo.svg",
+      "license": "Public domain",
+      "artist": "Esporte Clube Juventude"
+    }
+  },
+  "mirassol": {
+    "src": "/images/escudos/escudo-mirassol.webp",
+    "alt": "Escudo do Mirassol Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Mirassol FC logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Mirassol_FC_logo.png",
+      "license": "Public domain",
+      "artist": "Mirassol Futebol Clube"
+    }
+  },
+  "santa-cruz": {
+    "src": "/images/escudos/escudo-santa-cruz.webp",
+    "alt": "Escudo do Santa Cruz Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Santa Cruz Futebol Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Santa_Cruz_Futebol_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Santa Cruz Futebol Clube"
+    }
+  },
+  "nautico": {
+    "src": "/images/escudos/escudo-nautico.webp",
+    "alt": "Escudo do Clube Náutico Capibaribe",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Clube Náutico Capibaribe (2010).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Clube_N%C3%A1utico_Capibaribe_(2010).svg",
+      "license": "Public domain",
+      "artist": "Clube Náutico Capibaribe"
+    }
+  },
+  "remo": {
+    "src": "/images/escudos/escudo-remo.webp",
+    "alt": "Escudo do Clube do Remo",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Clube do Remo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Clube_do_Remo.svg",
+      "license": "Public domain",
+      "artist": "Clube do Remo"
+    }
+  },
+  "avai": {
+    "src": "/images/escudos/escudo-avai.webp",
+    "alt": "Escudo do Avaí Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Avaí Futebol Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ava%C3%AD_Futebol_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Avaí Futebol Clube"
+    }
+  },
+  "figueirense": {
+    "src": "/images/escudos/escudo-figueirense.webp",
+    "alt": "Escudo do Figueirense Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Figueirense Futebol Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Figueirense_Futebol_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Figueirense Futebol Clube"
+    }
+  },
+  "chapecoense": {
+    "src": "/images/escudos/escudo-chapecoense.webp",
+    "alt": "Escudo da Associação Chapecoense de Futebol",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Logo Associação Chapecoense de Futebol.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol.svg",
+      "license": "Public domain",
+      "artist": "Chapecoense"
+    }
+  },
+  "criciuma": {
+    "src": "/images/escudos/escudo-criciuma.webp",
+    "alt": "Escudo do Criciúma Esporte Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Criciúma EC 2025 crest.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Crici%C3%BAma_EC_2025_crest.svg",
+      "license": "Public domain",
+      "artist": "Criciúma Esporte Clube"
+    }
+  },
+  "ponte-preta": {
+    "src": "/images/escudos/escudo-ponte-preta.webp",
+    "alt": "Escudo da Associação Atlética Ponte Preta",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Logo AA Ponte Preta.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_AA_Ponte_Preta.svg",
+      "license": "Public domain",
+      "artist": "Associação Atlética Ponte Preta"
+    }
+  },
+  "guarani": {
+    "src": "/images/escudos/escudo-guarani.webp",
+    "alt": "Escudo do Guarani Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Guarani Futebol Clube logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Guarani_Futebol_Clube_logo.svg",
+      "license": "Public domain",
+      "artist": "Guarani Futebol Clube"
+    }
+  },
+  "novorizontino": {
+    "src": "/images/escudos/escudo-novorizontino.webp",
+    "alt": "Escudo do Grêmio Novorizontino",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Grêmio Novorizontino.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Gr%C3%AAmio_Novorizontino.svg",
+      "license": "Public domain",
+      "artist": "Grêmio Novorizontino"
+    }
+  },
+  "cuiaba": {
+    "src": "/images/escudos/escudo-cuiaba.webp",
+    "alt": "Escudo do Cuiabá Esporte Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Cuiabá Esporte Clube.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cuiab%C3%A1_Esporte_Clube.svg",
+      "license": "Public domain",
+      "artist": "Cuiabá Esporte Clube"
+    }
+  },
+  "abc": {
+    "src": "/images/escudos/escudo-abc.webp",
+    "alt": "Escudo do ABC Futebol Clube",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "ABC FC - RN.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:ABC_FC_-_RN.svg",
+      "license": "Public domain",
+      "artist": "ABC Futebol Clube"
+    }
+  },
+  "america-rn": {
+    "src": "/images/escudos/escudo-america-rn.webp",
+    "alt": "Escudo do América Futebol Clube (RN)",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "América Futebol Clube (Natal, Rio Grande do Norte) logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Am%C3%A9rica_Futebol_Clube_(Natal,_Rio_Grande_do_Norte)_logo.svg",
+      "license": "Public domain",
+      "artist": "América Futebol Clube"
+    }
+  },
+  "crb": {
+    "src": "/images/escudos/escudo-crb.webp",
+    "alt": "Escudo do Clube de Regatas Brasil",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Clube de Regatas Brasil logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Clube_de_Regatas_Brasil_logo.svg",
+      "license": "Public domain",
+      "artist": "Clube de Regatas Brasil"
+    }
+  },
+  "csa": {
+    "src": "/images/escudos/escudo-csa.webp",
+    "alt": "Escudo do Centro Sportivo Alagoano",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Centro Sportivo Alagoano logo.png",
+      "page": "https://commons.wikimedia.org/wiki/File:Centro_Sportivo_Alagoano_logo.png",
+      "license": "Public domain",
+      "artist": "Centro Sportivo Alagoano"
+    }
+  },
+  "bota-sp": {
+    "src": "/images/escudos/escudo-bota-sp.webp",
+    "alt": "Escudo do Botafogo Futebol Clube (Ribeirão Preto)",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Botafogo Futebol Clube (Ribeirão Preto) logo (2021).png",
+      "page": "https://commons.wikimedia.org/wiki/File:Botafogo_Futebol_Clube_(Ribeir%C3%A3o_Preto)_logo_(2021).png",
+      "license": "Public domain",
+      "artist": "Botafogo Futebol Clube"
+    }
+  },
+  "bayern": {
+    "src": "/images/escudos/escudo-bayern.webp",
+    "alt": "Escudo do FC Bayern München",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "FC Bayern München logo (2024).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:FC_Bayern_M%C3%BCnchen_logo_(2024).svg",
+      "license": "Public domain",
+      "artist": "FC Bayern Munich"
+    }
+  },
+  "borussia-dortmund": {
+    "src": "/images/escudos/escudo-borussia-dortmund.webp",
+    "alt": "Escudo do Borussia Dortmund",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Borussia Dortmund logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Borussia_Dortmund_logo.svg",
+      "license": "Public domain",
+      "artist": "Lispir (Lispir)"
+    }
+  },
+  "bayer-leverkusen": {
+    "src": "/images/escudos/escudo-bayer-leverkusen.webp",
+    "alt": "Escudo do Bayer 04 Leverkusen",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Logo TSV Bayer 04 Leverkusen.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_TSV_Bayer_04_Leverkusen.svg",
+      "license": "Public domain",
+      "artist": "Unknown authorUnknown author"
+    }
+  },
+  "marseille": {
+    "src": "/images/escudos/escudo-marseille.webp",
+    "alt": "Escudo do Olympique de Marseille",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Olympique de Marseille 2026 logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Olympique_de_Marseille_2026_logo.svg",
+      "license": "Public domain",
+      "artist": "Olympique de Marseille"
+    }
+  },
+  "juventus": {
+    "src": "/images/escudos/escudo-juventus.webp",
+    "alt": "Escudo da Juventus Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Juventus FC - logo black (Italy, 2020).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Juventus_FC_-_logo_black_(Italy,_2020).svg",
+      "license": "Public domain",
+      "artist": "Interbrand, Global Brand Consultancy / Juventus Football Club SpA"
+    }
+  },
+  "inter-milao": {
+    "src": "/images/escudos/escudo-inter-milao.webp",
+    "alt": "Escudo do Football Club Internazionale Milano",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "FC Internazionale Milano 2021.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:FC_Internazionale_Milano_2021.svg",
+      "license": "Public domain",
+      "artist": "FC Internazionale Milano S.p.A. / Bureau Borsche"
+    }
+  },
+  "milan": {
+    "src": "/images/escudos/escudo-milan.webp",
+    "alt": "Escudo da Associazione Calcio Milan",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Logo of AC Milan.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_of_AC_Milan.svg",
+      "license": "Public domain",
+      "artist": "A.C. Milan\n\nUploaded by Vargklo at en.wikipedia"
+    }
+  },
+  "napoli": {
+    "src": "/images/escudos/escudo-napoli.webp",
+    "alt": "Escudo da Società Sportiva Calcio Napoli",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "SSC Napoli 2024 (deep blue navy).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:SSC_Napoli_2024_(deep_blue_navy).svg",
+      "license": "Public domain",
+      "artist": "Logo:  SSC Napoli S.p.A.\nUpload:  The White Lion"
+    }
+  },
+  "lazio": {
+    "src": "/images/escudos/escudo-lazio.webp",
+    "alt": "Escudo da Società Sportiva Lazio",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "S.S. Lazio logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:S.S._Lazio_logo.svg",
+      "license": "Public domain",
+      "artist": "S.S. Lazio"
+    }
+  },
+  "sporting": {
+    "src": "/images/escudos/escudo-sporting.webp",
+    "alt": "Escudo do Sporting Clube de Portugal",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Sporting Clube de Portugal.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Sporting_Clube_de_Portugal.svg",
+      "license": "Public domain",
+      "artist": "Woodbeatcool / Sporting Club de Portugal"
+    }
+  },
+  "ajax": {
+    "src": "/images/escudos/escudo-ajax.webp",
+    "alt": "Escudo do Amsterdamsche Football Club Ajax",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Logo AFC Ajax (1928-1991, 2025-).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Logo_AFC_Ajax_(1928-1991,_2025-).svg",
+      "license": "Public domain",
+      "artist": "AFC Ajax"
+    }
+  },
+  "feyenoord": {
+    "src": "/images/escudos/escudo-feyenoord.webp",
+    "alt": "Escudo do Feyenoord",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Feyenoord logo since 2024.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Feyenoord_logo_since_2024.svg",
+      "license": "Public domain",
+      "artist": "Feyenoord Rotterdam N.V."
+    }
+  },
+  "boca-juniors": {
+    "src": "/images/escudos/escudo-boca-juniors.webp",
+    "alt": "Escudo do Club Atlético Boca Juniors",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Boca Juniors logo18.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Boca_Juniors_logo18.svg",
+      "license": "Public domain",
+      "artist": "Estudio Shakespear"
+    }
+  },
+  "river-plate": {
+    "src": "/images/escudos/escudo-river-plate.webp",
+    "alt": "Escudo do Club Atlético River Plate",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Club Atlético River Plate logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Club_Atl%C3%A9tico_River_Plate_logo.svg",
+      "license": "Public domain",
+      "artist": "Club Atlético River Plate"
+    }
+  },
+  "racing": {
+    "src": "/images/escudos/escudo-racing.webp",
+    "alt": "Escudo do Racing Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Escudo de Racing Club (2014).svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Escudo_de_Racing_Club_(2014).svg",
+      "license": "Public domain",
+      "artist": "Racing Club de Avellaneda"
+    }
+  },
+  "independiente": {
+    "src": "/images/escudos/escudo-independiente.webp",
+    "alt": "Escudo do Club Atlético Independiente",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Escudo del Club Atlético Independiente de Avellaneda.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Independiente_de_Avellaneda.svg",
+      "license": "Public domain",
+      "artist": "Club Atlético Independiente"
+    }
+  },
+  "penarol": {
+    "src": "/images/escudos/escudo-penarol.webp",
+    "alt": "Escudo do Club Atlético Peñarol",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Escudo del Club Atlético Peñarol.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Escudo_del_Club_Atl%C3%A9tico_Pe%C3%B1arol.svg",
+      "license": "Public domain",
+      "artist": "Club Atlético Peñarol"
+    }
+  },
+  "nacional-uru": {
+    "src": "/images/escudos/escudo-nacional-uru.webp",
+    "alt": "Escudo do Club Nacional de Football",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Club Nacional de Football logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Club_Nacional_de_Football_logo.svg",
+      "license": "Public domain",
+      "artist": "Club Nacional de Football"
+    }
+  },
+  "al-nassr": {
+    "src": "/images/escudos/escudo-al-nassr.webp",
+    "alt": "Escudo do Al-Nassr Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Nassr FC Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nassr_FC_Logo.svg",
+      "license": "Public domain",
+      "artist": "Al Nassr FC"
+    }
+  },
+  "al-hilal": {
+    "src": "/images/escudos/escudo-al-hilal.webp",
+    "alt": "Escudo do Al-Hilal Saudi Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": {
+      "file": "Al Hilal SFC Logo.svg",
+      "page": "https://commons.wikimedia.org/wiki/File:Al_Hilal_SFC_Logo.svg",
+      "license": "Public domain",
+      "artist": "Cergun62"
+    }
+  },
+  "sport": {
+    "src": "/images/escudos/escudo-sport.webp",
+    "alt": "Escudo do Sport Club do Recife",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "real-madrid": {
+    "src": "/images/escudos/escudo-real-madrid.webp",
+    "alt": "Escudo do Real Madrid Club de Fútbol",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "barcelona": {
+    "src": "/images/escudos/escudo-barcelona.webp",
+    "alt": "Escudo do Futbol Club Barcelona",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "atletico-madrid": {
+    "src": "/images/escudos/escudo-atletico-madrid.webp",
+    "alt": "Escudo do Club Atlético de Madrid",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "manchester-united": {
+    "src": "/images/escudos/escudo-manchester-united.webp",
+    "alt": "Escudo do Manchester United Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "manchester-city": {
+    "src": "/images/escudos/escudo-manchester-city.webp",
+    "alt": "Escudo do Manchester City Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "liverpool": {
+    "src": "/images/escudos/escudo-liverpool.webp",
+    "alt": "Escudo do Liverpool Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "arsenal": {
+    "src": "/images/escudos/escudo-arsenal.webp",
+    "alt": "Escudo do Arsenal Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "chelsea": {
+    "src": "/images/escudos/escudo-chelsea.webp",
+    "alt": "Escudo do Chelsea Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "tottenham": {
+    "src": "/images/escudos/escudo-tottenham.webp",
+    "alt": "Escudo do Tottenham Hotspur Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "newcastle": {
+    "src": "/images/escudos/escudo-newcastle.webp",
+    "alt": "Escudo do Newcastle United Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "everton": {
+    "src": "/images/escudos/escudo-everton.webp",
+    "alt": "Escudo do Everton Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "aston-villa": {
+    "src": "/images/escudos/escudo-aston-villa.webp",
+    "alt": "Escudo do Aston Villa Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "benfica": {
+    "src": "/images/escudos/escudo-benfica.webp",
+    "alt": "Escudo do Sport Lisboa e Benfica",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "colo-colo": {
+    "src": "/images/escudos/escudo-colo-colo.webp",
+    "alt": "Escudo do Club Social y Deportivo Colo-Colo",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "psv": {
+    "src": "/images/escudos/escudo-psv.webp",
+    "alt": "Escudo do PSV Eindhoven",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "porto": {
+    "src": "/images/escudos/escudo-porto.webp",
+    "alt": "Escudo do Futebol Clube do Porto",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "psg": {
+    "src": "/images/escudos/escudo-psg.webp",
+    "alt": "Escudo do Paris Saint-Germain Football Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "roma": {
+    "src": "/images/escudos/escudo-roma.webp",
+    "alt": "Escudo da Associazione Sportiva Roma",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "inter-miami": {
+    "src": "/images/escudos/escudo-inter-miami.webp",
+    "alt": "Escudo do Inter Miami CF",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "bragantino": {
+    "src": "/images/escudos/escudo-bragantino.webp",
+    "alt": "Escudo do Red Bull Bragantino",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "paysandu": {
+    "src": "/images/escudos/escudo-paysandu.webp",
+    "alt": "Escudo do Paysandu Sport Club",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "lyon": {
+    "src": "/images/escudos/escudo-lyon.webp",
+    "alt": "Escudo do Olympique Lyonnais",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "vasco": {
+    "src": "/images/escudos/escudo-vasco.webp",
+    "alt": "Escudo do Club de Regatas Vasco da Gama",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  },
+  "parana": {
+    "src": "/images/escudos/escudo-parana.webp",
+    "alt": "Escudo do Paraná Clube",
+    "width": 256,
+    "height": 256,
+    "credit": null
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "path": "/times/parana/",
+  "lead": "A ficha abaixo mostra o próximo jogo do Paraná Clube quando houver partida confirmada por fonte oficial, com data, horário de Brasília, adversário, competição e mando. O calendário oficial está nos canais do clube de Curitiba, na Federação Paranaense de Futebol e, para competições nacionais, na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Paraná Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Curitiba (PR)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1989"
+    },
+    {
+      "label": "Origem",
+      "value": "fusão de Colorado e Pinheiros"
+    },
+    {
+      "label": "Apelido",
+      "value": "Tricolor da Vila"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paranaense de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Paraná Clube?",
+      "body": "Para o Paraná Clube, a ficha pode passar períodos sem partida, porque o calendário de clubes fora das séries principais tem intervalos maiores entre competições.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando há jogo confirmado, a ficha reúne data e horário de Brasília, que é o mesmo de Curitiba, adversário, competição e mando. Ela também indica a fonte da informação.\n\nSe a ficha estiver vazia, o caminho é a tabela do organizador: a Federação Paranaense para o estadual e a CBF para competições nacionais. Para ver todas as partidas do dia, consulte [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Paraná Clube ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há confirmação oficial para a partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Jogos de divisões estaduais e nacionais inferiores costumam ter transmissão mais irregular: algumas partidas ficam em plataformas de streaming ou canais próprios autorizados, outras não têm exibição. Isso torna a checagem ainda mais importante.\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o jogo terá transmissão | anúncio do clube ou da federação |\n| Qual canal ou plataforma | grade oficial do detentor dos direitos |\n| Como acessar | página oficial da plataforma (aberto, pago ou plano) |\n\nO guia de [onde assistir futebol](/onde-assistir/) ajuda a entender os formatos. Sinais piratas e IPTV não autorizado são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Paraná Clube",
+      "body": "O [Campeonato Paranaense](/campeonatos/paranaense/), organizado pela Federação Paranaense de Futebol, é a base do calendário. A divisão estadual em que o clube joga também depende da edição anterior, assim como sua presença no Campeonato Brasileiro. Confira a edição vigente na tabela da CBF; as páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) servem de referência quando o clube estiver nessas séries.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende de vaga obtida por estadual ou outros critérios da edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Paraná Clube",
+      "body": "O Paraná Clube surgiu em 1989 da fusão entre Colorado e Pinheiros, dois clubes de Curitiba. Seus rivais tradicionais na capital são [Coritiba](/times/coritiba/) e [Athletico-PR](/times/athletico-pr/), adversários que só enfrenta quando as competições coincidem.\n\nO apelido Tricolor da Vila faz referência à Vila Capanema, bairro onde fica o Estádio Durival Britto e Silva, em que o clube costuma mandar jogos. Confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Paraná Clube hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Partida com a data de hoje significa confirmação oficial. Se não houver jogo listado, os canais oficiais do clube trazem atualizações."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Paraná Clube?",
+      "a": "O canal aparece após o anúncio oficial do clube ou do detentor dos direitos. Nesse caso, o painel de transmissões confirmadas mostra o canal e a fonte. Em divisões inferiores, alguns jogos não têm transmissão."
+    },
+    {
+      "q": "Como acompanhar Paraná Clube quando não há transmissão confirmada?",
+      "a": "Acompanhe as redes e o site oficial do Paraná Clube para escalação e atualizações, e confirme data e local na tabela da Federação Paranaense ou da CBF. Rádios de Curitiba podem narrar a partida; confira a programação oficial delas."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

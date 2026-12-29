@@ -1,0 +1,95 @@
+{
+  "path": "/apostas/loterias-e-quota-fixa/",
+  "lead": "Quota fixa é uma modalidade lotérica em que o apostador conhece, no momento da aposta, o fator que multiplicará o valor apostado em caso de acerto. Pelo texto da MP 1.394/2026, consultado em 29/12/2026, essa modalidade está proibida no Brasil, inclusive quando explorada por estados e pelo Distrito Federal. O mesmo texto diz que a proibição não se aplica às demais modalidades lotéricas autorizadas por lei.",
+  "facts": [
+    {
+      "label": "Origem legal da quota fixa",
+      "value": "Lei 13.756/2018"
+    },
+    {
+      "label": "Regulamentação posterior",
+      "value": "Lei 14.790/2023, em grande parte revogada pela MP"
+    },
+    {
+      "label": "Situação pela MP 1.394/2026",
+      "value": "Proibida, inclusive a estadual e a distrital"
+    },
+    {
+      "label": "Outras modalidades lotéricas",
+      "value": "Fora do alcance da proibição, segundo o texto da MP"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "O que eram apostas de quota fixa?",
+      "body": "Eram apostas, principalmente sobre resultados esportivos e, mais tarde, também sobre jogos on-line, em que o prêmio dependia de uma cotação fixada no momento da aposta. A modalidade foi criada pela [Lei 13.756/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13756.htm) e regulamentada pela [Lei 14.790/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm), com autorizações concedidas pela Secretaria de Prêmios e Apostas a partir de 2025. O conceito de cotação está explicado em [o que são odds](/apostas/odds/).",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "Conferido em 29/12/2026: [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), [tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) e [página da SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa). As leis de 2018 e 2023 foram consultadas como contexto histórico."
+        }
+      ]
+    },
+    {
+      "heading": "Como se distinguem das demais modalidades lotéricas?",
+      "body": "A diferença conceitual está em como o prêmio é definido:\n\n| Aspecto | Quota fixa | Outras modalidades lotéricas (ex.: prognósticos numéricos) |\n|---|---|---|\n| Prêmio | Valor apostado multiplicado por cotação conhecida na hora | Em geral, parte da arrecadação dividida entre os acertadores |\n| Objeto | Eventos esportivos reais ou eventos virtuais de jogos | Sorteios ou prognósticos definidos em lei |\n| Situação pelo texto da MP | Proibida | Não alcançada pela proibição |\n\nAs loterias federais operadas pela Caixa e outras modalidades previstas em lei seguem regras próprias, que não foram objeto desta MP.",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "Até 25/09/2026, a quota fixa era uma modalidade lotérica autorizada e coexistia com as demais. Estados e o Distrito Federal também podiam explorá-la em seus territórios. Pelo texto vigente da MP, a quota fixa passou a ser proibida para todos, inclusive para as loterias estaduais e distritais, cujas concessões dessa modalidade devem ser extintas. As outras modalidades seguem fora do alcance da norma. Textos anteriores à MP que tratam a quota fixa como permitida descrevem um cenário histórico."
+        }
+      ]
+    },
+    {
+      "heading": "Qual é o alcance da MP 1.394/2026?",
+      "body": "Segundo o texto publicado, a MP alcança:\n\n- a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa;\n- apostas sobre eventos esportivos reais e sobre eventos virtuais de jogos on-line;\n- operadores com autorização federal, loterias de quota fixa de estados e do DF e agentes no exterior que ofereçam apostas a pessoas no Brasil.\n\nFicam fora as demais modalidades lotéricas autorizadas por lei. A MP depende de votação no Congresso; o andamento está na [página da tramitação](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871). Detalhes em [lei das apostas 2026](/apostas/legislacao/) e o status das empresas em [casas de apostas no Brasil](/apostas/casas-de-apostas/).",
+      "subsections": []
+    },
+    {
+      "heading": "Onde conferir normas atualizadas?",
+      "body": "- [MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm): texto da proibição;\n- [Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871): aprovação, alteração ou perda de eficácia da MP;\n- [SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa): avisos e atos da secretaria;\n- [Lei 13.756/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13756.htm) e [Lei 14.790/2023](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm): histórico, lembrando que partes foram revogadas.\n\nPara loterias estaduais, consulte também o diário oficial e o órgão lotérico do seu estado. Para a visão geral, volte a [apostas no Brasil](/apostas/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "A proibição abrange toda loteria?",
+      "a": "Não. Segundo o texto publicado da MP 1.394/2026, a proibição alcança as apostas de quota fixa, inclusive as exploradas por estados e pelo DF, e não se aplica às demais modalidades lotéricas autorizadas por lei. A interpretação de casos específicos deve ser feita com base no texto oficial e na tramitação da MP."
+    },
+    {
+      "q": "Qual a diferença conceitual entre modalidades?",
+      "a": "Na quota fixa, o prêmio é o valor apostado multiplicado por uma cotação conhecida no momento da aposta, sobre eventos esportivos ou jogos. Em modalidades como as de prognósticos numéricos, o prêmio costuma vir de parte da arrecadação, dividida entre os acertadores de sorteios definidos em lei."
+    },
+    {
+      "q": "Onde consultar a regulamentação?",
+      "a": "No [texto da MP no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), na tramitação do Congresso Nacional e na página da SPA/MF. Para loterias estaduais, consulte o diário oficial e o órgão lotérico do estado. As leis de 2018 e 2023 ajudam a entender o histórico, mas partes foram revogadas."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    },
+    {
+      "label": "Planalto: Lei nº 13.756/2018",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13756.htm",
+      "supports": "origem legal da modalidade de quota fixa (contexto histórico); consulta em 29/12/2026"
+    },
+    {
+      "label": "Planalto: Lei nº 14.790/2023",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14790.htm",
+      "supports": "contexto histórico da regulamentação das apostas de quota fixa; consulta em 29/12/2026"
+    }
+  ]
+}

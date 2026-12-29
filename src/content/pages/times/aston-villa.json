@@ -1,0 +1,93 @@
+{
+  "path": "/times/aston-villa/",
+  "lead": "O próximo jogo do Aston Villa ainda não foi confirmado, e nenhum canal brasileiro anunciou a transmissão. A ficha acima será preenchida com data, horário de Brasília e fonte quando houver confirmação oficial. Até lá, consulte o [site oficial do Aston Villa](https://www.avfc.co.uk/) e a [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Aston Villa Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Birmingham, Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1874"
+    },
+    {
+      "label": "Apelido",
+      "value": "Villans"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Second City derby (Birmingham City)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Aston Villa?",
+      "body": "Por enquanto, a ficha indica que não há jogo confirmado do Villa. Ela será atualizada quando o clube ou o organizador publicar a partida.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Birmingham segue o fuso do Reino Unido, com horário de verão. Como o Brasil não altera o relógio, a diferença para Brasília muda em parte do ano; convertemos cada partida pelo horário local oficial.\n\nQuando preenchida, a ficha traz data, hora, adversário, competição, mando (Villa Park ou fora) e fonte."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Aston Villa ao vivo?",
+      "body": "O painel de transmissões ainda não tem canal para o Aston Villa. Ele só é preenchido com confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "| O que conferir | Onde |\n|---|---|\n| Competição do jogo | Ficha do próximo jogo |\n| Transmissão no Brasil | Grade oficial do canal ou do app |\n| Tipo de acesso e plano | Página oficial do serviço |\n\nDireitos mudam por competição e temporada. Veja também [canais de futebol](/canais/). Evite sinais não oficiais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Aston Villa",
+      "body": "O Aston Villa disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. A participação em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), depende da classificação e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO clube foi um dos fundadores da Football League, em 1888, e costuma mandar jogos no Villa Park.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Aston Villa",
+      "body": "O Second City derby, contra o Birmingham City, é o clássico da cidade, disputado quando os dois clubes estão na mesma competição. Na Premier League, partidas contra [Arsenal](/times/arsenal/), [Liverpool](/times/liverpool/) e outros grandes costumam atrair o público brasileiro.\n\nNo dia, veja a lista de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Aston Villa hoje?",
+      "a": "Veja a ficha no topo da página. Se ela mostrar uma partida com data de hoje, o jogo está confirmado. Se não, confira o calendário oficial do Aston Villa."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Aston Villa?",
+      "a": "Ainda não há canal confirmado. A transmissão no Brasil depende da competição e dos direitos da temporada. Com a confirmação oficial, o canal aparece no painel."
+    },
+    {
+      "q": "Como acompanhar Aston Villa quando não há transmissão confirmada?",
+      "a": "Acompanhe o site oficial do Aston Villa e as centrais da Premier League e da UEFA, que trazem placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Aston Villa",
+      "url": "https://www.avfc.co.uk/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

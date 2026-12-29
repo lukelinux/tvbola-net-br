@@ -1,0 +1,81 @@
+{
+  "path": "/apostas/odds/",
+  "lead": "Odds, ou cotações, eram os números que as plataformas de apostas usavam para indicar quanto pagariam se um resultado ocorresse. Elas refletiam a avaliação da própria empresa sobre as chances, já com uma margem a seu favor, e nunca garantiam nada sobre o jogo. Pelo texto da MP 1.394/2026, consultado em 29/12/2026, as apostas de quota fixa estão proibidas no Brasil, e o conceito aparece aqui só como registro histórico.",
+  "facts": [
+    {
+      "label": "Termo em português",
+      "value": "Cotação ou quota"
+    },
+    {
+      "label": "Modalidade",
+      "value": "Apostas de quota fixa"
+    },
+    {
+      "label": "Situação legal (consulta em 29/12/2026)",
+      "value": "Proibida pelo texto da MP 1.394/2026"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "O que eram odds nas apostas esportivas?",
+      "body": "Na modalidade de quota fixa, o apostador sabia no momento da aposta qual seria o fator de multiplicação do prêmio. Esse fator era a odd. No Brasil, o formato mais usado era o decimal: uma cotação de 2,00 indicava que o valor apostado seria multiplicado por dois em caso de acerto, incluindo o próprio valor apostado. Em caso de erro, o apostador perdia o valor.\n\nCotações menores eram associadas a resultados considerados mais prováveis pela empresa; cotações maiores, a resultados considerados menos prováveis.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "O contexto legal foi conferido em 29/12/2026 no [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), na [tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) e na [página da SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa). A explicação conceitual sobre probabilidade é editorial e de caráter geral; não constitui recomendação."
+        }
+      ]
+    },
+    {
+      "heading": "Qual a relação conceitual entre cotação e incerteza?",
+      "body": "Uma forma comum de ler uma cotação decimal é calcular o inverso dela, chamado de probabilidade implícita. A cotação 2,00 corresponde a 1 ÷ 2,00 = 50%; a cotação 4,00, a 25%.\n\nMas a probabilidade implícita não era a chance real. Ela embutia a margem da empresa. Somando as probabilidades implícitas de todos os resultados possíveis de uma partida, o total costumava passar de 100%; a diferença era a vantagem da operadora. Por isso, no longo prazo, o sistema era desenhado para que a empresa ganhasse, e não o conjunto de apostadores.",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "Hoje, as odds são um conceito histórico. Até setembro de 2026, elas eram exibidas por empresas autorizadas pela SPA. Pelo texto da MP 1.394/2026, a exploração, a oferta e a publicidade de apostas de quota fixa estão proibidas, e as autorizações foram extintas. Cotações exibidas hoje em sites ou grupos de mensagens não têm amparo legal no Brasil."
+        }
+      ]
+    },
+    {
+      "heading": "Por que odds não garantiam resultados?",
+      "body": "Porque o futebol é incerto. Uma cotação era um preço definido pela empresa com base em estatísticas, mercado e margem, e não uma previsão segura. Lesões, expulsões, clima, decisões de arbitragem e acaso mudam qualquer partida.\n\nMesmo o resultado considerado \"mais provável\" falha com frequência. Uma cotação baixa não protegia o apostador da perda; apenas reduzia o prêmio. Promessas de \"odds garantidas\", \"sinais certeiros\" ou \"método infalível\" eram e continuam sendo sinais de fraude. Se acompanhar resultados virou fonte de ansiedade ou prejuízo, veja [riscos das apostas esportivas](/apostas/jogo-responsavel/).",
+      "subsections": []
+    },
+    {
+      "heading": "Qual é o contexto legal atual?",
+      "body": "Pelo texto publicado da MP 1.394/2026, a oferta de apostas de quota fixa, que são justamente as apostas com cotação, está proibida em todo o território nacional, inclusive quando feita por agente no exterior a pessoa no Brasil. A publicidade também está vedada.\n\nA MP ainda depende de votação no Congresso. Para acompanhar, leia a [lei das apostas 2026](/apostas/legislacao/). A diferença entre a quota fixa e as loterias que continuam autorizadas está em [loterias e apostas de quota fixa](/apostas/loterias-e-quota-fixa/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Cotação era uma garantia?",
+      "a": "Não. A cotação era um preço definido pela empresa, com margem a favor dela, e não uma previsão. Qualquer partida pode terminar de forma inesperada. Uma cotação baixa indicava apenas que a empresa considerava o resultado mais provável e pagava menos por ele."
+    },
+    {
+      "q": "Odds e probabilidade são idênticas?",
+      "a": "Não. A probabilidade implícita, calculada como o inverso da cotação decimal, incluía a margem da operadora. Somadas, as probabilidades implícitas de todos os resultados costumavam passar de 100%. A chance real de um resultado é desconhecida e não pode ser lida diretamente na cotação."
+    },
+    {
+      "q": "Por que a página não recomenda apostas?",
+      "a": "Porque, segundo o texto da MP 1.394/2026, a oferta e a publicidade de apostas de quota fixa estão proibidas no Brasil. O objetivo é explicar um conceito, não incentivar o seu uso."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    }
+  ]
+}

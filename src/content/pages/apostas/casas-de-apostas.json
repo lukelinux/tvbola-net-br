@@ -1,0 +1,100 @@
+{
+  "path": "/apostas/casas-de-apostas/",
+  "lead": "Em consulta feita em 29/12/2026, o texto publicado da MP 1.394/2026 proíbe a exploração e a oferta de apostas de quota fixa no Brasil e extingue as autorizações que as antigas casas de apostas haviam recebido. Uma marca que operou legalmente até setembro de 2026 tem hoje apenas um histórico regulatório, não uma permissão para funcionar.",
+  "facts": [
+    {
+      "label": "Norma",
+      "value": "Medida Provisória nº 1.394, de 25/09/2026"
+    },
+    {
+      "label": "Efeito sobre autorizações",
+      "value": "Extintas pelo texto da MP; novos pedidos vedados"
+    },
+    {
+      "label": "Regime anterior",
+      "value": "Autorização da SPA/MF com base na Lei 14.790/2023"
+    },
+    {
+      "label": "Tramitação (consulta em 29/12/2026)",
+      "value": "Comissão mista aguardando instalação"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Qual é a situação das casas de apostas no Brasil?",
+      "body": "As casas de apostas de quota fixa não podem operar no Brasil pelo texto atual da MP 1.394/2026. A proibição vale para qualquer empresa, inclusive as que tinham autorização federal, as ligadas a loterias estaduais e as sediadas no exterior que oferecem apostas a pessoas no país.\n\nPelo texto publicado, as plataformas deveriam tornar seus sites e aplicativos indisponíveis dez dias após a publicação da MP. O [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/) informou que os sites e aplicativos deveriam estar fora do ar a partir de 6 de outubro de 2026.\n\nSe um site continua aceitando apostas depois disso, ele está atuando fora do que a norma permite, mesmo que use uma marca conhecida.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "As informações foram conferidas em 29/12/2026 no [texto da MP 1.394/2026 publicado pelo Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), na [página de tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) e no aviso da [Secretaria de Prêmios e Apostas](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa). A MP é provisória: o Congresso pode aprová-la, alterá-la ou deixá-la perder a validade. Confira sempre a versão vigente antes de tomar qualquer decisão."
+        }
+      ]
+    },
+    {
+      "heading": "O que mudou para plataformas previamente autorizadas?",
+      "body": "Para as plataformas que tinham autorização da SPA, o texto da MP prevê:\n\n1. **Extinção da autorização** no prazo de 30 dias da publicação, sem devolução do valor pago pela outorga e sem indenização.\n2. **Saída do ar** de sites e aplicativos e proibição de receber novos recursos nas contas dos apostadores.\n3. **Anulação das apostas em aberto**, com devolução integral do valor apostado; prêmios de apostas já apuradas continuam devidos.\n4. **Devolução dos saldos** por meio das instituições financeiras, com envio dos dados dos apostadores à SPA.\n5. **Obrigações que continuam**, como as fiscais, as de prevenção à lavagem de dinheiro e a guarda de registros.\n\nA explicação completa está em [lei das apostas 2026](/apostas/legislacao/), e o passo a passo dos saldos em [saldo em bet devolução](/apostas/saldos-e-restituicoes/).",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "Informação histórica é o que valia antes de 25/09/2026: a autorização concedida, a lista de marcas publicada pela SPA, o domínio \".bet.br\", as regras de publicidade da época. Informação vigente é o que vale hoje pelo texto da MP: atividade proibida e autorizações extintas.\n\nOs dois tipos coexistem na internet. Uma reportagem de 2025 que chama uma empresa de \"autorizada\" estava correta na época, mas não descreve o cenário atual. Por isso, ao ler sobre uma casa de apostas, verifique sempre a data do texto e a norma em vigor. Veja como ler essas listas em [bets autorizadas Brasil](/apostas/bets-autorizadas/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como verificar informações oficiais?",
+      "body": "Use somente fontes públicas e primárias:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Texto da proibição | [MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm) |\n| Se a MP foi aprovada, alterada ou perdeu a validade | [Tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) |\n| Avisos e atos da secretaria | [SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa) |\n| Cronograma de devolução | [Comunicado do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/) |\n\nDesconfie de páginas que se dizem \"oficiais\" mas pedem login, dados bancários ou pagamento. Órgãos públicos usam domínios gov.br.",
+      "subsections": []
+    },
+    {
+      "heading": "Onde consultar direitos do consumidor?",
+      "body": "Quem tinha conta em uma antiga plataforma continua protegido pelo Código de Defesa do Consumidor. Os caminhos são:\n\n- **a própria empresa**, pelos canais que ela informou oficialmente, guardando protocolos;\n- **o [Consumidor.gov.br](https://www.consumidor.gov.br/)**, plataforma pública da Senacon, do Ministério da Justiça, para reclamações;\n- **o Procon do seu estado ou município**;\n- **o seu banco**, pelo aplicativo ou pelos telefones impressos no cartão, em questões de devolução de valores;\n- **a [Ouvidoria do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/canais_atendimento/ouvidoria)**, para manifestações sobre a atuação da SPA.\n\nMensagens que oferecem ajuda para \"recuperar saldo\" mediante pagamento são suspeitas. Veja os sinais em [golpe casa de apostas](/apostas/fraudes-e-golpes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Uma antiga autorização continua válida?",
+      "a": "Não. Segundo o texto publicado da MP 1.394/2026, as autorizações concedidas com base na Lei 14.790/2023 foram extintas e novos pedidos ficaram vedados. Uma autorização antiga prova apenas que a empresa operou legalmente no passado. Se o Congresso alterar a MP, essa situação pode mudar; confira a tramitação."
+    },
+    {
+      "q": "Sites estrangeiros mudam o alcance da norma?",
+      "a": "Não. O texto da MP afirma que a proibição vale inclusive quando a aposta é oferecida por agente sediado no exterior a pessoa localizada no Brasil. A norma também prevê medidas de bloqueio de sites e obrigações para lojas de aplicativos e provedores. Estar hospedado fora do país não torna a oferta permitida."
+    },
+    {
+      "q": "Onde tirar dúvidas sobre saldo?",
+      "a": "Consulte primeiro os comunicados oficiais do Ministério da Fazenda sobre o cronograma de devolução. Para reclamar de uma empresa, use o Consumidor.gov.br ou o Procon; para dúvidas sobre crédito em conta, procure o seu banco por canais oficiais. Nunca pague taxa para liberar saldo."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: notícia sobre o prazo de retirada voluntária de recursos (05/10/2026)",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+      "supports": "cronograma oficial de retirada e devolução de saldos e papel da Caixa; consulta em 29/12/2026"
+    },
+    {
+      "label": "Consumidor.gov.br (Senacon/Ministério da Justiça)",
+      "url": "https://www.consumidor.gov.br/",
+      "supports": "canal público de reclamação de consumidores"
+    },
+    {
+      "label": "Ministério da Fazenda: Ouvidoria",
+      "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/ouvidoria",
+      "supports": "canal oficial para manifestações ao Ministério da Fazenda"
+    }
+  ]
+}

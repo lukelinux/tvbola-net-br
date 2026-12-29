@@ -1,0 +1,44 @@
+---
+import '../styles/global.css';
+import '../styles/editorial.css';
+import SEO from '../components/SEO.astro';
+import StructuredData from '../components/StructuredData.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_MODE } from '../data/site';
+import { robotsFor } from '../utils/routes';
+import { pageImage, type EditorialImage } from '../utils/editorial';
+import type { RouteDef } from '../types';
+
+interface Props { route: RouteDef; jsonLd?: unknown; ogType?: 'website' | 'article'; image?: EditorialImage | null }
+const { route, jsonLd, ogType } = Astro.props;
+/** Imagem de compartilhamento individual (manifesto editorial); sem ela, a arte padrão do TVBola. */
+const im = Astro.props.image ?? pageImage(route.path);
+const social = im?.social ? { image: im.social, imageWidth: im.social_width ?? undefined, imageHeight: im.social_height ?? undefined, imageAlt: im.alt } : {};
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <SEO title={route.title} description={route.description} path={route.path} robots={robotsFor(route)} ogType={ogType} {...social} />
+    <meta name="theme-color" content="#0d1624" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    {jsonLd && <StructuredData data={jsonLd} />}
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <Header current={route.path} />
+    {SITE_MODE === 'preview' && (
+      <div class="notice-bar" role="note"><div class="wrap">Versão de pré-produção: páginas fora do índice de buscadores.</div></div>
+    )}
+    <main id="conteudo" tabindex="-1">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

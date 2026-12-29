@@ -1,0 +1,80 @@
+{
+  "path": "/times/novorizontino/",
+  "lead": "Se houver partida confirmada do Novorizontino, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. O calendário oficial fica nos canais do Grêmio Novorizontino, na tabela da Federação Paulista de Futebol e na da CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Grêmio Novorizontino"
+    },
+    {
+      "label": "Cidade",
+      "value": "Novo Horizonte (SP)"
+    },
+    {
+      "label": "Apelido",
+      "value": "Tigre do Vale"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Novorizontino?",
+      "body": "A resposta mais rápida está na ficha no topo desta página. Ela mostra a partida assim que a tabela do organizador traz data e horário definidos.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O que a ficha mostra quando há jogo confirmado:\n\n| Campo | O que significa |\n|---|---|\n| Data e horário | sempre em horário de Brasília, o mesmo de Novo Horizonte |\n| Adversário | o clube indicado na tabela oficial |\n| Competição | estadual, Brasileiro, Copa do Brasil ou outro torneio da edição |\n| Mando | se o Tigre do Vale joga em casa ou fora |\n\nMudanças de data são comuns quando a tabela é desmembrada. Para uma visão de todo o dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Novorizontino ao vivo?",
+      "body": "O painel acima lista a transmissão quando o canal estiver confirmado para aquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para um clube do interior que pode transitar entre séries nacionais, a exibição varia bastante. Em séries inferiores, é comum que parte dos jogos fique com plataformas de streaming, com canais próprios autorizados ou sem transmissão. No estadual, o arranjo é outro e segue o contrato da FPF.\n\nAntes de procurar o jogo, confirme três pontos: quem anunciou a transmissão (clube ou detentor dos direitos), em que grade oficial ela aparece e se o acesso é gratuito ou pago. O guia de [onde assistir futebol](/onde-assistir/) e a página de [canais de futebol](/canais/) detalham os tipos de acesso. IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Novorizontino",
+      "body": "O primeiro semestre costuma ser dedicado ao [Campeonato Paulista](/campeonatos/paulistao/). Depois, o clube disputa o Campeonato Brasileiro na série definida pela edição anterior; confira a edição vigente no [Brasileirão Série B](/campeonatos/brasileirao-serie-b/), no [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou na tabela da CBF para as demais séries.\n\nA presença na [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de vaga de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Novorizontino",
+      "body": "O Novorizontino é da região noroeste do estado, a mesma do [Mirassol](/times/mirassol/), o que dá peso regional ao confronto entre os dois. O apelido Tigre do Vale e as cores amarelo e preto identificam o clube.\n\nO clube costuma mandar jogos no Estádio Jorge Ismael de Biasi, em Novo Horizonte. Como o mando pode mudar por questões de público, gramado ou decisão do organizador, confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Novorizontino hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela foi confirmada por fonte oficial. Se não houver, confira também os canais oficiais do clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Novorizontino?",
+      "a": "O canal aparece no painel de transmissões confirmadas assim que o detentor dos direitos ou o clube anuncia a partida. Os direitos mudam por competição, série e fase."
+    },
+    {
+      "q": "Como acompanhar Novorizontino quando não há transmissão confirmada?",
+      "a": "Acompanhe as redes e o site oficial do clube, que costumam publicar escalação e atualizações. Confirme data e local na tabela da FPF ou da CBF e procure narração em rádios com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "path": "/canais/",
+  "lead": "Este diretório organiza as emissoras e plataformas que aparecem na busca por futebol no Brasil, separadas por tipo de acesso: TV aberta, TV pública, TV por assinatura, pay-per-view, streaming e canais digitais. Cada página explica como acessar oficialmente e o que conferir. Estar na lista não significa ter direitos de um jogo; o canal de cada partida é confirmado na agenda.",
+  "facts": [
+    {
+      "label": "Canais e plataformas no diretório",
+      "value": "28"
+    },
+    {
+      "label": "Modalidades",
+      "value": "TV aberta, TV pública, TV paga, pay-per-view, streaming e digital"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais canais oferecem futebol no Brasil?",
+      "body": "Futebol no Brasil é distribuído por redes abertas, emissoras públicas, canais pagos, pacotes pay-per-view, serviços de streaming e canais digitais de clubes, entidades e criadores. Veja os canais agrupados por modalidade:\n\n| Modalidade | Canais e plataformas | Acesso típico |\n|---|---|---|\n| TV aberta | [TV Globo](/canais/globo/), [Record](/canais/record/), [SBT](/canais/sbt/), [Band](/canais/band/), [RedeTV!](/canais/redetv/) | Antena, parabólica, operadora |\n| TV pública | [TV Brasil](/canais/tv-brasil/), [TV Cultura](/canais/tv-cultura/), [TVE Bahia](/canais/tve-bahia/) | Antena, operadora, site oficial |\n| TV por assinatura | [SporTV](/canais/sportv/), [ESPN](/canais/espn/), [TNT Sports](/canais/tnt-sports/) | Pacote de operadora ou serviço digital autorizado |\n| Pay-per-view | [Premiere](/canais/premiere/) | Contratação específica do pacote |\n| Streaming | [Globoplay](/canais/globoplay/), [Prime Video](/canais/prime-video/), [Disney+](/canais/disney-plus/), [HBO Max](/canais/hbo-max/), [Paramount+](/canais/paramount-plus/), [DAZN](/canais/dazn/), [Apple TV](/canais/apple-tv/) | App oficial com assinatura |\n| Canais e plataformas digitais | [CazéTV](/canais/cazetv/), [GE TV](/canais/ge-tv/), [YouTube oficial](/canais/youtube-oficial/), [CBF TV](/canais/cbf-tv/), [FIFA+](/canais/fifa-plus/), [UOL](/canais/uol/) | Perfis e sites oficiais; regras por transmissão |\n| Serviços a confirmar | [Canal GOAT](/canais/canal-goat/), [Nosso Futebol](/canais/nosso-futebol/), [N Sports](/canais/n-sports/) | Modelo de acesso a confirmar na fonte oficial |\n\nA classificação descreve o tipo de serviço, não os direitos de transmissão, que mudam a cada edição.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "Quando o canal de uma partida é confirmado, a [agenda de jogos de hoje](/jogos-hoje/) mostra o canal, o horário de Brasília e a fonte. Sem confirmação oficial, o campo do canal fica vazio. O método está em [Fontes e metodologia](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "TV aberta e emissoras regionais",
+      "body": "Redes como [TV Globo](/canais/globo/), [Record](/canais/record/), [SBT](/canais/sbt/), [Band](/canais/band/) e [RedeTV!](/canais/redetv/) chegam pela antena, e as emissoras públicas, como [TV Brasil](/canais/tv-brasil/), [TV Cultura](/canais/tv-cultura/) e [TVE Bahia](/canais/tve-bahia/), seguem a mesma lógica de sinal aberto. A programação esportiva, porém, é montada em parte pelas afiliadas e parceiras de cada estado.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O sinal aberto não exige plano. O que muda é a praça: duas cidades podem ver jogos diferentes no mesmo horário. Versões on-line dessas emissoras podem pedir cadastro e ter restrição territorial."
+        }
+      ]
+    },
+    {
+      "heading": "TV por assinatura e serviços de streaming",
+      "body": "Canais pagos como [SporTV](/canais/sportv/), [ESPN](/canais/espn/) e [TNT Sports](/canais/tnt-sports/) dependem de pacote de operadora ou de serviço digital autorizado; o [Premiere](/canais/premiere/) é pay-per-view, contratado à parte. Plataformas como [Globoplay](/canais/globoplay/), [Prime Video](/canais/prime-video/), [Disney+](/canais/disney-plus/) e [HBO Max](/canais/hbo-max/) exigem conta e assinatura, e nem todo plano inclui esportes ao vivo. Preços e nomes de planos mudam com frequência, então confira as condições no site oficial de cada serviço antes de assinar.",
+      "subsections": []
+    },
+    {
+      "heading": "Como descobrir o canal exato da partida?",
+      "body": "Comece pela partida, não pelo canal: abra a agenda, identifique a competição e confira o comunicado do organizador. Depois, consulte a grade oficial da emissora indicada e confirme seu acesso (plano, login, região). O guia de [onde assistir futebol](/onde-assistir/) traz o passo a passo completo, e a página de [campeonatos de futebol](/campeonatos/) mostra quem organiza cada torneio.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Quais canais têm sinal gratuito?",
+      "a": "As emissoras de TV aberta e as públicas, como TV Globo, Record, SBT, Band, RedeTV!, TV Brasil e TV Cultura, têm sinal recebido sem custo pela antena onde há cobertura. Isso não garante que um jogo específico passe na sua região: a grade varia por praça e por evento."
+    },
+    {
+      "q": "O que significa conteúdo por assinatura?",
+      "a": "É o conteúdo que exige contratação: um pacote de TV paga com o canal, um pay-per-view ou um plano de streaming. Mesmo assinando, confirme se o seu plano inclui aquele evento e se o app exige login da operadora."
+    },
+    {
+      "q": "A grade é igual para todo o Brasil?",
+      "a": "Não. Na TV aberta, afiliadas exibem jogos diferentes por estado; no pay-per-view, pode haver bloqueio regional; no streaming e nos canais digitais, a regra costuma ser por país. Consulte a grade oficial da sua região no dia do jogo."
+    }
+  ],
+  "sources": []
+}

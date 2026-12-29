@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/la-liga/",
+  "lead": "A agenda de La Liga no TVBola mostra os jogos confirmados pela LaLiga, convertidos para o horário de Brasília. Se ainda não houver comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. Na Espanha, o confronto direto costuma decidir empates em pontos antes do saldo de gols.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "LaLiga (Liga Nacional de Fútbol Profesional)"
+    },
+    {
+      "label": "País",
+      "value": "Espanha"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Clássicos",
+      "value": "El Clásico (Real Madrid x Barcelona), dérbi de Madri"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da LaLiga"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de La Liga?",
+      "body": "A rodada espanhola costuma se espalhar de sexta a segunda-feira, com jogos que, em Brasília, vão do fim da manhã até o fim da tarde. A agenda acima mostra rodada, mandante, visitante, estádio e horário convertido. El Clásico e o dérbi de Madri aparecem como qualquer outra partida, com a fonte da confirmação. Para os outros jogos, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A LaLiga sorteia o calendário antes da temporada e fixa dia e horário de cada rodada em lotes, poucas semanas antes. Clubes envolvidos em competições europeias costumam ter os jogos ajustados para garantir descanso. Às vezes, uma rodada inteira tem horários anunciados com menos de um mês. Confirmamos no site oficial da liga; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir La Liga no Brasil?",
+      "body": "Até haver comprovação, o painel acima fica vazio. O campeonato espanhol costuma ser licenciado no Brasil em pacotes plurianuais, com transmissão em TV fechada e streaming, mas o detentor pode mudar entre ciclos. Para entender esses meios, veja [ESPN](/canais/espn/) e [Disney+](/canais/disney-plus/), páginas que não confirmam direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Antes de assinar algo só para ver La Liga, confira quantos jogos por rodada o serviço exibe, se o pacote esportivo é cobrado à parte e se a transmissão tem narração em português. Fora do Brasil, a cobertura é de outro detentor. Sinais piratas e IPTV não autorizada são ilegais; alternativas em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de La Liga?",
+      "body": "La Liga é a primeira divisão do futebol espanhol, organizada pela LaLiga (Liga Nacional de Fútbol Profesional). O formato é de 20 clubes em pontos corridos, turno e returno, com 38 rodadas. Os três últimos caem para a segunda divisão espanhola, e três clubes sobem.\n\nA temporada segue o calendário europeu, em geral de agosto a maio. O grande clássico é El Clásico, entre Real Madrid e Barcelona; o dérbi de Madri, entre Real e Atlético, também concentra atenção. Um detalhe útil: o regulamento espanhol costuma usar o confronto direto como critério de desempate antes do saldo geral; confira a regra na temporada vigente.\n\n| Item | O que saber |\n|---|---|\n| Organizador | LaLiga |\n| Formato | 20 clubes, pontos corridos, 38 rodadas |\n| Rebaixamento | Três últimos caem para a segunda divisão |\n| Calendário | Temporada europeia (em geral, agosto a maio) |\n| Temporada vigente | Confirmar no site oficial da LaLiga |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de La Liga",
+      "body": "O painel acima mostra a classificação de La Liga, com pontos, saldo e data de atualização. Na tabela espanhola, clubes empatados em pontos podem ser ordenados pelo confronto direto, e não pelo saldo. Por isso a posição pode parecer “invertida” em relação ao saldo de gols.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite La Liga?",
+      "a": "Não há canal confirmado. A LaLiga negocia os direitos para o Brasil por ciclos, e a cobertura costuma ficar em TV fechada e streaming, sem garantia de que todos os jogos da rodada sejam exibidos. Verifique o anúncio do detentor e a grade semanal; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de La Liga?",
+      "a": "O [site oficial da LaLiga](https://www.laliga.com/) mostra classificação, resultados e calendário. Em caso de empate em pontos, o confronto direto costuma pesar antes do saldo geral. Para comparar com outras ligas europeias, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de La Liga está em Brasília?",
+      "a": "Sim. Os horários aparecem em Brasília. A Espanha continental segue a hora da Europa Central: a diferença é de quatro horas no inverno europeu e de cinco no verão europeu, já que o Brasil não muda o relógio. As Ilhas Canárias têm uma hora a menos que Madri, o que vale para jogos disputados lá."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da LaLiga",
+      "url": "https://www.laliga.com/",
+      "supports": "calendário, tabela e regras de La Liga"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

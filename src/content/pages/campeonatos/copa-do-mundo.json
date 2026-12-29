@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/copa-do-mundo/",
+  "lead": "O TVBola mostra os jogos da Copa do Mundo FIFA quando a FIFA publica tabela, sedes e horários oficiais de uma edição, sempre convertidos para o horário de Brasília. Fora do período do torneio, a lista pode ficar vazia, já que o caminho até a Copa passa pelas eliminatórias. Sem canal comprovado, a indicação é “transmissão ainda não confirmada”.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "FIFA"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Global (seleções)"
+    },
+    {
+      "label": "Periodicidade",
+      "value": "Tradicionalmente a cada quatro anos"
+    },
+    {
+      "label": "Participantes",
+      "value": "48 seleções a partir da edição de 2026"
+    },
+    {
+      "label": "Próxima edição",
+      "value": "Sedes e datas: confirmar na FIFA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa do Mundo FIFA?",
+      "body": "A Copa do Mundo concentra todos os jogos em cerca de um mês, a cada quatro anos, com vários jogos por dia na fase de grupos. Durante o torneio, a agenda acima mostra grupo, seleções, cidade-sede e horário convertido para Brasília. Fora dele, a lista fica vazia. Para os jogos de clubes e de outras competições hoje, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FIFA define as sedes anos antes, realiza o sorteio dos grupos alguns meses antes do torneio e publica a tabela com horários logo depois. O mata-mata já está desenhado no regulamento, com cruzamentos entre grupos. A tabela raramente muda, mas horários podem ser ajustados por clima ou logística. Conferimos tudo no site da FIFA; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa do Mundo FIFA no Brasil?",
+      "body": "O painel acima só lista canal comprovado para o Brasil. Os direitos da Copa costumam ser vendidos pela FIFA por edição e por território, e, nas edições recentes, a cobertura brasileira combinou TV aberta, TV fechada e plataformas digitais. Para entender esses meios, consulte [TV Globo](/canais/globo/), [CazéTV](/canais/cazetv/) e [FIFA+](/canais/fifa-plus/), sem que isso prove direitos de uma edição futura.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Quando a Copa se aproximar, verifique quais jogos estarão na TV aberta (em geral, os da Seleção ganham mais destaque), quais ficam só em serviços pagos e se há exibição gratuita pela internet. Em viagem durante o torneio, o detentor local é outro. IPTV pirata é ilegal e arriscada; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa do Mundo FIFA?",
+      "body": "A Copa do Mundo FIFA é o torneio de seleções masculinas organizado pela FIFA, disputado tradicionalmente a cada quatro anos. As vagas são distribuídas entre as seis confederações continentais e definidas pelas eliminatórias de cada uma; o país ou os países-sede costumam ter vaga garantida, conforme decisão da FIFA.\n\nA FIFA ampliou o torneio para 48 seleções a partir da edição de 2026, com fase de grupos e mata-mata. Sedes, datas, número de vagas por confederação e detalhes do regulamento são definidos para cada edição. Confira no site oficial da FIFA. A entidade também organiza a Copa do Mundo Feminina, com calendário próprio.\n\n| Item | O que saber |\n|---|---|\n| Organizador | FIFA |\n| Participantes | Seleções classificadas pelas eliminatórias + sede(s) |\n| Formato de referência | Grupos + mata-mata; 48 seleções desde 2026 |\n| Periodicidade | Tradicionalmente a cada quatro anos |\n| Próxima edição | Confirmar sedes e datas na FIFA |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa do Mundo FIFA",
+      "body": "Durante uma edição, o painel acima mostra as tabelas dos grupos e o chaveamento do mata-mata, com data de atualização. Fora do torneio, ele aparece vazio. No formato com 48 seleções, a classificação dos melhores terceiros colocados entra na conta; confira a regra no regulamento da edição.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa do Mundo FIFA?",
+      "a": "Não há canal confirmado para a próxima edição. A FIFA licencia os direitos por edição e por território, e a cobertura no Brasil pode ser dividida entre TV aberta, TV fechada e plataformas digitais. Acompanhe o anúncio oficial dos detentores perto do torneio; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa do Mundo FIFA?",
+      "a": "Durante o torneio, o [site oficial da FIFA](https://www.fifa.com/) publica grupos, resultados e chaveamento. Antes dele, as tabelas que importam são as das eliminatórias de cada confederação. Para outros torneios de seleções, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa do Mundo FIFA está em Brasília?",
+      "a": "Sim. O TVBola converte todos os jogos para o horário de Brasília. A diferença depende do país-sede. Quando a Copa acontece em países com vários fusos, o horário local muda de uma cidade para outra. Convertemos a partir do horário local oficial divulgado pela FIFA."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "calendário, regulamentos e tabelas das competições da FIFA"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "path": "/canais/paramount-plus/",
+  "lead": "O Paramount+ é o serviço de streaming do grupo Paramount, disponível no Brasil por app e site oficiais. O acesso exige assinatura, e eventos esportivos ao vivo só aparecem quando a plataforma tem direitos para o território. Para confirmar uma partida, consulte a página do evento no app e o comunicado do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma de streaming"
+    },
+    {
+      "label": "Grupo",
+      "value": "Paramount"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App e site oficiais, ou parceiros autorizados"
+    },
+    {
+      "label": "Exigência",
+      "value": "Assinatura"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Paramount+?",
+      "body": "A programação esportiva do Paramount+ aparece como eventos ao vivo programados, com data e horário. Em competições continentais, partidas da mesma rodada podem ser divididas entre vários parceiros, então confira se o jogo que você procura está mesmo no app ou em outro detentor.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a Paramount+: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Paramount+?",
+      "body": "Torneios sul-americanos, por exemplo, costumam ter pacotes de jogos divididos entre emissoras. Para checar:\n\n- [Copa Libertadores](/campeonatos/libertadores/)\n- [Copa Sul-Americana](/campeonatos/sul-americana/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "É preciso assinatura ativa; a contratação pode ser direta ou por parceiros, com condições que mudam. Eventos ao vivo seguem os direitos do Brasil. Confira na central de ajuda o que o acesso cobre."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Paramount+ oficialmente no Brasil?",
+      "body": "Pelo app oficial em celular, smart TV ou dispositivo compatível, ou pelo site [paramountplus.com](https://www.paramountplus.com/). Use somente a conta oficial; aplicativos paralelos com o mesmo conteúdo não são autorizados.\n\nPara comparar Paramount+ com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes da partida:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o seu plano inclui o evento | Página oficial do serviço e central de ajuda |\n| Dispositivo compatível | Lista de aparelhos na central de ajuda |\n| Território da conta | Termos de uso; acesso fora do país pode ser bloqueado |\n| Horário e página do evento | Aba de esportes ou agenda dentro do app |\n\nSe a partida não aparecer no app perto do horário, confira o comunicado do organizador: o jogo pode estar com outro detentor. Apps de IPTV pirata que prometem o catálogo de Paramount+ são ilegais e inseguros. Para saber quais fontes contam como oficiais, veja [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Paramount+ tem transmissão gratuita?",
+      "a": "Não. O Paramount+ é um serviço por assinatura. Conteúdos promocionais podem aparecer em canais oficiais da marca, mas eventos ao vivo ficam restritos a assinantes, conforme os direitos de cada competição."
+    },
+    {
+      "q": "Como descobrir se Paramount+ mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de Paramount+ e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de Paramount+ é igual em todas as regiões?",
+      "a": "Os direitos são territoriais: uma partida disponível no Brasil pode não estar em outro país. Dentro do Brasil, confira a página do evento para eventuais regras específicas."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Paramount+",
+      "url": "https://www.paramountplus.com/",
+      "supports": "site oficial do serviço"
+    }
+  ]
+}

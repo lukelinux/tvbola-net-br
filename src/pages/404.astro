@@ -1,0 +1,25 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SearchBox from '../components/SearchBox.astro';
+import EditorialFigure from '../components/EditorialFigure.astro';
+import { pageImage } from '../utils/editorial';
+import type { RouteDef } from '../types';
+
+const route = {
+  path: '/404/', title: 'Página não encontrada | TVBola', description: 'A página procurada não existe ou foi removida.',
+  h1: 'Página não encontrada', template: 'institutional', indexPolicy: 'never', breadcrumbs: [], parent: null,
+} as unknown as RouteDef;
+const img = pageImage('/404.html');
+---
+<BaseLayout route={route}>
+  <div class="wrap page" style="padding-top:2rem">
+    <h1>Página não encontrada</h1>
+    <p class="lead">O endereço não existe no TVBola ou o conteúdo antigo foi descontinuado. Procure o time, o campeonato ou o canal:</p>
+    <SearchBox />
+    {img && <EditorialFigure image={img} variant="utility" priority="eager" sizes="(min-width: 440px) 400px, 100vw" />}
+    <ul class="chip-list">
+      <li><a href="/">Início</a></li><li><a href="/jogos-hoje/">Jogos de hoje</a></li><li><a href="/times/">Times</a></li>
+      <li><a href="/campeonatos/">Campeonatos</a></li><li><a href="/canais/">Canais</a></li>
+    </ul>
+  </div>
+</BaseLayout>

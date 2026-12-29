@@ -1,0 +1,63 @@
+{
+  "path": "/canais/canal-goat/",
+  "lead": "O Canal GOAT é um canal digital, com transmissões distribuídas em plataformas on-line. Por ser uma operação recente, detalhes de plataformas e acordos devem ser conferidos nos perfis oficiais do próprio canal. Se uma partida está no GOAT depende dos direitos da edição vigente; confirme também com o organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Canal digital"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Perfis e plataformas indicados oficialmente pelo canal"
+    },
+    {
+      "label": "Exigência",
+      "value": "Varia por transmissão"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Canal GOAT?",
+      "body": "Canais digitais anunciam transmissões evento a evento, geralmente nos próprios perfis e em agendas publicadas nas redes. Antes de confiar em um link, confirme que ele leva ao perfil verificado do canal. Marcas novas atraem perfis imitadores, e esse é o principal risco ao procurar o canal pelo nome.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite Canal GOAT, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Canal GOAT?",
+      "body": "Para checar torneios que costumam ser pesquisados junto com o canal, veja:\n\n- [Brasileirão Série B](/campeonatos/brasileirao-serie-b/)\n- [Bundesliga](/campeonatos/bundesliga/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "A exigência é definida por transmissão e por plataforma: pode haver vídeos acessíveis com conta comum, conteúdos para membros ou assinantes e bloqueios por país. Leia o aviso da transmissão oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Canal GOAT oficialmente no Brasil?",
+      "body": "Somente pelos perfis e plataformas que o canal indicar oficialmente. Se não encontrar o link a partir de uma fonte oficial (o próprio canal ou o organizador), não use.\n\nPara comparar Canal GOAT com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de buscar um jogo no Canal GOAT:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o canal é o oficial | Selo de verificação e link a partir do site oficial |\n| Restrição de país ou idade | Aviso exibido na própria transmissão |\n| Conteúdo restrito a membros ou assinantes | Descrição do vídeo ou da página do evento |\n| Horário confirmado | Aba de transmissões programadas do canal |\n\nNa dúvida sobre um link, volte à fonte oficial e siga o caminho a partir dela. Espelhos de transmissão e IPTV pirata são ilegais e frequentemente trazem golpes. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Canal GOAT tem transmissão gratuita?",
+      "a": "Depende da transmissão. Em plataformas digitais, parte do conteúdo pode ser acessível com uma conta comum e parte pode ter restrições. Confira as condições no aviso da transmissão oficial."
+    },
+    {
+      "q": "Como descobrir se Canal GOAT mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de Canal GOAT e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de Canal GOAT é igual em todas as regiões?",
+      "a": "Não necessariamente. Transmissões digitais costumam ter restrição territorial, e alguns eventos podem ter regras específicas. Verifique a página da transmissão oficial."
+    }
+  ],
+  "sources": []
+}

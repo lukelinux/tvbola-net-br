@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/sul-americana/",
+  "lead": "A agenda da Copa Sul-Americana no TVBola mostra as partidas confirmadas pela CONMEBOL, convertidas para o horário de Brasília. Se não houver comprovação de quem exibe o jogo no Brasil, a indicação é “transmissão ainda não confirmada”. É o segundo torneio continental de clubes da América do Sul e tem ligação direta com a Libertadores.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Sul-Americana de Futebol (CONMEBOL)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Continental (clubes da América do Sul)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CONMEBOL"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa Sul-Americana?",
+      "body": "Os jogos da Sul-Americana costumam cair nas mesmas semanas da Libertadores, muitas vezes em terças e quintas-feiras. A agenda acima mostra fase, grupo, mandante, visitante, país e horário de Brasília. Na fase de playoffs, os confrontos só aparecem depois que a Libertadores define seus terceiros colocados. Para a visão completa do dia, consulte [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CONMEBOL faz um sorteio para a primeira fase e a fase de grupos e outro para o mata-mata, publicando depois o calendário com horários. Como clubes de países diferentes cruzam o continente, a entidade pode ajustar datas por logística. Só marcamos o confronto como confirmado após a publicação oficial, de acordo com [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa Sul-Americana no Brasil?",
+      "body": "Sem confirmação, o painel acima fica vazio. Na Sul-Americana, a cobertura no Brasil costuma ter poucos jogos em TV aberta e a maior parte em canais pagos ou streaming, mas isso depende do pacote negociado para o ciclo. Para conhecer os meios citados com frequência, veja [SBT](/canais/sbt/), [ESPN](/canais/espn/), [Disney+](/canais/disney-plus/) e [Paramount+](/canais/paramount-plus/), sem que isso prove direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Confira se o jogo do clube brasileiro está entre os escolhidos para a TV aberta e, se não estiver, qual serviço pago ou de streaming o exibe. Quem viaja a outro país do continente encontra outro detentor de direitos. Não use VPN para driblar bloqueios nem listas de IPTV pirata, que são ilegais; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa Sul-Americana?",
+      "body": "A CONMEBOL Sudamericana, conhecida no Brasil como Copa Sul-Americana, é o segundo torneio continental de clubes, organizado pela CONMEBOL. Nas edições recentes, ela teve uma primeira fase em que, em geral, clubes do mesmo país se enfrentaram, seguida de fase de grupos com 32 clubes.\n\nDepois, os segundos colocados dos grupos disputaram playoffs contra os terceiros colocados da Libertadores, e o mata-mata seguiu em ida e volta até uma final em jogo único, em sede definida pela entidade. Os clubes brasileiros se classificam pelo desempenho nacional, conforme a distribuição de vagas da CONMEBOL e da CBF para cada edição.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CONMEBOL |\n| Abrangência | Clubes das dez associações sul-americanas |\n| Formato de referência | Primeira fase + grupos + playoffs + mata-mata; final em jogo único (edições recentes) |\n| Ligação com a Libertadores | Terceiros colocados dos grupos da Libertadores entram nos playoffs (edições recentes) |\n| Edição vigente | Confirmar no regulamento oficial da CONMEBOL |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa Sul-Americana",
+      "body": "O painel acima mostra as tabelas da fase de grupos e o chaveamento dos playoffs e do mata-mata. Na Sul-Americana, só o primeiro colocado do grupo foi direto às oitavas nas edições recentes; o segundo passou por um playoff. Confira essa regra no regulamento da edição vigente.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa Sul-Americana?",
+      "a": "O TVBola ainda não confirmou canal. Os direitos do segundo torneio da CONMEBOL costumam ser divididos entre TV aberta, para alguns jogos, e serviços pagos ou de streaming, para a maior parte. Verifique o anúncio oficial e a grade antes da rodada; quando houver prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa Sul-Americana?",
+      "a": "Consulte grupos, chaveamento e regulamento no [site oficial da CONMEBOL](https://www.conmebol.com/). Nas edições recentes, apenas o líder do grupo foi direto às oitavas. Para comparar com a Libertadores e outros torneios, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa Sul-Americana está em Brasília?",
+      "a": "Sim. O TVBola mostra todos os jogos em horário de Brasília. Como a Sul-Americana passa por países com fusos diferentes, e alguns ajustam o relógio em parte do ano, a hora local do estádio pode não coincidir com a de Brasília. Confirme o horário no site da CONMEBOL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário, regulamentos e tabelas dos torneios sul-americanos"
+    }
+  ]
+}

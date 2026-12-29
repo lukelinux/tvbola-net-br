@@ -1,0 +1,93 @@
+{
+  "path": "/times/atletico-madrid/",
+  "lead": "O próximo jogo do Atlético de Madrid ainda não está confirmado na agenda, e nenhum canal brasileiro anunciou a transmissão. A ficha acima será preenchida quando houver data oficial. Até lá, o caminho mais seguro é o [site oficial do Atlético de Madrid](https://www.atleticodemadrid.com/) e o calendário da [LaLiga](https://www.laliga.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Atlético de Madrid"
+    },
+    {
+      "label": "Cidade",
+      "value": "Madri, Espanha"
+    },
+    {
+      "label": "Fundação",
+      "value": "1903"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Atleti, Colchoneros, Rojiblancos"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "LaLiga"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Dérbi de Madri (Real Madrid)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Atlético de Madrid?",
+      "body": "A ficha acima reúne o essencial do próximo compromisso dos Colchoneros: dia, horário de Brasília, adversário, competição, mando e fonte. Hoje ela indica que não há jogo confirmado, e esse aviso só some quando a informação vem de uma fonte oficial.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Atleti divide o calendário entre o campeonato espanhol, a Copa do Rei e, quando classificado, os torneios da UEFA. Cada competição tem seu próprio ritmo de divulgação: a liga define horários por rodada, a copa por fase e a UEFA após os sorteios.\n\nO horário de Madri segue o padrão da Europa Central e muda com o horário de verão europeu. Como o Brasil mantém o mesmo relógio o ano todo, a conversão para Brasília não é constante. Uma diferença fixa leva a erro em parte do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Atlético de Madrid ao vivo?",
+      "body": "Nenhuma transmissão do Atlético de Madrid está confirmada no momento. O painel acima só mostra canal quando a emissora ou o organizador confirma aquela partida, com indicação do tipo de acesso.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Antes de procurar o jogo, responda três perguntas:\n\n- **Qual competição?** Liga, copa e torneios europeus costumam ter direitos separados.\n- **Qual tipo de acesso?** Canal aberto, canal pago ou streaming, cada um com condições próprias.\n- **Meu plano cobre?** Alguns jogos ficam apenas em pacotes específicos.\n\nA página [onde assistir futebol](/onde-assistir/) detalha esse roteiro. Listas de IPTV pirata são ilegais e inseguras."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Atlético de Madrid",
+      "body": "O clube disputa tradicionalmente a [La Liga](/campeonatos/la-liga/), organizada pela Liga Nacional de Fútbol Profesional, e a Copa do Rei. Jogos europeus, como os da [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação e devem ser conferidos no site da [UEFA](https://www.uefa.com/) a cada temporada.\n\nO Atlético costuma mandar jogos no estádio Metropolitano, em Madri, cujo nome comercial pode mudar com contratos de patrocínio.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Atlético de Madrid",
+      "body": "O dérbi de Madri, contra o [Real Madrid](/times/real-madrid/), é o confronto mais marcante para os rojiblancos. Na disputa pelas primeiras posições da liga, os jogos contra o [Barcelona](/times/barcelona/) também costumam chamar atenção.\n\nPara organizar a semana, use a lista de [jogos de hoje](/jogos-hoje/), que mostra as partidas do dia em horário de Brasília.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Atlético de Madrid hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Se ela não mostrar partida para hoje, ainda não há jogo confirmado; nesse caso, consulte o calendário no site oficial do Atlético de Madrid ou a tabela da LaLiga."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Atlético de Madrid?",
+      "a": "Ainda não há canal confirmado. A transmissão depende da competição e dos direitos no Brasil naquela temporada. Quando a emissora confirmar a partida, o canal e o tipo de acesso aparecerão no painel de transmissões, com a fonte."
+    },
+    {
+      "q": "Como acompanhar Atlético de Madrid quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do clube, a central de partidas da LaLiga e, em jogos europeus, o site da UEFA. Eles publicam escalações, placar e resumo autorizado."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Atlético de Madrid",
+      "url": "https://www.atleticodemadrid.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "LaLiga",
+      "url": "https://www.laliga.com/",
+      "supports": "calendário do campeonato espanhol"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "path": "/canais/premiere/",
+  "lead": "O Premiere é um pacote esportivo pay-per-view do Grupo Globo, contratado à parte da TV aberta e, em geral, também à parte dos canais básicos de TV paga. Quais jogos entram em cada rodada depende dos acordos da competição na edição vigente. Antes de contratar, confira a grade oficial do pacote e o regulamento de exibição.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Pacote esportivo pay-per-view"
+    },
+    {
+      "label": "Grupo",
+      "value": "Grupo Globo"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Operadoras de TV paga e canais digitais do grupo"
+    },
+    {
+      "label": "Exigência",
+      "value": "Contratação específica do pacote"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Premiere?",
+      "body": "A programação do Premiere é organizada por rodada e distribuída entre vários canais do pacote, com cada jogo alocado em um deles. A grade costuma ser fechada depois da definição de datas pelo organizador, por isso a consulta mais útil é a da semana do jogo. Confira também o número do canal no guia da sua operadora.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "A programação de Premiere muda com frequência: horários são ajustados, partidas entram e saem e eventos podem migrar entre canais do mesmo grupo. Por isso o painel no topo só lista jogos com confirmação oficial e indica a fonte de cada um. Se ele estiver vazio, consulte a grade da emissora e o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Premiere?",
+      "body": "Pay-per-view é a modalidade em que a escolha do jogo pesa mais, e também a que mais muda entre temporadas. Para checar organizador e detentor de direitos, veja:\n\n- [Brasileirão Série A](/campeonatos/brasileirao-serie-a/)\n- [Copa do Brasil](/campeonatos/copa-do-brasil/)\n- [Campeonato Mineiro](/campeonatos/mineiro/)\n- [Campeonato Gaúcho](/campeonatos/gaucho/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O pacote é contratado separadamente, e as condições mudam conforme o canal de venda (operadora ou digital). Em competições divididas com a TV aberta, um jogo pode ficar indisponível no pay-per-view para a praça onde passa no sinal aberto. Leia as regras de bloqueio regional antes de contratar pensando em uma partida específica."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Premiere oficialmente no Brasil?",
+      "body": "O Premiere é vendido por operadoras de TV por assinatura e também em canais digitais do Grupo Globo. Quem contrata pela operadora pode, em muitos casos, autenticar o acesso no app com os dados da conta. Confira na página oficial do pacote as formas de contratação vigentes.\n\nPara comparar Premiere com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de contar com o Premiere para um jogo, confirme:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o pacote está ativo | Operadora ou plataforma onde ele foi contratado |\n| Se o jogo entra no pacote | Grade oficial do pacote para a rodada |\n| Limitações regionais | Regras do pacote e da competição |\n| Acesso digital | App oficial, com autenticação |\n\nSe a grade e o comunicado do organizador divergirem, espere a confirmação oficial antes de contratar. Ofertas de pay-per-view por IPTV pirata são ilegais e podem roubar dados de pagamento. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Premiere tem transmissão gratuita?",
+      "a": "Não. O Premiere é pay-per-view: o acesso depende da contratação do pacote. Trechos e lances podem aparecer depois em canais oficiais do grupo, mas a transmissão integral das partidas do pacote exige assinatura ativa."
+    },
+    {
+      "q": "Como descobrir se Premiere mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de Premiere e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de Premiere é igual em todas as regiões?",
+      "a": "Nem sempre. Algumas partidas podem ter restrição na praça onde também são exibidas na TV aberta, e a oferta de contratação varia por operadora. Consulte a grade oficial do pacote e as regras de exibição da competição para o seu estado."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ge (Grupo Globo)",
+      "url": "https://ge.globo.com/",
+      "supports": "portal esportivo oficial do Grupo Globo"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "path": "/times/fluminense/",
+  "lead": "No momento, o próximo jogo do Fluminense não tem data, horário e canal confirmados em fonte oficial. Quando houver, a ficha no topo mostra tudo em horário de Brasília. Até lá, o calendário oficial do clube e as tabelas da CBF e da FERJ são as referências para saber quando o Tricolor das Laranjeiras joga.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Fluminense Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Rio de Janeiro (RJ)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1902"
+    },
+    {
+      "label": "Apelido",
+      "value": "Tricolor das Laranjeiras"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "FERJ"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Fluminense?",
+      "body": "A resposta curta está na ficha acima. Ela fica vazia quando não há partida validada e é preenchida assim que o organizador publica o jogo. Ficha vazia não quer dizer que o Fluminense está de folga, só que a confirmação oficial ainda não saiu.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Dado | Quem define |\n|---|---|\n| Data e horário | Organizador da competição (pode mudar por TV ou segurança) |\n| Adversário e rodada | Tabela oficial do torneio |\n| Competição | Inscrição do clube na edição vigente |\n| Mando e estádio | Organizador e clube mandante |\n\nO Fluminense costuma mandar seus jogos no Maracanã. Ainda assim, o estádio é confirmado partida a partida. Para jogos no exterior, o horário aparece convertido para Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Fluminense ao vivo?",
+      "body": "O painel de transmissões, logo acima, lista apenas canais confirmados. Se estiver vazio, a transmissão daquele jogo do Fluminense ainda não foi anunciada oficialmente.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de transmissão variam por competição, fase, território e plano. Por isso, antes do jogo, procure a partida na grade oficial da emissora ou do aplicativo e confirme se ela está no seu tipo de acesso: TV aberta, pacote de TV paga, streaming ou pay-per-view. Evite IPTV pirata e links não oficiais, que são ilegais e inseguros. A página de [canais de futebol](/canais/) resume como cada canal funciona."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Fluminense",
+      "body": "Um ano típico do Fluminense passa pelo [Campeonato Carioca](/campeonatos/carioca/), organizado pela FERJ, pelo Campeonato Brasileiro e pela [Copa do Brasil](/campeonatos/copa-do-brasil/), além de torneios sul-americanos quando o clube se classifica. A divisão nacional deve ser conferida na edição vigente, nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou da Série B. Para ver todas as partidas confirmadas do dia, use a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Fluminense",
+      "body": "Nenhum clássico define tanto o Fluminense quanto o **Fla-Flu**, contra o [Flamengo](/times/flamengo/). O clube também tem rivalidades históricas com o [Vasco da Gama](/times/vasco/) e com o [Botafogo](/times/botafogo/), adversário do chamado Clássico Vovô. Datas de clássico costumam ser remarcadas com mais frequência; confirme no dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Fluminense hoje?",
+      "a": "Consulte a ficha do próximo jogo no topo da página. Se ela indicar ausência de partida confirmada, verifique o site oficial do Fluminense e a tabela da competição. Só tratamos o jogo como confirmado depois de publicado pelo organizador."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Fluminense?",
+      "a": "Depende do torneio e do acordo de direitos daquela edição. O canal entra na ficha quando aparece na programação oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Fluminense quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do clube, as tabelas da CBF e da FERJ e a cobertura de rádios. Aplicativos oficiais de competição mostram o andamento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Fluminense Football Club",
+      "url": "https://www.fluminense.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação de Futebol do Estado do Rio de Janeiro (FERJ)",
+      "url": "https://www.fferj.com.br/",
+      "supports": "organização do Campeonato Carioca e tabelas estaduais"
+    }
+  ]
+}

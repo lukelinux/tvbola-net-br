@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/copinha/",
+  "lead": "A agenda da Copa São Paulo de Futebol Júnior no TVBola mostra os jogos confirmados pela Federação Paulista de Futebol, em horário de Brasília. Sem canal comprovado para a partida, a indicação é “transmissão ainda não confirmada”. Como a Copinha tem muitos jogos simultâneos em várias sedes, procure a partida pelo nome do clube e pela sede antes de conferir o horário.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Paulista de Futebol (FPF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Clubes de todo o Brasil, com sedes no estado de São Paulo"
+    },
+    {
+      "label": "Categoria",
+      "value": "Base masculina (idade-limite no regulamento)"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FPF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa São Paulo de Futebol Júnior?",
+      "body": "Em dias de primeira fase, dezenas de jogos de base acontecem quase ao mesmo tempo em cidades paulistas diferentes. Por isso, cada item da agenda acima traz grupo, sede, mandante, visitante e horário de Brasília. Depois da fase de grupos, o mata-mata em jogo único avança em sequência rápida, e a lista se renova a cada rodada. Para outros jogos do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A Federação Paulista divulga os grupos, as sedes e a tabela completa da primeira fase pouco antes do torneio. O chaveamento eliminatório já costuma estar previsto no regulamento, ligando primeiros e segundos colocados de grupos específicos. Horários e estádios das fases finais podem mudar. Conferimos tudo na publicação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa São Paulo de Futebol Júnior no Brasil?",
+      "body": "Como o torneio tem muitos jogos simultâneos, só uma parte costuma ser exibida. O painel acima mostra canal apenas com comprovação. A cobertura da Copinha costuma envolver TV por assinatura, TV aberta pública e canais oficiais na internet, com mais jogos exibidos na reta final. Para entender esses meios, veja [SporTV](/canais/sportv/), [TV Cultura](/canais/tv-cultura/) e [YouTube oficial](/canais/youtube-oficial/).",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Na Copinha, verifique se o jogo do seu clube está entre os exibidos, porque na primeira fase, muitas partidas não têm transmissão. Canais oficiais na internet podem limitar o acesso por região. Clubes de outros estados às vezes divulgam a exibição nas redes oficiais. Não use links piratas; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa São Paulo de Futebol Júnior?",
+      "body": "A Copa São Paulo de Futebol Júnior, a Copinha, é organizada pela FPF e reúne equipes de base de clubes de praticamente todo o país. Tradicionalmente disputada em janeiro, ela é vista como vitrine de jogadores jovens.\n\nNas edições recentes, o regulamento previu a categoria sub-20, dezenas de grupos distribuídos por sedes no estado de São Paulo e, depois, fases eliminatórias em jogo único até a final. Idade-limite, número de participantes, sedes e datas são definidos a cada edição; consulte o regulamento oficial da FPF.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Paulista de Futebol (FPF) |\n| Categoria | Base masculina; sub-20 nas edições recentes |\n| Formato de referência | Grupos por sede + mata-mata em jogo único (edições recentes) |\n| Sedes | Cidades do estado de São Paulo, definidas por edição |\n| Edição vigente | Confirmar no regulamento oficial da FPF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa São Paulo de Futebol Júnior",
+      "body": "Na primeira fase, a Copinha tem muitas tabelas pequenas, uma por grupo, cada uma ligada a uma sede. Depois, o torneio vira chaveamento eliminatório. O painel acima mostra o grupo ou a fase em andamento. Para saber onde o seu clube joga, procure o grupo na tabela oficial da FPF e confirme a cidade-sede antes de ir ao estádio.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa São Paulo de Futebol Júnior?",
+      "a": "Ainda não há canal confirmado. Na Copinha, a exibição costuma cobrir apenas parte dos jogos na fase de grupos e ganhar volume nas fases finais, dividida entre TV fechada, TV aberta e canais oficiais na internet. Confira a programação anunciada pela federação e pelos serviços; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa São Paulo de Futebol Júnior?",
+      "a": "Consulte grupos, sedes e chaveamento no [site oficial da Federação Paulista de Futebol](https://www.futebolpaulista.com.br/). Comece pela sede do grupo do seu clube, porque isso define a cidade e o horário dos jogos. Para outras competições de base e profissionais, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa São Paulo de Futebol Júnior está em Brasília?",
+      "a": "Sim. O TVBola usa o horário de Brasília, que é também o horário de todas as sedes no estado de São Paulo. Como a Copinha tem rodadas com vários jogos ao mesmo tempo, confira o horário exato de cada partida na tabela oficial da FPF."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela, regulamento e calendário das competições da FPF"
+    }
+  ]
+}

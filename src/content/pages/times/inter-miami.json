@@ -1,0 +1,84 @@
+{
+  "path": "/times/inter-miami/",
+  "lead": "Para saber quando o **Inter Miami** joga, consulte o site oficial do Inter Miami CF e o da Major League Soccer. Quando a partida for confirmada, a ficha desta página traz data, horário de Brasília, adversário e o canal no Brasil, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Inter Miami CF (Club Internacional de Fútbol Miami)"
+    },
+    {
+      "label": "Região",
+      "value": "Miami, Flórida, Estados Unidos"
+    },
+    {
+      "label": "Liga",
+      "value": "Major League Soccer (MLS)"
+    },
+    {
+      "label": "Estreia na MLS",
+      "value": "2020"
+    },
+    {
+      "label": "Apelido",
+      "value": "Herons"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Inter Miami?",
+      "body": "Quando houver jogo confirmado, a ficha acima mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "A temporada da MLS segue o ano-calendário, diferente das ligas europeias, e tem fase regular por conferências seguida de playoffs. O mando e o estádio devem ser conferidos no site do clube, que passou por mudanças de casa desde a estreia. Como o fuso da Flórida é diferente do de Brasília, confira a ficha com antecedência."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Inter Miami ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, mostra o canal quando há anúncio oficial para o jogo do Inter Miami no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos da MLS são negociados pela própria liga, em pacotes que podem envolver plataformas de streaming internacionais, e mudam por temporada e território. Copas e torneios da Concacaf têm contratos separados. Antes do jogo:\n\n- confira o comunicado oficial da liga ou da plataforma;\n- veja a grade do dia;\n- confirme se é preciso assinatura.\n\nO método está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Inter Miami",
+      "body": "O Inter Miami disputa a [Major League Soccer](/campeonatos/mls/), que nos Estados Unidos e no Canadá é organizada pela própria liga. Além dela, clubes da MLS podem disputar copas como a Leagues Cup e a US Open Cup e, quando se classificam na edição vigente, a Copa dos Campeões da Concacaf; confira a participação nas fontes oficiais.\n\nSobre o fuso: o TVBola mostra tudo em horário de Brasília (America/Sao_Paulo). Miami segue o horário do leste dos EUA, que adota horário de verão; por isso, a diferença para o Brasil muda em parte do ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Inter Miami",
+      "body": "Por ser um clube recente, o Inter Miami ainda não tem um dérbi centenário; seus jogos contra outras equipes da Flórida e da Conferência Leste costumam despertar mais atenção da torcida local. O apelido Herons remete à garça que aparece no escudo, e as cores rosa e preto viraram marca do clube.\n\nPara o torcedor brasileiro, o melhor caminho é combinar o site oficial do clube, o site da MLS e o resumo de [jogos de hoje](/jogos-hoje/). Veja também a página do [Al Nassr](/times/al-nassr/). Nossos critérios estão em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Inter Miami hoje?",
+      "a": "Confira a ficha desta página: jogo confirmado hoje aparece ali com horário de Brasília. Sem confirmação, consulte o calendário oficial do Inter Miami ou o site da MLS."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Inter Miami?",
+      "a": "A transmissão no Brasil depende do acordo de direitos da MLS ou da competição naquela temporada. Verifique o anúncio oficial da liga ou da plataforma. Com a confirmação, o canal aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Inter Miami quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube e da MLS para escalações e placar. O site da liga também publica resultados e a classificação de cada conferência."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Inter Miami CF",
+      "url": "https://www.intermiamicf.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Major League Soccer",
+      "url": "https://www.mlssoccer.com/",
+      "supports": "calendário, rodadas e regulamento da MLS"
+    }
+  ]
+}

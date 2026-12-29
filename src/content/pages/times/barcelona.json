@@ -1,0 +1,93 @@
+{
+  "path": "/times/barcelona/",
+  "lead": "A ficha acima mostra o próximo jogo do Barcelona assim que ele for confirmado; por enquanto, não há partida nem canal brasileiro confirmado. Para saber quando o Barça entra em campo, a referência é o [site oficial do FC Barcelona](https://www.fcbarcelona.com/) e a tabela da [LaLiga](https://www.laliga.com/). O canal no Brasil deve ser confirmado na grade oficial de quem tem os direitos.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Futbol Club Barcelona"
+    },
+    {
+      "label": "Cidade",
+      "value": "Barcelona, Catalunha (Espanha)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1899"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Barça, Blaugrana, culés (torcida)"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "LaLiga"
+    },
+    {
+      "label": "Clássico principal",
+      "value": "El Clásico (Real Madrid)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Barcelona?",
+      "body": "Sem confirmação oficial, preferimos deixar a ficha vazia a publicar uma data provável. Quando o jogo for confirmado, você verá ali o dia, o horário de Brasília, o adversário, a competição, o mando de campo e a origem da informação.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na LaLiga, as rodadas costumam ser divulgadas primeiro em bloco e só depois ganham dia e horário definidos. Por isso, é comum o Barcelona ter adversário conhecido semanas antes, mas horário só mais perto da data. Nessa fase intermediária, o calendário do clube pode indicar o fim de semana sem cravar a hora.\n\nTodos os horários da agenda estão em Brasília. A Catalunha segue o horário da Europa Central, com horário de verão; o Brasil não tem mais essa mudança. Resultado: a distância entre os dois relógios varia em algumas semanas do ano, e a conversão deve sempre partir do horário oficial local."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Barcelona ao vivo?",
+      "body": "Assistir ao Barcelona de forma legal no Brasil depende de quem detém os direitos de cada competição naquela temporada. Por isso, o painel de transmissões só exibe um canal quando há confirmação oficial para o jogo, e hoje não há.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "| O que conferir | Onde conferir |\n|---|---|\n| Se o jogo terá transmissão no Brasil | Grade oficial da emissora ou plataforma |\n| Tipo de acesso (aberto, pago, streaming) | Página do canal e do aplicativo oficial |\n| Se o seu plano inclui o jogo | Central de assinante do serviço |\n\nUm canal que transmite a liga espanhola não necessariamente exibe as copas ou os torneios da UEFA. Para entender as diferenças, veja a página de [canais de futebol](/canais/). Evite links e aplicativos não oficiais: são ilegais e podem roubar dados."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Barcelona",
+      "body": "O Barça disputa tradicionalmente a [La Liga](/campeonatos/la-liga/) e a Copa do Rei, organizada pela Real Federação Espanhola de Futebol. A presença na [UEFA Champions League](/campeonatos/champions-league/) ou em outra competição europeia depende do desempenho na temporada anterior e deve ser confirmada no site da [UEFA](https://www.uefa.com/).\n\nO Camp Nou é a casa histórica do clube. Durante a reforma do estádio, o Barcelona mandou jogos em outro local da cidade, então confira na ficha do jogo onde a partida será disputada.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Barcelona",
+      "body": "O El Clásico, contra o [Real Madrid](/times/real-madrid/), é o jogo mais aguardado do calendário blaugrana e carrega a rivalidade entre Barcelona e Madri. Os duelos com o [Atlético de Madrid](/times/atletico-madrid/) também costumam ter peso na disputa da liga.\n\nDica para o torcedor brasileiro: jogos na Espanha nos fins de semana podem cair de manhã, à tarde ou à noite no horário de Brasília, conforme a escolha da liga. Confira sempre a lista de [jogos de hoje](/jogos-hoje/) no dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Barcelona hoje?",
+      "a": "Veja a ficha do próximo jogo no início da página. Se houver partida hoje e ela estiver confirmada, a data e o horário de Brasília aparecem ali. Se a ficha estiver vazia, confirme no calendário oficial do Barcelona, que é atualizado pelo próprio clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Barcelona?",
+      "a": "Não há canal confirmado no momento. A resposta depende da competição: os direitos da liga espanhola, da Copa do Rei e dos torneios da UEFA podem estar com empresas diferentes no Brasil. Quando houver confirmação oficial, o canal aparecerá no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Barcelona quando não há transmissão confirmada?",
+      "a": "Acompanhe os perfis e o site oficial do clube, a central de jogos da LaLiga e a da UEFA, que publicam escalações, lances e resultados. Os próprios organizadores costumam liberar melhores momentos autorizados após as partidas."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do FC Barcelona",
+      "url": "https://www.fcbarcelona.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "LaLiga",
+      "url": "https://www.laliga.com/",
+      "supports": "calendário do campeonato espanhol"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

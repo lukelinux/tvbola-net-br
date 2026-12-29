@@ -1,0 +1,89 @@
+{
+  "path": "/times/flamengo/",
+  "lead": "Neste momento, o próximo jogo do Flamengo ainda não tem data, horário e canal confirmados em fonte oficial. Para saber quando o Rubro-Negro carioca volta a campo, consulte o calendário publicado pelo próprio clube, pela CBF ou pela FERJ. Assim que uma partida for confirmada, a ficha desta página mostra os dados em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Clube de Regatas do Flamengo"
+    },
+    {
+      "label": "Cidade",
+      "value": "Rio de Janeiro (RJ)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1895"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Mengão, Rubro-Negro"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "FERJ"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Flamengo?",
+      "body": "A ficha logo acima é o ponto de partida. Quando houver partida confirmada, ela traz data, horário de Brasília, adversário, competição, rodada, mando de campo, canal confirmado e a fonte da informação. O aviso de jogo não confirmado indica que a partida ainda não foi publicada por um organizador oficial, não que o Flamengo esteja sem compromissos.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Cada item da ficha tem uma origem diferente:\n\n- **Data e horário**: definidos pelo organizador da competição e sujeitos a alteração por TV, segurança ou calendário.\n- **Adversário e rodada**: constam da tabela oficial (CBF para torneios nacionais, FERJ para o estadual, Conmebol para torneios sul-americanos).\n- **Competição**: verifique em qual torneio o clube está inscrito na edição vigente.\n- **Mando**: indica quem é o anfitrião. O Flamengo costuma mandar jogos no Maracanã, mas o local pode mudar por reforma, punição ou acordo.\n\nJogos fora do país são convertidos para o horário de Brasília; confira sempre a hora local informada pelo organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Flamengo ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima deste texto, só lista um canal quando há confirmação oficial. Enquanto ele estiver vazio, não presuma que um jogo do Flamengo passará na TV aberta, no canal pago ou no streaming de sempre: os direitos são negociados por competição e às vezes por partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para confirmar o canal, cruze a grade oficial da emissora ou do aplicativo com o anúncio do clube ou do organizador. Verifique as condições de acesso (sinal aberto, assinatura de TV paga, plano de streaming ou pay-per-view) e se a exibição vale para todo o Brasil. Sinais não oficiais e IPTV pirata são ilegais e expõem o aparelho a riscos. Nosso guia de [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/) explicam como cada tipo de canal funciona."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Flamengo",
+      "body": "O ano do Flamengo costuma combinar o estadual, o Campeonato Brasileiro, a Copa do Brasil e, quando há vaga, torneios continentais. A participação muda de uma temporada para outra, então trate cada competição como \"a confirmar na edição vigente\".\n\n| Competição | Onde conferir |\n|---|---|\n| [Campeonato Carioca](/campeonatos/carioca/) | tabela da FERJ |\n| [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) | tabela da CBF |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | tabela da CBF |\n\nQuando a agenda estiver ativa, a página de [jogos de hoje](/jogos-hoje/) reúne as partidas do dia, inclusive as do Flamengo.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Flamengo",
+      "body": "Três rivalidades dominam o calendário carioca do Flamengo. O **Fla-Flu**, contra o [Fluminense](/times/fluminense/), é um dos clássicos mais antigos do país. O **Clássico dos Milhões**, contra o [Vasco da Gama](/times/vasco/), leva o nome pelo tamanho das duas torcidas. Completa o grupo o duelo com o [Botafogo](/times/botafogo/). Em clássicos, ajustes de data e horário após a tabela são comuns: confirme na véspera.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Flamengo hoje?",
+      "a": "Só podemos dizer que sim quando a partida estiver publicada pelo organizador. Se a ficha no topo da página indicar que não há jogo confirmado, consulte o site oficial do Flamengo ou a tabela da competição. A página de jogos de hoje reúne todas as partidas confirmadas do dia."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Flamengo?",
+      "a": "O canal depende da competição e do acordo de direitos daquela edição. O canal só aparece na ficha depois de constar na grade oficial da emissora ou em comunicado do clube ou organizador. Sem essa confirmação, o painel de transmissões fica vazio de propósito."
+    },
+    {
+      "q": "Como acompanhar Flamengo quando não há transmissão confirmada?",
+      "a": "Acompanhe as redes e o site oficial do clube, a tabela da CBF ou da FERJ e a programação oficial das emissoras. Rádios esportivas e aplicativos oficiais de competição também trazem o andamento da partida."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Clube de Regatas do Flamengo",
+      "url": "https://www.flamengo.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação de Futebol do Estado do Rio de Janeiro (FERJ)",
+      "url": "https://www.fferj.com.br/",
+      "supports": "organização do Campeonato Carioca e tabelas estaduais"
+    }
+  ]
+}

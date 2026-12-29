@@ -1,0 +1,15 @@
+---
+import CompetitionCard from './CompetitionCard.astro';
+import { competitionRoute } from '../utils/routes';
+import { COMPETITION_GROUPS } from '../data/taxonomy';
+interface Props { groups?: string[]; headingLevel?: 'h3' | 'p' }
+const { groups, headingLevel = 'h3' } = Astro.props;
+const list = COMPETITION_GROUPS.filter((g) => !groups || groups.includes(g.id));
+const H = headingLevel;
+---
+{list.map((g) => (
+  <div class="dir-group">
+    <H class="group-title">{g.label}</H>
+    <div class="grid">{g.slugs.map((s) => competitionRoute(s)).filter(Boolean).map((r) => <CompetitionCard route={r!} />)}</div>
+  </div>
+))}

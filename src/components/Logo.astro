@@ -1,0 +1,7 @@
+---
+/** Logotipo oficial TVBola (versão para fundo escuro). Gerado por scripts/build-brand.mjs. */
+interface Props { height?: number }
+const { height = 30 } = Astro.props;
+const width = Math.round((473 / 80) * height);
+---
+<img class="brand-logo" src="/images/brand/tvbola-logo-dark.webp" width={width} height={height} alt="TVBola" decoding="async" />

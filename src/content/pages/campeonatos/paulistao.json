@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/paulistao/",
+  "lead": "Os próximos jogos do Campeonato Paulista aparecem no TVBola quando estão confirmados na tabela oficial da Federação Paulista de Futebol, em horário de Brasília. Sem confirmação de transmissão para a partida, a indicação é “transmissão ainda não confirmada”. A Série A1 é a divisão principal e reúne os clássicos entre os grandes clubes do estado.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Paulista de Futebol (FPF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (São Paulo)"
+    },
+    {
+      "label": "Divisão principal",
+      "value": "Série A1"
+    },
+    {
+      "label": "Clássicos tradicionais",
+      "value": "Derby, Majestoso, Choque-Rei, San-São"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FPF"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Paulista?",
+      "body": "A agenda acima traz os jogos da Série A1 confirmados pela federação paulista. O estadual costuma começar em janeiro, com rodadas no fim de semana e no meio da semana. Cada item mostra rodada ou fase, mandante, visitante, estádio e horário de Brasília. Outras partidas do dia, inclusive das divisões de acesso, podem ser vistas em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FPF publica a tabela da primeira fase completa antes do início e detalha horários por rodada. Clássicos entre os grandes da capital e o Santos costumam ter horário escolhido com atenção à segurança e, às vezes, com torcida única. Mudanças de estádio também acontecem. Só marcamos uma data após vê-la na publicação oficial; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Paulista no Brasil?",
+      "body": "O painel acima só lista canal comprovado. No Paulistão, a exibição costuma ser dividida entre TV aberta, TV fechada, streaming e canais oficiais na internet, e o arranjo pode mudar por edição. Para entender o que cada meio oferece, veja [Record](/canais/record/), [CazéTV](/canais/cazetv/), [TNT Sports](/canais/tnt-sports/) e [YouTube oficial](/canais/youtube-oficial/). Os direitos da edição atual dependem do anúncio da FPF e das emissoras.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Quem mora fora de São Paulo deve verificar se a exibição aberta do estadual chega à sua cidade, já que pode ficar restrita ao estado. Em streaming, confira se o jogo é gratuito ou exige assinatura e se há limite de região. IPTV pirata é ilegal e insegura; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Paulista?",
+      "body": "O Campeonato Paulista é o estadual de São Paulo, organizado pela FPF. A divisão principal é a Série A1; abaixo dela ficam a A2, a A3 e outras divisões, com acesso e rebaixamento entre elas. Nas edições recentes, a A1 reuniu 16 clubes, teve uma primeira fase de classificação e decidiu o título em mata-mata, a partir das quartas de final.\n\nA fórmula da primeira fase já mudou mais de uma vez, então confira no regulamento vigente como os grupos ou a tabela estão organizados. O Paulistão concentra clássicos tradicionais: Corinthians x Palmeiras (Derby), Corinthians x São Paulo (Majestoso), Palmeiras x São Paulo (Choque-Rei) e Santos x São Paulo (San-São), entre outros.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Paulista de Futebol (FPF) |\n| Divisão principal | Série A1 (com A2, A3 e outras abaixo) |\n| Formato de referência | Primeira fase + mata-mata a partir das quartas (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FPF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Paulista",
+      "body": "O painel acima mostra a classificação da primeira fase e, depois, o chaveamento do mata-mata. Em edições com grupos, um clube pode enfrentar adversários de outras chaves e somar pontos só na própria. Por isso a posição no grupo vale mais do que a pontuação geral. Para a situação de um clube, use a lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Paulista?",
+      "a": "O TVBola ainda não comprovou canal para a edição atual do estadual paulista. A cobertura costuma combinar TV aberta, TV fechada e streaming, com jogos diferentes em cada meio. Confira o anúncio oficial da federação ou do serviço e a grade da emissora; quando houver confirmação, o canal aparece no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Paulista?",
+      "a": "A tabela e o regulamento da A1 estão no [site oficial da Federação Paulista de Futebol](https://www.futebolpaulista.com.br/). Se a edição usar grupos, leia a posição dentro do grupo, não a pontuação geral. Para a situação de cada clube, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Paulista está em Brasília?",
+      "a": "Sim. O TVBola exibe os horários em Brasília, que é o mesmo fuso de todo o estado de São Paulo. O horário mostrado coincide com o do estádio. Mudanças de dia e horário são comuns em estaduais; confira a tabela oficial da FPF perto da partida."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela, regulamento e calendário das competições da FPF"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "path": "/times/milan/",
+  "lead": "Para saber quando o AC **Milan** joga, consulte o calendário no site oficial do clube e na Lega Serie A; em partidas europeias, confira também a UEFA. Quando houver jogo confirmado, ele aparece na ficha desta página em horário de Brasília, com o canal no Brasil se a transmissão estiver anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Associazione Calcio Milan"
+    },
+    {
+      "label": "Cidade",
+      "value": "Milão, Itália"
+    },
+    {
+      "label": "Fundação",
+      "value": "1899"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Rossoneri, Diavolo"
+    },
+    {
+      "label": "Clássico",
+      "value": "Derby della Madonnina (contra a Inter)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Milan?",
+      "body": "A ficha logo acima é a resposta curta. Quando houver partida confirmada, ela mostra data, horário de Brasília, adversário, competição, rodada, mando e a fonte usada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "No caso do Milan, o mando merece atenção. O clube costuma mandar seus jogos no estádio de San Siro, que divide com a Inter; por isso, \"jogo em casa\" quer dizer quem organiza a partida, não apenas o endereço. Outro ponto: a Lega Serie A costuma divulgar dia e hora exatos de cada rodada em blocos, algumas semanas antes, e pode remarcar jogos. Confira a rodada no site da liga perto da data."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Milan ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, lista o canal quando existe confirmação oficial para o jogo do Milan no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos do futebol italiano e das competições europeias são negociados por edição e por território, e podem ficar divididos entre TV aberta, TV paga e streaming. Para conferir antes do jogo:\n\n1. procure o anúncio de direitos da emissora ou plataforma no Brasil;\n2. veja a grade oficial do dia;\n3. confirme se a partida exige assinatura ou plano específico.\n\nNosso guia de [onde assistir futebol](/onde-assistir/) detalha esse caminho, e a página de [canais de futebol](/canais/) reúne as emissoras. Sinais não oficiais e IPTV pirata são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Milan",
+      "body": "O Milan disputa tradicionalmente a [Serie A Italiana](/campeonatos/serie-a-italiana/), organizada pela Lega Serie A, e a Coppa Italia. A presença em torneios da UEFA, como a [UEFA Champions League](/campeonatos/champions-league/), depende da campanha anterior e precisa ser verificada na edição vigente.\n\nSobre o horário: o TVBola exibe tudo no fuso de Brasília (America/Sao_Paulo). A Itália adota horário de verão, então a diferença para o Brasil muda em alguns meses do ano. Em vez de converter de cabeça, use o horário já convertido da ficha ou ajuste o fuso no site oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Milan",
+      "body": "O jogo que mais mexe com a cidade é o **Derby della Madonnina**, contra a [Internazionale](/times/inter-milao/): dois clubes de Milão, mesmo estádio, mandos alternados. Os duelos com a [Juventus](/times/juventus/) também são um dos confrontos tradicionais do futebol italiano.\n\nPara acompanhar o clube:\n\n- calendário e comunicados: site oficial do AC Milan;\n- rodadas e remarcações: Lega Serie A;\n- jogos europeus: UEFA;\n- panorama do dia: [jogos de hoje](/jogos-hoje/).\n\nExplicamos nossos critérios em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Milan hoje?",
+      "a": "Só quando a ficha desta página mostrar uma partida confirmada. Sem jogo confirmado, confira o calendário no site oficial do Milan ou da Lega Serie A, que publicam as datas e eventuais mudanças."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Milan?",
+      "a": "A emissora depende da competição e do contrato de direitos no Brasil para aquela edição. Confirme pelo anúncio oficial da detentora dos direitos e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar Milan quando não há transmissão confirmada?",
+      "a": "Use os canais oficiais do clube e da liga para placar, escalações e notícias, e fique de olho no anúncio da detentora dos direitos."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do AC Milan",
+      "url": "https://www.acmilan.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário, rodadas e eventuais remarcações da Serie A"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

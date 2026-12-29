@@ -1,0 +1,93 @@
+{
+  "path": "/times/river-plate/",
+  "lead": "O calendário dos Millonarios está no site oficial do Club Atlético **River Plate** e na AFA; os jogos continentais, na CONMEBOL. Quando houver confirmação, a ficha abaixo traz data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Atlético River Plate"
+    },
+    {
+      "label": "Cidade",
+      "value": "Buenos Aires (bairro de Núñez), Argentina"
+    },
+    {
+      "label": "Fundação",
+      "value": "1901"
+    },
+    {
+      "label": "Apelido",
+      "value": "Millonarios"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estádio Monumental"
+    },
+    {
+      "label": "Clássico",
+      "value": "Superclásico (contra o Boca Juniors)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de River Plate?",
+      "body": "Quando houver partida confirmada, a ficha acima mostra data, horário de Brasília, adversário, competição, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| O que conferir | Onde conferir |\n| --- | --- |\n| Data e horário da rodada | AFA e site oficial do River |\n| Mando e estádio | Site oficial do clube; o River costuma jogar no Monumental, em Núñez |\n| Jogos continentais | CONMEBOL |\n\nNa Argentina, a programação das rodadas costuma sair perto da data e pode mudar; confira na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir River Plate ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há confirmação oficial para o jogo do River Plate no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Liga argentina, Copa Argentina e torneios da CONMEBOL são negociados separadamente, por edição e território. Assim, saber onde passou o último jogo não garante onde passará o próximo. Antes da partida:\n\n1. leia o comunicado de direitos da emissora ou plataforma;\n2. confira a grade oficial do dia;\n3. confirme se é preciso assinatura.\n\nVeja o método em [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/). Sinais não oficiais e IPTV pirata são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de River Plate",
+      "body": "O River disputa tradicionalmente o campeonato argentino da primeira divisão e a Copa Argentina. Quando se classifica na edição vigente, participa da [Copa Libertadores](/campeonatos/libertadores/) ou da [Copa Sul-Americana](/campeonatos/sul-americana/), torneios da CONMEBOL; confirme no site da confederação.\n\nO TVBola mostra os horários em horário de Brasília (America/Sao_Paulo). Buenos Aires costuma estar no mesmo horário de Brasília, mas não trate isso como regra fixa: confira o horário convertido na ficha ou no site oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar River Plate",
+      "body": "O **Superclásico** contra o [Boca Juniors](/times/boca-juniors/) é o jogo que define temporadas para a torcida do River. O apelido Millonarios vem de contratações caras feitas pelo clube no passado, e a faixa vermelha diagonal na camisa branca é sua marca visual.\n\nPara acompanhar, combine o site oficial do River, a AFA e a CONMEBOL, e veja o resumo diário em [jogos de hoje](/jogos-hoje/). Explicamos nossa checagem em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de River Plate hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Sem confirmação, consulte o site oficial do River Plate ou o calendário da AFA."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de River Plate?",
+      "a": "Quem transmite depende do contrato de direitos da competição no Brasil naquela edição. Confirme pelo anúncio oficial e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar River Plate quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do River para escalação e resultado, e a CONMEBOL em jogos continentais. A AFA publica a tabela e os resultados de cada rodada."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club Atlético River Plate",
+      "url": "https://www.riverplate.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Asociación del Fútbol Argentino (AFA)",
+      "url": "https://www.afa.com.ar/",
+      "supports": "competições nacionais argentinas e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

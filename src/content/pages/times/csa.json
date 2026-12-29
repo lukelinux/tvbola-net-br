@@ -1,0 +1,83 @@
+{
+  "path": "/times/csa/",
+  "lead": "Se o CSA tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela disser que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário do Azulão pode ser conferido nos canais do clube, na Federação Alagoana de Futebol (FAF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Centro Sportivo Alagoano"
+    },
+    {
+      "label": "Cidade",
+      "value": "Maceió (AL)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1913"
+    },
+    {
+      "label": "Apelido",
+      "value": "Azulão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Alagoana de Futebol (FAF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Clássico das Multidões, contra o CRB"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de CSA?",
+      "body": "O CSA pode alternar períodos de calendário cheio e intervalos longos, conforme a série nacional em que estiver. A ficha do topo reflete isso: sem partida publicada, mostra o aviso de jogo não confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo | O que mostra |\n|---|---|\n| Data e horário | horário de Brasília, o mesmo de Maceió |\n| Adversário | conforme a tabela oficial |\n| Competição | Alagoano, Brasileiro, Copa do Brasil ou torneio regional |\n| Mando | se o Azulão joga em casa ou fora |\n\nA fonte de cada informação aparece junto da ficha. Para os demais jogos do dia, use [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir CSA ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, só exibe o canal com confirmação oficial para aquela partida. Painel vazio significa ausência de confirmação.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Nas divisões nacionais inferiores, a transmissão costuma ser mais fragmentada e regional, com jogos em emissoras locais, plataformas de streaming, canal pago ou sem exibição. O Alagoano segue contrato próprio, definido a cada edição.\n\nAntes do jogo, confirme o anúncio do CSA ou do detentor dos direitos, a grade oficial da emissora ou plataforma e se o acesso é aberto ou pago. O guia de [onde assistir futebol](/onde-assistir/) explica esses formatos. Sinais piratas são ilegais e expõem o usuário a golpes."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de CSA",
+      "body": "O Campeonato Alagoano, organizado pela FAF, é a base do calendário. A série do Brasileiro muda com acesso e rebaixamento: confira a edição vigente na tabela da CBF e nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) quando o clube estiver nelas.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) e torneios regionais do Nordeste dependem da vaga obtida em cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar CSA",
+      "body": "O CSA protagoniza com o [CRB](/times/crb/) o Clássico das Multidões de Alagoas, a maior rivalidade do estado, disputada com frequência no estadual.\n\nAs cores do Centro Sportivo Alagoano são o azul e o branco, origem do apelido Azulão. Tradicionalmente ligado ao bairro do Mutange, em Maceió, o clube costuma mandar jogos no Estádio Rei Pelé, o Trapichão, que também recebe partidas do rival; confirme o local na ficha oficial de cada jogo.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de CSA hoje?",
+      "a": "Confira a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela foi confirmada por fonte oficial. Se a ficha indicar que não há jogo confirmado, não há partida do CSA anunciada para hoje."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de CSA?",
+      "a": "O canal aparece no painel de transmissões confirmadas quando o clube ou o detentor dos direitos anunciar a partida. Em séries inferiores, pode nem haver transmissão."
+    },
+    {
+      "q": "Como acompanhar CSA quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do CSA para escalação e atualizações, confirme data e local na tabela da FAF ou da CBF e procure narração em rádios de Maceió com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

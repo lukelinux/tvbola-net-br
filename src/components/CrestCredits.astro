@@ -1,0 +1,14 @@
+---
+import { allCrests } from '../utils/crests';
+import { getRoute } from '../utils/routes';
+const items = allCrests().filter(([, c]) => c.credit).map(([slug, c]) => ({ slug, c, name: getRoute(`/times/${slug}/`)?.breadcrumbs.at(-1) ?? slug }));
+---
+<section class="crest-credits" aria-labelledby="creditos-escudos">
+  <h2 id="creditos-escudos">Créditos das imagens de escudos</h2>
+  <p>Escudos obtidos no Wikimedia Commons, em domínio público ou licença livre. Os escudos são marcas dos respectivos clubes.</p>
+  <ul>
+    {items.map(({ c, name }) => (
+      <li>{name}: <a href={c.credit!.page} rel="noopener external" class="ext">{c.credit!.file}</a>{c.credit!.artist && `, ${c.credit!.artist}`} ({c.credit!.license})</li>
+    ))}
+  </ul>
+</section>

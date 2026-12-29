@@ -1,0 +1,89 @@
+{
+  "path": "/times/corinthians/",
+  "lead": "O próximo jogo do Corinthians ainda não foi confirmado em fonte oficial: data, horário e canal seguem em aberto. Por isso a ficha desta página aparece vazia. Para saber quando o Timão joga, consulte o calendário do clube e as tabelas da CBF e da Federação Paulista de Futebol; quando houver partida confirmada, ela surge aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sport Club Corinthians Paulista"
+    },
+    {
+      "label": "Cidade",
+      "value": "São Paulo (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1910"
+    },
+    {
+      "label": "Apelido",
+      "value": "Timão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Corinthians?",
+      "body": "Comece pela ficha acima. Ela é preenchida apenas com partidas publicadas pelo organizador da competição. Ficha vazia indica que o jogo ainda não foi confirmado, não que o Corinthians esteja sem calendário.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com o jogo confirmado, a ficha passa a mostrar:\n\n- **data e horário de Brasília**, que podem ser remarcados pelo organizador;\n- **adversário e rodada**, conforme a tabela oficial;\n- **competição**, sempre conferida na edição vigente;\n- **mando**: o Corinthians costuma mandar jogos em sua arena em Itaquera, na Zona Leste de São Paulo, mas o local é confirmado partida a partida.\n\nEm jogos no exterior, o horário aparece convertido para Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Corinthians ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra onde assistir o Corinthians ao vivo quando há confirmação oficial para aquela partida. Painel vazio significa que a exibição ainda não foi anunciada ou não pôde ser verificada.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de cada torneio são vendidos separadamente e podem mudar de uma edição para outra, ou até por fase. Antes do jogo, procure a partida na grade oficial da emissora ou do serviço de streaming, confira o anúncio do clube e verifique se ela está incluída no seu tipo de acesso (aberto, TV paga, streaming ou pay-per-view). IPTV pirata é ilegal e pode expor seus dados. Veja como funcionam os [canais de futebol](/canais/) e as opções legais no guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Corinthians",
+      "body": "| Competição mais comum | Organizador |\n|---|---|\n| [Campeonato Paulista](/campeonatos/paulistao/) | FPF |\n| [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou Série B | CBF |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | CBF |\n| Torneios sul-americanos | Conmebol, quando há vaga |\n\nA tabela serve como mapa do que o clube costuma disputar, não como confirmação de participação: a divisão e as vagas devem ser checadas na edição vigente.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Corinthians",
+      "body": "O Corinthians tem dois grandes clássicos na capital: o **Derby Paulista**, contra o [Palmeiras](/times/palmeiras/), e o **Majestoso**, contra o [São Paulo](/times/sao-paulo/). O duelo com o [Santos](/times/santos/) completa o grupo dos grandes paulistas. Em clássicos de São Paulo, há casos de torcida única por determinação das autoridades, o que afeta a venda de ingressos, mas não a transmissão. Para acompanhar tudo no dia, use a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Corinthians hoje?",
+      "a": "Se houver jogo confirmado, ele aparece na ficha do topo com horário de Brasília. Se a ficha indicar que não há partida confirmada, confira o site oficial do Corinthians e a tabela da competição antes de concluir."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Corinthians?",
+      "a": "Não informamos canal sem confirmação. A emissora ou plataforma só aparece na ficha depois de constar na grade oficial ou em comunicado do clube ou do organizador, porque os direitos variam por competição."
+    },
+    {
+      "q": "Como acompanhar Corinthians quando não há transmissão confirmada?",
+      "a": "Use o site e as redes oficiais do Timão, as tabelas da CBF e da FPF e a cobertura de rádios esportivas. Aplicativos oficiais de competição costumam ter lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Sport Club Corinthians Paulista",
+      "url": "https://www.corinthians.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "organização do Campeonato Paulista e tabelas estaduais"
+    }
+  ]
+}

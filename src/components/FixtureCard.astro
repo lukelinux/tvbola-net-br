@@ -1,0 +1,48 @@
+---
+import type { Fixture } from '../types';
+import { teamCrest } from '../utils/crests';
+import { STATUS_LABEL, teamLabel, competitionLabel, channelLabel, formatTime, formatDate, matchPath } from '../utils/fixtures';
+
+interface Props { fixture: Fixture; showDate?: boolean }
+const { fixture: f, showDate = false } = Astro.props;
+const home = teamLabel(f.home);
+const away = teamLabel(f.away);
+const comp = competitionLabel(f.competition);
+const homeCrest = teamCrest(f.home, home.name, f.homeLogo);
+const awayCrest = teamCrest(f.away, away.name, f.awayLogo);
+const confirmedTv = f.broadcasts.filter((b) => b.confirmed);
+const rightsTv = f.broadcasts.filter((b) => !b.confirmed);
+---
+<li class="fixture" data-competition={f.competition} data-teams={`${f.home} ${f.away}`} data-date={f.kickoff}>
+  <div>
+    <time datetime={f.kickoff}>{showDate && <span>{formatDate(f.kickoff)} · </span>}{formatTime(f.kickoff)}</time>
+    <span class="visually-hidden"> (horário de Brasília)</span>
+  </div>
+  <div>
+    <div class="teams">
+      <span class="side">{homeCrest && <img src={homeCrest.src} width="40" height="40" alt="" loading="lazy" decoding="async" />}{home.href ? <a href={home.href}>{home.name}</a> : home.name}</span>
+      <span class="vs" aria-label="contra">x</span>
+      <span class="side">{awayCrest && <img src={awayCrest.src} width="40" height="40" alt="" loading="lazy" decoding="async" />}{away.href ? <a href={away.href}>{away.name}</a> : away.name}</span>
+    </div>
+    <div class="comp">
+      {comp.href ? <a href={comp.href}>{comp.name}</a> : comp.name}{f.round && ` · ${f.round}`}{f.venue && ` · ${f.venue}`}
+    </div>
+    <div class="tv">
+      {confirmedTv.length
+        ? <>Transmissão confirmada: {confirmedTv.map((b, i) => {
+            const ch = channelLabel(b.channel, b.name);
+            return <>{i > 0 && ', '}{ch.href ? <a href={ch.href}>{ch.name}</a> : ch.name}{b.scope && ` (${b.scope})`}</>;
+          })}</>
+        : rightsTv.length
+          ? <>Canais com direitos da competição: {rightsTv.map((b, i) => {
+              const ch = channelLabel(b.channel, b.name);
+              return <>{i > 0 && ', '}{ch.href ? <a href={ch.href}>{ch.name}</a> : ch.name}</>;
+            })}<span class="pending"> · transmissão do jogo definida na semana da rodada</span></>
+          : <span class="pending">Canal a definir</span>}
+    </div>
+    <div class="src">
+      <a href={matchPath(f)}>Ficha do jogo, escalações e onde assistir</a>{f.statusNote && ` · ${f.statusNote}`}
+    </div>
+  </div>
+  <div><span class={`status status-${f.status}`}>{STATUS_LABEL[f.status]}</span></div>
+</li>

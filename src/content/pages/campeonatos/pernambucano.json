@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/pernambucano/",
+  "lead": "O TVBola mostra os próximos jogos do Campeonato Pernambucano quando estão confirmados na tabela oficial da Federação Pernambucana de Futebol, em horário de Brasília. Sem canal comprovado, a indicação é “transmissão ainda não confirmada”. Os clássicos do Recife são os jogos mais procurados do estadual.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Pernambucana de Futebol (FPF-PE)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Pernambuco)"
+    },
+    {
+      "label": "Clássicos tradicionais",
+      "value": "Clássico dos Clássicos, das Multidões e das Emoções"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da federação"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Pernambucano?",
+      "body": "A agenda acima reúne os jogos do Pernambucano confirmados pela federação estadual. Sport, Náutico e Santa Cruz costumam concentrar a atenção, mas clubes do interior e da região metropolitana têm peso na fase inicial. Cada item mostra fase, mandante, visitante, estádio e horário de Brasília. Para outros jogos do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A federação divulga a tabela e confirma horários e estádios por rodada. Clássicos do Recife podem ter local alterado entre Ilha do Retiro, Aflitos, Arruda e Arena de Pernambuco, conforme acordos e segurança. Só marcamos uma data após vê-la na publicação oficial; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Pernambucano no Brasil?",
+      "body": "Sem comprovação, o painel acima não lista canal. No estadual pernambucano, a exibição costuma envolver TV aberta regional e canais oficiais na internet, e o modelo pode mudar por edição. Para entender a exibição online, veja [YouTube oficial](/canais/youtube-oficial/). O guia de [canais de futebol](/canais/) ajuda a comparar TV aberta, TV fechada e streaming.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Para clássicos do Recife, verifique se a TV aberta regional exibe a partida e se há alternativa oficial pela internet para quem está fora de Pernambuco. Canais na internet podem restringir o sinal por região ou exigir cadastro. Links que oferecem todos os jogos sem vínculo oficial costumam ser pirataria; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Pernambucano?",
+      "body": "O Campeonato Pernambucano é organizado pela Federação Pernambucana de Futebol. Nas edições recentes, a competição teve uma primeira fase de classificação seguida de mata-mata, com rebaixamento para a divisão inferior; a fórmula exata muda conforme o regulamento.\n\nO estadual é marcado pelos clássicos do Recife entre Sport, Náutico e Santa Cruz: Náutico x Sport (Clássico dos Clássicos), Santa Cruz x Sport (Clássico das Multidões) e Náutico x Santa Cruz (Clássico das Emoções). Clubes do interior e da região metropolitana completam a disputa. Datas, participantes e critérios devem ser confirmados no regulamento da edição vigente.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Pernambucana de Futebol |\n| Clássicos | Sport, Náutico e Santa Cruz entre si |\n| Formato de referência | Primeira fase + mata-mata (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da federação |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Pernambucano",
+      "body": "O painel acima mostra a classificação da primeira fase, com as faixas de classificação e de rebaixamento, e depois o chaveamento do mata-mata. Como os três grandes do Recife podem estar em divisões nacionais diferentes, os jogos deles no estadual às vezes mudam de data; confirme na tabela oficial da federação.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Pernambucano?",
+      "a": "O TVBola ainda não confirmou canal. A exibição do Pernambucano costuma passar por TV aberta regional e internet, e o arranjo pode variar entre edições e entre clubes. Verifique o anúncio oficial da federação e dos clubes; quando houver comprovação, o canal aparece no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Pernambucano?",
+      "a": "A tabela e o regulamento ficam no site oficial da Federação Pernambucana de Futebol. Observe a linha de classificação para o mata-mata e a zona de rebaixamento. Para acompanhar Sport, Náutico, Santa Cruz ou outro clube, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Pernambucano está em Brasília?",
+      "a": "Sim. O TVBola usa o horário de Brasília, que é o mesmo do Recife e de todo o estado continental de Pernambuco. A exceção é Fernando de Noronha, que tem fuso próprio, mas não recebe jogos do estadual. Confirme mudanças na tabela oficial."
+    }
+  ],
+  "sources": []
+}

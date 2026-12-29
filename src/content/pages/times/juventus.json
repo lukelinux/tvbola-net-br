@@ -1,0 +1,93 @@
+{
+  "path": "/times/juventus/",
+  "lead": "A ficha acima mostra o próximo jogo da Juventus com data, horário de Brasília e fonte assim que a partida é confirmada, e o canal no Brasil quando a transmissão é anunciada. Para conferir antes, consulte o [site oficial da Juventus](https://www.juventus.com/) e a [Lega Serie A](https://www.legaseriea.it/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Juventus Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Turim, Piemonte (Itália)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1897"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Juve, Vecchia Signora, Bianconeri"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Serie A (organizada pela Lega Serie A)"
+    },
+    {
+      "label": "Clássicos",
+      "value": "Derby d'Italia (Inter) e Derby della Mole (Torino)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Juventus?",
+      "body": "A Juve aparece na ficha acima quando a partida tem confirmação oficial do clube ou do organizador.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na Itália, a Lega Serie A divulga a tabela da temporada e define dias e horários em blocos de rodadas, às vezes com pouca antecedência. A Copa da Itália e os torneios da UEFA seguem calendários próprios.\n\nTurim segue o horário da Europa Central e adota horário de verão; o Brasil não. Assim, a diferença entre Turim e Brasília muda ao longo do ano, e cada jogo é convertido a partir do horário local oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Juventus ao vivo?",
+      "body": "O painel de transmissões lista o canal da Juventus quando o jogo tem confirmação oficial da emissora ou do organizador.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para assistir de forma legal no Brasil, siga três passos:\n\n1. identifique a competição na ficha (Serie A, Copa da Itália ou torneio da UEFA);\n2. procure o jogo na grade oficial do canal ou do app;\n3. confirme o tipo de acesso e se o plano inclui a partida.\n\nVeja o guia [onde assistir futebol](/onde-assistir/). Sinais piratas são ilegais e expõem seus dados."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Juventus",
+      "body": "A Juventus disputa tradicionalmente a [Serie A italiana](/campeonatos/serie-a-italiana/) e a Copa da Itália. Torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação e devem ser confirmados no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Allianz Stadium, em Turim.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Juventus",
+      "body": "O Derby d'Italia, contra a [Inter de Milão](/times/inter-milao/), é o confronto entre dois dos clubes mais populares do país. Em Turim, o Derby della Mole opõe a Juve ao Torino. Os jogos contra o [Milan](/times/milan/) também têm tradição.\n\nNo dia, consulte os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Juventus hoje?",
+      "a": "Confira a ficha do próximo jogo no início da página. Sem partida listada para hoje, consulte o calendário oficial da Juventus ou da Serie A."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Juventus?",
+      "a": "Os direitos da Serie A, da Copa da Itália e da UEFA no Brasil podem estar com empresas diferentes e mudam por temporada. O painel de transmissões mostra o canal quando houver confirmação."
+    },
+    {
+      "q": "Como acompanhar Juventus quando não há transmissão confirmada?",
+      "a": "Use o site e o app oficiais da Juventus e as centrais da Lega Serie A e da UEFA para placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Juventus",
+      "url": "https://www.juventus.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário do campeonato italiano"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

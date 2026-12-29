@@ -1,0 +1,79 @@
+{
+  "path": "/times/chapecoense/",
+  "lead": "Quando a Chapecoense tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela disser que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário oficial está nos canais da Chape, na Federação Catarinense de Futebol (FCF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Associação Chapecoense de Futebol"
+    },
+    {
+      "label": "Cidade",
+      "value": "Chapecó (SC), oeste catarinense"
+    },
+    {
+      "label": "Fundação",
+      "value": "1973"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Chape, Verdão do Oeste"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Catarinense de Futebol (FCF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Chapecoense?",
+      "body": "A ficha do topo funciona como confirmação: só mostra um jogo depois que ele está publicado pelo organizador. Até lá, informa que não há partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Uma ficha preenchida mostra data e horário de Brasília, adversário, competição e mando, além da fonte. Chapecó segue o fuso de Brasília, então não há conversão para o torcedor do oeste catarinense.\n\nComo a Chape fica longe dos grandes centros, jogos fora de casa podem exigir longas viagens, e o organizador às vezes ajusta datas para acomodar a logística. Por isso, confirme na tabela oficial perto do dia. A página de [jogos de hoje](/jogos-hoje/) mostra a agenda completa."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Chapecoense ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só lista o canal quando há confirmação oficial para aquela partida. Vazio, ele indica que essa confirmação ainda não existe.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de transmissão mudam por competição e por série. No Catarinense, vale o contrato da edição; no Brasileiro, cada série tem acordos próprios, e nas divisões inferiores a exibição tende a ser mais fragmentada. Para conferir um jogo:\n\n1. procure o anúncio da Chapecoense ou do detentor dos direitos;\n2. confirme na grade oficial da emissora ou plataforma;\n3. verifique se o acesso é aberto, pago ou por plano específico.\n\nMais detalhes em [onde assistir futebol](/onde-assistir/). IPTV pirata é ilegal e expõe o usuário a riscos."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Chapecoense",
+      "body": "O calendário da Chape costuma começar pelo Campeonato Catarinense, organizado pela FCF, e seguir com o Campeonato Brasileiro na série definida pela edição anterior. Como a série muda com acesso e rebaixamento, confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) ou na tabela da CBF.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de vaga de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Chapecoense",
+      "body": "A Chapecoense é o principal clube do oeste catarinense, e seus confrontos estaduais mais tradicionais são contra os clubes do litoral e do sul do estado, como [Avaí](/times/avai/), [Figueirense](/times/figueirense/) e [Criciúma](/times/criciuma/). Esses jogos dependem de as equipes estarem na mesma competição e divisão.\n\nAs cores são o verde e o branco, origem do apelido Verdão do Oeste. O clube costuma mandar jogos na Arena Condá, em Chapecó; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Chapecoense hoje?",
+      "a": "Olhe a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela está confirmada por fonte oficial. Se aparecer o aviso de jogo não confirmado, não há partida da Chapecoense anunciada para hoje; confira também os canais oficiais do clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Chapecoense?",
+      "a": "Só após o anúncio oficial do detentor dos direitos ou do clube. A partir daí, o painel de transmissões confirmadas mostra o canal e a fonte. Os direitos variam por competição, série e fase, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar Chapecoense quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais da Chape para escalação e atualizações, confirme data e local na tabela da FCF ou da CBF e procure narração em rádios do oeste catarinense com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

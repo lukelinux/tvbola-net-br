@@ -1,0 +1,89 @@
+{
+  "path": "/times/santos/",
+  "lead": "Para saber quando o Peixe joga, consulte o calendário oficial do Santos e as tabelas da CBF e da Federação Paulista. Quando a partida for publicada, a ficha desta página mostra data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Santos Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Santos (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1912"
+    },
+    {
+      "label": "Apelido",
+      "value": "Peixe"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Santos?",
+      "body": "O Santos é o único grande paulista de fora da capital, e isso aparece no calendário: muitos jogos são na Baixada Santista, outros na cidade de São Paulo. A ficha acima mostra o próximo compromisso quando ele é publicado oficialmente.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando preenchida, a ficha informa data e horário de Brasília, adversário, competição, rodada e mando. Em casa, o Santos costuma jogar na Vila Belmiro, mas também pode mandar partidas em estádios da capital paulista. Por isso o estádio aparece como dado de cada jogo, e não como regra. Datas e horários podem ser alterados depois da divulgação da tabela."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Santos ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista o canal quando há confirmação oficial para aquele jogo do Santos.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Antes da partida:\n\n- procure o jogo na grade oficial da emissora ou do streaming;\n- confira o comunicado do clube ou do organizador;\n- verifique se o seu tipo de acesso (aberto, TV paga, streaming, pay-per-view) inclui aquela exibição.\n\nOs direitos mudam por competição e por edição. IPTV pirata é ilegal e pode comprometer seus dados. O guia de [onde assistir futebol](/onde-assistir/) reúne as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Santos",
+      "body": "Na maioria das temporadas, o Santos disputa o [Campeonato Paulista](/campeonatos/paulistao/), o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional deve ser conferida a cada edição nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). Vagas em torneios continentais dependem da campanha anterior.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Santos",
+      "body": "O **San-São**, contra o [São Paulo](/times/sao-paulo/), é um dos clássicos mais tradicionais do Peixe. O Santos também enfrenta [Corinthians](/times/corinthians/) e [Palmeiras](/times/palmeiras/) nos duelos entre os grandes do estado. A Vila Belmiro, apelido do Estádio Urbano Caldeira, é um dos endereços mais conhecidos do futebol brasileiro. Confira a página de [jogos de hoje](/jogos-hoje/) para ver as partidas confirmadas do dia.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Santos hoje?",
+      "a": "A ficha do topo mostra o jogo quando ele está confirmado oficialmente. Se não houver partida listada, consulte o site oficial do Santos e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Santos?",
+      "a": "Depende da competição e dos direitos da edição vigente. O canal aparece aqui depois de conferido na grade oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Santos quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Peixe, as tabelas da CBF e da FPF e a cobertura de rádios esportivas. Aplicativos oficiais de competição mostram o andamento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Santos Futebol Clube",
+      "url": "https://www.santosfc.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "organização do Campeonato Paulista e tabelas estaduais"
+    }
+  ]
+}

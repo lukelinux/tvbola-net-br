@@ -1,0 +1,25 @@
+---
+import ChannelCard from './ChannelCard.astro';
+import { byTemplate } from '../utils/routes';
+import { CHANNEL_GROUPS } from '../data/taxonomy';
+import type { RouteDef } from '../types';
+interface Props { groups?: string[]; headingLevel?: 'h3' | 'p' }
+const { groups, headingLevel = 'h3' } = Astro.props;
+const channels = byTemplate('channel');
+const assigned = new Set<string>();
+const all = CHANNEL_GROUPS.map((g) => {
+  const items = channels.filter((c) => !assigned.has(c.path) && g.match.test(c.silo));
+  items.forEach((c) => assigned.add(c.path));
+  return { ...g, items };
+});
+const rest = channels.filter((c) => !assigned.has(c.path));
+if (rest.length) all[all.length - 1].items.push(...rest);
+const list = all.filter((g) => g.items.length && (!groups || groups.includes(g.id)));
+const H = headingLevel;
+---
+{list.map((g) => (
+  <div class="dir-group">
+    <H class="group-title">{g.label}</H>
+    <div class="grid">{g.items.map((c: RouteDef) => <ChannelCard route={c} />)}</div>
+  </div>
+))}

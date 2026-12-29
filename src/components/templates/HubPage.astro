@@ -1,0 +1,40 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import TeamDirectory from '../TeamDirectory.astro';
+import CompetitionDirectory from '../CompetitionDirectory.astro';
+import ChannelDirectory from '../ChannelDirectory.astro';
+import FixtureList from '../FixtureList.astro';
+import { upcoming } from '../../utils/fixtures';
+import { routes } from '../../utils/routes';
+import { SITE } from '../../data/site';
+import { graph, organization, website, webPage } from '../../utils/schema';
+import type { PageContent, RouteDef } from '../../types';
+
+/** Hubs de silo: /times/, /campeonatos/, /canais/, /apostas/. */
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const children = routes.filter((r) => r.parent === route.path);
+const jsonLd = graph([
+  organization(), website(),
+  webPage(route, { dateModified: SITE.contentPreparedAt, itemList: children.map((c) => ({ name: c.breadcrumbs.at(-1) ?? c.h1, path: c.path })) }),
+]);
+const games = upcoming();
+const isBetting = route.path === '/apostas/';
+---
+<ArticleLayout route={route} content={content} jsonLd={jsonLd} notice={isBetting ? 'legal' : null} showToc={true}>
+  {route.path === '/times/' && <div slot="m0"><TeamDirectory scope="brasil" /></div>}
+  {route.path === '/times/' && <div slot="m1"><TeamDirectory scope="internacional" /></div>}
+  {route.path === '/campeonatos/' && (
+    <div slot="m0" class="panel"><p class="panel-title">Próximas partidas</p><FixtureList fixtures={games} emptyTitle="Nenhuma partida publicada no momento" groupByDate limit={10} /></div>
+  )}
+  {route.path === '/campeonatos/' && <div slot="m1"><CompetitionDirectory groups={['brasil-nacional', 'estaduais']} /></div>}
+  {route.path === '/campeonatos/' && <div slot="m2"><CompetitionDirectory groups={['america-do-sul', 'europa', 'mundo']} /></div>}
+  {route.path === '/canais/' && <div slot="m1"><ChannelDirectory groups={['aberta']} /></div>}
+  {route.path === '/canais/' && <div slot="m2"><ChannelDirectory groups={['assinatura', 'streaming', 'digital']} /></div>}
+  {isBetting && (
+    <nav slot="m3" class="panel" aria-label="Guias informativos">
+      <p class="panel-title">Guias informativos desta seção</p>
+      <ul>{children.map((c) => <li><a href={c.path}>{c.h1}</a></li>)}</ul>
+    </nav>
+  )}
+</ArticleLayout>

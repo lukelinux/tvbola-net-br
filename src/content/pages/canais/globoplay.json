@@ -1,0 +1,73 @@
+{
+  "path": "/canais/globoplay/",
+  "lead": "O Globoplay é a plataforma de streaming do Grupo Globo, acessada pelo app ou pelo site oficial. Parte do conteúdo pede só cadastro e parte exige assinatura; a oferta de canais e eventos ao vivo varia conforme o plano. Para saber se um jogo está disponível, confira a página do evento no próprio app e a programação oficial.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma de streaming"
+    },
+    {
+      "label": "Grupo",
+      "value": "Grupo Globo"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App e site oficiais"
+    },
+    {
+      "label": "Exigência",
+      "value": "Cadastro; conteúdos ao vivo e catálogo completo dependem do plano"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Globoplay?",
+      "body": "Dentro do Globoplay, conteúdo ao vivo e catálogo sob demanda ficam em áreas separadas. Eventos esportivos costumam ter página própria, com horário e indicação de quais assinantes têm acesso. Se a partida também passa em canal linear do grupo, a disponibilidade no app segue a regra daquele canal.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite Globoplay, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Globoplay?",
+      "body": "O Globoplay agrega conteúdos de diferentes canais do grupo, então \"estar no Globoplay\" pode significar coisas distintas: sinal ao vivo de um canal, evento exclusivo ou apenas melhores momentos. Para saber qual é o caso, abra a página do evento no app. Para entender os campeonatos, comece pela página de [campeonatos de futebol](/campeonatos/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "A regra é: a assinatura define o que você vê ao vivo. Planos que incluem canais lineares dão acesso ao sinal desses canais, mas a lista muda com o tempo. A região também conta: o sinal da TV aberta exibido no app, quando oferecido, tende a corresponder à praça do usuário. Confirme na central de ajuda oficial."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Globoplay oficialmente no Brasil?",
+      "body": "Use apenas o app oficial, disponível nas lojas de aplicativos e em TVs conectadas compatíveis, ou o site [globoplay.globo.com](https://globoplay.globo.com/). Faça login com a sua conta Globo. Se você já assina um canal do grupo pela operadora, verifique se é possível vincular o acesso. Aplicativos de terceiros que prometem o mesmo conteúdo não são oficiais.\n\nPara comparar Globoplay com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Checklist para uma partida no Globoplay:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o seu plano inclui o evento | Página oficial do serviço e central de ajuda |\n| Dispositivo compatível | Lista de aparelhos na central de ajuda |\n| Território da conta | Termos de uso; acesso fora do país pode ser bloqueado |\n| Horário e página do evento | Aba de esportes ou agenda dentro do app |\n\nSe a partida não aparecer no app perto do horário, confira o comunicado do organizador: o jogo pode estar com outro detentor. Apps de IPTV pirata que prometem o catálogo de Globoplay são ilegais e inseguros. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Globoplay tem transmissão gratuita?",
+      "a": "Depende do conteúdo. O Globoplay tem áreas acessíveis com cadastro e áreas exclusivas para assinantes, e as transmissões ao vivo de futebol costumam estar ligadas a planos específicos. A própria página do evento no app indica se o seu acesso cobre a partida."
+    },
+    {
+      "q": "Como descobrir se Globoplay mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de Globoplay e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de Globoplay é igual em todas as regiões?",
+      "a": "Não necessariamente. Sinais regionais podem seguir a praça do usuário, e o serviço é voltado ao território brasileiro, com restrições para acesso de fora do país. Confira os termos de uso e a central de ajuda."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Globoplay",
+      "url": "https://globoplay.globo.com/",
+      "supports": "site oficial da plataforma, planos e central de ajuda"
+    }
+  ]
+}

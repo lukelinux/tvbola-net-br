@@ -1,0 +1,29 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import FixtureList from '../FixtureList.astro';
+import FixtureFilters from '../FixtureFilters.astro';
+import { upcoming, BUILD_TIME, brtDateKey, formatDateLong, formatDateTime } from '../../utils/fixtures';
+import { SITE } from '../../data/site';
+import { graph, organization, website, webPage, sportsEvent } from '../../utils/schema';
+import { teamLabel } from '../../utils/fixtures';
+import type { PageContent, RouteDef } from '../../types';
+
+/** /jogos-hoje/: agenda por dia em horário de Brasília, com filtros sem URLs indexáveis. */
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const games = upcoming().slice(0, 120);
+const today = brtDateKey(BUILD_TIME);
+const lastVerified = games.map((g) => g.verifiedAt).sort().at(-1) ?? null;
+const jsonLd = graph([
+  organization(), website(),
+  webPage(route, { dateModified: lastVerified ?? SITE.contentPreparedAt, itemList: games.map((f) => ({ name: `${teamLabel(f.home).name} x ${teamLabel(f.away).name}` })) }),
+  ...games.filter((g) => brtDateKey(g.kickoff) === today).map(sportsEvent),
+]);
+---
+<ArticleLayout route={route} content={content} jsonLd={jsonLd} dataVerifiedAt={lastVerified}>
+  <div slot="m0" class="panel" id="agenda">
+    <p class="panel-title">Agenda gerada em {formatDateTime(BUILD_TIME)} (Brasília) · referência: {formatDateLong(BUILD_TIME)}</p>
+    <FixtureList fixtures={games} emptyTitle="Nenhuma partida publicada para hoje" groupByDate />
+  </div>
+  <div slot="m2" class="panel"><FixtureFilters fixtures={games} /></div>
+</ArticleLayout>

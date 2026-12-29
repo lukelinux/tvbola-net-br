@@ -1,0 +1,73 @@
+{
+  "path": "/canais/sbt/",
+  "lead": "O SBT é uma rede de TV aberta do Grupo Silvio Santos: o sinal é recebido sem custo com antena, e o futebol na grade depende dos eventos que a emissora exibe em cada temporada e região. Para saber se um jogo passa no SBT, consulte a programação oficial no [site do SBT](https://www.sbt.com.br/) e o anúncio do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Rede de TV aberta"
+    },
+    {
+      "label": "Grupo",
+      "value": "Grupo Silvio Santos"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Antena, parabólica, operadoras de TV paga e canais digitais oficiais"
+    },
+    {
+      "label": "Alcance",
+      "value": "Nacional, com emissoras próprias e afiliadas"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de SBT?",
+      "body": "A programação é publicada no site oficial e pelas afiliadas. Em dias de jogo, a grade é ajustada para encaixar a partida, e afiliadas podem exibir eventos diferentes em sua região. Confira a grade do dia da emissora que cobre sua cidade.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "Quando existir um evento confirmado para SBT, ele aparece no painel acima com horário de Brasília, competição e o link da fonte usada. Painel vazio quer dizer só que a confirmação oficial ainda não saiu. Nesse caso, a programação publicada pelo próprio canal é a referência mais segura; abra-a perto do horário, porque remanejamentos de última hora são comuns."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de SBT?",
+      "body": "Torneios regionais e continentais podem ter acordos com emissoras abertas diferentes a cada ciclo. Para checar:\n\n- [Copa do Nordeste](/campeonatos/copa-do-nordeste/)\n- [Copa Sul-Americana](/campeonatos/sul-americana/)\n- [UEFA Champions League](/campeonatos/champions-league/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Não há plano para o sinal aberto. A questão é regional: uma afiliada pode exibir um torneio regional que não passa em outros estados. Plataformas digitais do SBT podem exigir cadastro e respeitar limites territoriais."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar SBT oficialmente no Brasil?",
+      "body": "Pela antena digital ou parabólica, nas operadoras de TV paga que incluem os canais abertos da região e nos canais digitais oficiais da emissora, cuja oferta ao vivo deve ser conferida no próprio serviço.\n\nPara comparar SBT com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de um jogo no SBT:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Sinal na sua cidade | Site da emissora ou da afiliada local e sintonia da antena |\n| Jogo exibido na sua praça | Programação regional publicada para o dia |\n| Versão digital | App ou site oficial, que pode pedir login e ter limite territorial |\n| Mudança de horário | Grade atualizada perto do início da partida |\n\nEm caso de divergência entre fontes, vale a mais recente publicada pelo organizador ou pela emissora. Sinais não oficiais e IPTV pirata são ilegais e inseguros: o caminho legal é sempre o sinal da própria emissora, por antena, operadora ou canal digital oficial. Os critérios usados para confirmar canal e horário estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "SBT tem transmissão gratuita?",
+      "a": "Sim, o sinal aberto do SBT é gratuito pela antena ou parabólica. Se uma partida será exibida na sua região depende dos direitos e da grade da afiliada local. Plataformas digitais podem pedir cadastro."
+    },
+    {
+      "q": "Como descobrir se SBT mostra um jogo específico?",
+      "a": "Comece pela fonte primária: o organizador ou o detentor dos direitos costuma divulgar quem exibe cada rodada. Depois confira se o jogo consta na grade oficial de SBT para o dia e o horário certos. Na [agenda de jogos de hoje](/jogos-hoje/), o canal de cada partida aparece assim que é confirmado."
+    },
+    {
+      "q": "O acesso de SBT é igual em todas as regiões?",
+      "a": "Não. Emissoras afiliadas podem ter programação esportiva própria, e torneios regionais tendem a ser exibidos só nos estados envolvidos. Consulte a grade da emissora da sua cidade."
+    }
+  ],
+  "sources": [
+    {
+      "label": "SBT",
+      "url": "https://www.sbt.com.br/",
+      "supports": "site oficial da emissora e programação"
+    }
+  ]
+}

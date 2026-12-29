@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/paranaense/",
+  "lead": "A agenda do Campeonato Paranaense no TVBola mostra os jogos confirmados pela Federação Paranaense de Futebol, sempre em horário de Brasília. Se ainda não houver comprovação de quem exibe a partida, a indicação é “transmissão ainda não confirmada”. O Athletiba, entre Athletico e Coritiba, costuma ser o jogo mais esperado da edição.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Paranaense de Futebol (FPF-PR)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Paraná)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Athletiba (Athletico x Coritiba)"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da federação"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Paranaense?",
+      "body": "A lista acima mostra os jogos do Paranaense confirmados pela federação. A competição costuma ocupar o primeiro trimestre e passar por Curitiba e por cidades do interior. Cada item indica fase, mandante, visitante, cidade e horário de Brasília. Para tudo o que acontece no dia, inclusive em outros estaduais, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A federação paranaense publica a tabela da primeira fase e confirma horários por rodada. O Athletiba envolve definição de estádio (Arena da Baixada ou Couto Pereira, conforme o mando) e planejamento de segurança. Partidas no interior podem mudar de horário por iluminação ou clima. Conferimos cada data na fonte oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Paranaense no Brasil?",
+      "body": "O painel acima só mostra canal com comprovação. No Paranaense, o modelo de exibição já mudou várias vezes, com edições em que os próprios clubes exibiram jogos pela internet. Para entender esse tipo de acesso, veja [YouTube oficial](/canais/youtube-oficial/); o guia de [canais de futebol](/canais/) explica as outras opções.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se o jogo terá exibição aberta no Paraná, se o canal oficial na internet é do clube mandante e se há bloqueio regional. Em clássicos, a exibição pode depender de acordo entre os clubes. Sinais piratas são ilegais e expõem o aparelho a riscos; alternativas oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Paranaense?",
+      "body": "O Campeonato Paranaense é organizado pela Federação Paranaense de Futebol. Nas edições recentes, a divisão principal teve uma primeira fase de classificação seguida de mata-mata (quartas de final, semifinais e final, conforme o ano), com rebaixamento para a divisão de acesso.\n\nO Athletiba, entre Athletico e Coritiba, é o clássico mais tradicional do estado. Clubes do interior também têm peso na competição e disputam vagas em torneios nacionais. Número de clubes, fases e datas são definidos a cada edição. Confira no regulamento oficial da federação.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Paranaense de Futebol |\n| Clássico | Athletiba (Athletico x Coritiba) |\n| Formato de referência | Primeira fase + mata-mata (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da federação |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Paranaense",
+      "body": "O painel acima mostra a classificação da primeira fase e o chaveamento do mata-mata. Na tabela do Paranaense, observe a linha de classificação para o mata-mata e a zona de rebaixamento, e confira se o regulamento distribui vagas nacionais por posição. Para um clube específico, use a lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Paranaense?",
+      "a": "Não há canal confirmado. O Paranaense teve, em diferentes edições, modelos distintos de exibição, inclusive transmissões feitas pelos próprios clubes. Por isso, confira o anúncio do mandante, da federação e da emissora antes do jogo; quando houver prova, o canal aparece no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Paranaense?",
+      "a": "A tabela e o regulamento estão no site oficial da Federação Paranaense de Futebol. Verifique a linha de classificação para o mata-mata e as vagas nacionais que o regulamento eventualmente distribui. Para comparar com outros estaduais, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Paranaense está em Brasília?",
+      "a": "Sim. O TVBola exibe os horários em Brasília, mesmo fuso do Paraná, por isso o horário exibido coincide com o do estádio. Mudanças de data e horário podem ocorrer; confira a tabela oficial da federação perto do jogo."
+    }
+  ],
+  "sources": []
+}

@@ -1,0 +1,28 @@
+{
+  "name": "tvbola-net-br",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "TVBola — guia editorial independente de futebol, agenda e transmissões oficiais (pt-BR).",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "qa": "node scripts/qa-dist.mjs",
+    "import:sheet": "node scripts/import-sheet.mjs",
+    "sync:jogos": "node scripts/sync-papodebola.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.4",
+    "marked": "18.4.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "6.0.3"
+  }
+}

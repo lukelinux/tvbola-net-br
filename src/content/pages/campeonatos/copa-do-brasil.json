@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/copa-do-brasil/",
+  "lead": "A agenda da Copa do Brasil no TVBola mostra os confrontos que a CBF já confirmou, com data e horário de Brasília. Sem canal comprovado para a partida, ela aparece como “transmissão ainda não confirmada”. Como o torneio é mata-mata, os jogos das fases seguintes só são definidos após sorteios e resultados, e cada etapa ganha datas próprias na edição vigente.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional, com clubes de todos os estados"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, copa eliminatória"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa do Brasil?",
+      "body": "Na copa nacional, a agenda acima anda aos saltos: os jogos de uma fase aparecem depois do sorteio ou do cruzamento previsto no regulamento, e a fase seguinte só entra quando os classificados são conhecidos. Cada item mostra fase, jogo de ida ou de volta, mandante, estádio e horário de Brasília. Para ver os outros jogos do dia, acesse [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CBF realiza sorteios ao longo do ano e publica, depois de cada um, as datas-base e o detalhamento com horários. Nas primeiras fases, com clubes de todas as divisões, as partidas costumam ser em meio de semana. A ordem de mando também pode ser sorteada. Só marcamos como confirmado o que sai no detalhamento; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa do Brasil no Brasil?",
+      "body": "O painel acima mostra canal apenas com comprovação. No torneio, o meio de exibição pode variar por fase: jogos iniciais têm cobertura diferente da reta final, e um mesmo confronto pode ter ida e volta em serviços distintos. Para comparar tipos de acesso, veja [TV Globo](/canais/globo/), [SporTV](/canais/sportv/), [Premiere](/canais/premiere/) e [Prime Video](/canais/prime-video/), que não comprovam direitos desta edição.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Antes de cada fase, confirme qual partida estará na TV aberta da sua região, qual exige assinatura e qual está em streaming. Em jogos de clubes menores contra grandes, a exibição aberta pode valer só para algumas praças. Fora do Brasil, o acesso por aplicativos costuma ser bloqueado. Fuja de IPTV pirata, que é ilegal; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa do Brasil?",
+      "body": "A Copa do Brasil é o torneio nacional de mata-mata da CBF, que reúne clubes de todas as unidades da federação e de diferentes divisões. Nas edições recentes, as primeiras fases foram em jogo único (com vantagem do empate para o visitante de melhor ranking em parte delas) e as fases seguintes em ida e volta. Clubes envolvidos na Libertadores costumam entrar em etapas mais adiantadas.\n\nO campeão costuma receber vaga na Libertadores, além de premiação definida pela CBF. Detalhes como entrada de clubes por fase, critério de desempate (pênaltis, por exemplo) e formato da final mudam de edição para edição; confira sempre o regulamento vigente.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Profissional masculino, copa nacional |\n| Formato de referência | Mata-mata: jogo único nas fases iniciais e ida e volta depois (edições recentes) |\n| Definição dos confrontos | Sorteio e chaveamento previstos em regulamento |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa do Brasil",
+      "body": "A Copa do Brasil não tem tabela de pontos: em vez de classificação, o que vale é o chaveamento. O painel acima mostra a fase atual, os confrontos e quem avançou, com a data da atualização. Para conferir sorteios e confrontos, a fonte primária é a CBF, que publica o chaveamento oficial e o detalhamento de cada fase.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa do Brasil?",
+      "a": "O TVBola não confirmou canal para a edição atual. Os direitos da copa costumam ser distribuídos por fase e por meio (TV aberta, fechada, pay-per-view e streaming), então a resposta pode mudar entre a ida e a volta. Verifique o anúncio oficial antes de cada fase; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa do Brasil?",
+      "a": "Não existe tabela de pontos: consulte o chaveamento e os resultados de cada fase no [site oficial da CBF](https://www.cbf.com.br/). O regulamento indica critérios de desempate, como disputa por pênaltis. Para entender em que outras competições os clubes estão, veja o guia de [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa do Brasil está em Brasília?",
+      "a": "Sim. Os horários no TVBola estão sempre em Brasília. Como a Copa do Brasil leva jogos a cidades de todas as regiões, inclusive com fuso diferente, o horário local pode ser uma ou duas horas a menos. Confirme no detalhamento oficial da CBF, que pode alterar dia e horário."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

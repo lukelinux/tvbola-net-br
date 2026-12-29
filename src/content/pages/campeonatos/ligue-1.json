@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/ligue-1/",
+  "lead": "O TVBola mostra os próximos jogos da Ligue 1 depois que a liga francesa confirma data e horário, convertidos para o horário de Brasília. Sem comprovação de quem exibe a partida no Brasil, a indicação é “transmissão ainda não confirmada”. A primeira divisão francesa passou a ter 18 clubes, e a tabela da temporada fica no site da liga.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "LFP (Ligue de Football Professionnel)"
+    },
+    {
+      "label": "País",
+      "value": "França"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Formato de referência",
+      "value": "18 clubes, 34 rodadas (desde 2023/24)"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no site oficial da Ligue 1"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Ligue 1?",
+      "body": "A rodada francesa costuma ir de sexta a domingo, com o jogo principal no domingo à noite na França, que cai no fim da tarde em Brasília. A agenda acima traz rodada, mandante, visitante, estádio e horário convertido. Com 18 clubes, cada rodada tem nove jogos. Os outros jogos do dia estão em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A LFP divulga o calendário da temporada e fixa os horários em lotes de rodadas, levando em conta jogos europeus dos clubes franceses. Partidas de alto risco, como Le Classique, podem ter restrições de torcida visitante definidas pelas autoridades. Só marcamos o jogo depois do anúncio oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Ligue 1 no Brasil?",
+      "body": "Sem comprovação, o painel acima não lista canal. A liga francesa passou por mudanças de modelo de direitos nos últimos anos, e no Brasil a exibição costuma estar em plataformas digitais, às vezes gratuitas, com seleção de jogos por rodada. Para entender esse tipo de acesso, veja [CazéTV](/canais/cazetv/); o guia de [canais de futebol](/canais/) compara as alternativas.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que verificar: quantos jogos por rodada a plataforma exibe, se a transmissão é aberta ou requer cadastro e se há bloqueio regional. Partidas fora da seleção podem não ter exibição no Brasil. Não use VPN para driblar restrições nem IPTV pirata; caminhos oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Ligue 1?",
+      "body": "A Ligue 1 é a primeira divisão do futebol francês, organizada pela LFP (Ligue de Football Professionnel). Desde a temporada 2023/24, tem 18 clubes em pontos corridos, turno e returno, num total de 34 rodadas. Os últimos colocados caem para a Ligue 2, e o regulamento das temporadas recentes previu também um playoff de permanência para o 16º colocado.\n\nA temporada segue o calendário europeu. Le Classique, entre Paris Saint-Germain e Olympique de Marseille, é o confronto mais famoso do país. As vagas francesas em torneios da UEFA dependem da posição final e de regras da UEFA para cada temporada.\n\n| Item | O que saber |\n|---|---|\n| Organizador | LFP |\n| Formato | 18 clubes, pontos corridos, 34 rodadas (desde 2023/24) |\n| Rebaixamento | Últimos colocados + playoff do 16º (temporadas recentes) |\n| Clássico | Le Classique (PSG x Marseille) |\n| Temporada vigente | Confirmar no site oficial da Ligue 1 |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Ligue 1",
+      "body": "O painel acima mostra a classificação única da Ligue 1, com pontos, saldo e data de atualização. Ao ler a tabela, observe as vagas europeias no topo, a 16ª posição, ligada ao playoff de permanência, e as últimas, de rebaixamento direto. Confira o número exato no regulamento da temporada.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Ligue 1?",
+      "a": "O TVBola não confirmou canal. A Ligue 1 negocia os direitos internacionais por território, e no Brasil a cobertura recente tendeu a plataformas digitais, com parte dos jogos exibida. Verifique o anúncio oficial e a programação da plataforma; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Ligue 1?",
+      "a": "A classificação está no [site oficial da Ligue 1](https://ligue1.com/). Observe a 16ª posição, ligada ao playoff de permanência nas temporadas recentes, e as últimas, de queda direta. Para seguir clubes franceses, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Ligue 1 está em Brasília?",
+      "a": "Sim. O TVBola converte para Brasília. A França usa a hora da Europa Central, com diferença de quatro horas no inverno europeu e cinco no verão europeu. O jogo de domingo às 20h45 em Paris começa às 16h45 ou às 15h45 em Brasília, dependendo da época."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Ligue 1",
+      "url": "https://ligue1.com/",
+      "supports": "calendário e tabela da Ligue 1"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

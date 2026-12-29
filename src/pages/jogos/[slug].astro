@@ -1,0 +1,175 @@
+---
+/**
+ * Página própria de cada partida da agenda: quando é, onde assistir, como chegam e escalações.
+ * Gerada a partir de src/data/fixtures.json. Indexável em produção pela aprovação "/jogos/*" (src/data/approvals.json).
+ */
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import { fixtures, matchPath, teamLabel, competitionLabel, channelLabel, formatDateLong, formatTime, STATUS_LABEL } from '../../utils/fixtures';
+import { teamRoute, slugOf, breadcrumbTrail, getRoute } from '../../utils/routes';
+import { crestFor } from '../../utils/crests';
+import { competitionLogo } from '../../utils/logos';
+import EditorialFigure from '../../components/EditorialFigure.astro';
+import { pageImage } from '../../utils/editorial';
+import { initials } from '../../utils/text';
+import { graph, organization, website, breadcrumbList, sportsEvent } from '../../utils/schema';
+import type { Fixture, RouteDef } from '../../types';
+
+export function getStaticPaths() {
+  return fixtures.map((f) => ({ params: { slug: f.slug }, props: { f } }));
+}
+interface Props { f: Fixture }
+const { f } = Astro.props;
+
+const side = (ref: string, logo?: string) => {
+  const label = teamLabel(ref);
+  const r = teamRoute(ref);
+  const crest = (r ? crestFor(slugOf(r.path)) : null) ?? (logo ? { src: logo, alt: `Escudo do ${label.name}` } : null);
+  return { ...label, crest, initials: initials(label.name) };
+};
+const home = side(f.home, f.homeLogo);
+const away = side(f.away, f.awayLogo);
+const comp = competitionLabel(f.competition);
+const compLogo = competitionLogo(f.competition);
+const vs = `${home.name} x ${away.name}`;
+const dateLong = formatDateLong(f.kickoff);
+const time = formatTime(f.kickoff);
+const confirmedTv = f.broadcasts.filter((b) => b.confirmed);
+const tv = (confirmedTv.length ? confirmedTv : f.broadcasts).map((b) => ({ ...channelLabel(b.channel, b.name), type: b.type }));
+const roundTxt = f.round ? `pela ${f.round} da ${comp.name}` : `pela ${comp.name}`;
+const POS: Record<string, string> = { GOL: 'Goleiro', DEF: 'Defensor', MEI: 'Meio-campista', ATA: 'Atacante' };
+const formFor = (name: string) => f.form?.find((x) => x.team === name) ?? null;
+const forms = f.form ? [home, away].map((t, i) => ({ t, s: formFor(t.name) ?? f.form![i] })) : [];
+
+const agenda = getRoute('/jogos-hoje/');
+const route = {
+  ...agenda,
+  path: matchPath(f),
+  canonical: matchPath(f),
+  parent: agenda.path,
+  depth: agenda.depth + 1,
+  indexPolicy: 'after-qa' as const,
+  title: `${vs}: onde assistir, horário e escalações | TVBola`,
+  description: `${vs} ${roundTxt}: ${dateLong.replace(/^\w/, (c) => c.toUpperCase())}, às ${time} (Brasília). Veja canais, escalação ${f.lineupStatus === 'confirmada' ? 'confirmada' : 'provável'} e campanha dos times.`,
+  h1: `${vs}: onde assistir, horário e escalações`,
+  breadcrumbs: [...agenda.breadcrumbs, vs],
+  cta: null,
+  faqs: [],
+  outline: [],
+} as RouteDef;
+
+const art = pageImage(matchPath(f), `/campeonatos/${f.competition}/`);
+const jsonLd = graph([organization(), website(), breadcrumbList(route), sportsEvent(f)]);
+const related = [
+  home.href && { href: home.href, label: `Tudo sobre o ${home.name}` },
+  away.href && { href: away.href, label: `Tudo sobre o ${away.name}` },
+  comp.href && { href: comp.href, label: `${comp.name}: agenda e onde assistir` },
+  { href: '/jogos-hoje/', label: 'Jogos de hoje' },
+  { href: '/onde-assistir/', label: 'Como assistir futebol legalmente' },
+].filter(Boolean) as { href: string; label: string }[];
+---
+<BaseLayout route={route} jsonLd={jsonLd} image={art}>
+  <div class="wrap match-page">
+    <Breadcrumbs items={breadcrumbTrail(route)} />
+
+    <section class="match-hero" aria-labelledby="titulo">
+      <p class="mc-comp">
+        {compLogo && <img src={compLogo.src} width="28" height="28" alt="" class="match-comp-logo" />}
+        {comp.href ? <a href={comp.href}>{comp.name}</a> : comp.name}{f.round && ` · ${f.round}`}
+      </p>
+      <h1 id="titulo">{route.h1}</h1>
+      <div class="tvb-match-intro">
+      <div class="mc-match match-board">
+        {[home, away].map((t, k) => (
+          <>
+            {k === 1 && (
+              <div class="mc-center">
+                <span class="mc-day">{dateLong.split(',')[0]}</span>
+                <time class="mc-time" datetime={f.kickoff}>{time}</time>
+                <span class={`status status-${f.status}`}>{STATUS_LABEL[f.status]}</span>
+              </div>
+            )}
+            <div class="mc-team">
+              {t.crest
+                ? <img src={t.crest.src} width="96" height="96" alt={t.crest.alt} fetchpriority="high" />
+                : <span class="mc-badge" aria-hidden="true">{t.initials}</span>}
+              {t.href ? <a href={t.href} class="mc-name">{t.name}</a> : <span class="mc-name">{t.name}</span>}
+            </div>
+          </>
+        ))}
+      </div>
+      {art && <EditorialFigure image={art} variant="match" priority="eager" sizes="(min-width: 850px) 380px, 100vw" caption="Ilustração editorial. Não é fotografia da partida." />}
+      </div>
+    </section>
+
+    <div class="prose">
+      <h2 id="quando-e-onde-assistir">Quando é e onde assistir {vs}</h2>
+      <p>
+        {home.name} e {away.name} se enfrentam {dateLong}, às {time} no horário de Brasília{f.venue && `, no ${f.venue}`}, {roundTxt}.
+        {f.statusNote && ` ${f.statusNote}.`}
+      </p>
+      {tv.length > 0 ? (
+        <>
+          <p>{confirmedTv.length ? 'Transmissão confirmada:' : `Emissoras com direitos da ${comp.name} no Brasil:`}</p>
+          <ul class="match-tv">
+            {tv.map((c) => <li>{c.href ? <a href={c.href}>{c.name}</a> : c.name}{c.type && <span> · {c.type}</span>}</li>)}
+          </ul>
+          {!confirmedTv.length && <p>Cada emissora escolhe as partidas que vai exibir, e a transmissão deste jogo costuma ser definida na semana da rodada. Confira a grade oficial do canal perto do horário.</p>}
+        </>
+      ) : <p>Os canais desta partida ainda não foram divulgados. Confira a grade oficial das emissoras perto da data.</p>}
+
+      {forms.length === 2 && (
+        <>
+          <h2 id="como-chegam">Como chegam para o jogo</h2>
+          <div class="table-wrap">
+            <table class="match-form">
+              <caption class="visually-hidden">Campanha de cada time na {comp.name} antes da partida</caption>
+              <thead><tr><th scope="col">Time</th><th scope="col">Posição</th><th scope="col">Pontos</th><th scope="col">Jogos</th><th scope="col">V</th><th scope="col">E</th><th scope="col">D</th></tr></thead>
+              <tbody>
+                {forms.map(({ t, s }) => <tr><th scope="row">{t.name}</th><td>{s.position}º</td><td>{s.points}</td><td>{s.played}</td><td>{s.won}</td><td>{s.drawn}</td><td>{s.lost}</td></tr>)}
+              </tbody>
+            </table>
+          </div>
+          <p>{(() => {
+            const [a, b] = forms;
+            const diff = Math.abs(a.s.points - b.s.points);
+            const lead = a.s.points >= b.s.points ? a : b;
+            return diff === 0
+              ? `Os dois times chegam empatados em pontos na ${comp.name}.`
+              : `O ${lead.t.name} chega ${diff} ponto${diff > 1 ? 's' : ''} à frente na tabela da ${comp.name}.`;
+          })()}{comp.href && <> Veja a <a href={comp.href}>página da {comp.name}</a> para a classificação completa.</>}</p>
+        </>
+      )}
+
+      {f.lineups && (
+        <>
+          <h2 id="escalacoes">{f.lineupStatus === 'confirmada' ? 'Escalações confirmadas' : 'Escalações prováveis'}</h2>
+          {f.lineupStatus !== 'confirmada' && <p>Provável, sujeita a mudança até o início da partida.</p>}
+          <div class="lineups">
+            {f.lineups.map((l, i) => (
+              <div class="card lineup">
+                <h3>{[home, away][i]?.name ?? l.team} <span class="formation">{l.formation}</span></h3>
+                <ol>
+                  {l.players.map((p) => <li><span class="num">{p.number}</span> {p.name} <abbr title={POS[p.position]}>{p.position}</abbr></li>)}
+                </ol>
+              </div>
+            ))}
+          </div>
+        </>
+      )}
+
+      <h2 id="ficha">Ficha da partida</h2>
+      <dl class="match-facts">
+        <dt>Competição</dt><dd>{comp.href ? <a href={comp.href}>{comp.name}</a> : comp.name}</dd>
+        {f.round && <><dt>Rodada</dt><dd>{f.round}</dd></>}
+        <dt>Data</dt><dd>{dateLong}</dd>
+        <dt>Horário</dt><dd>{time} (Brasília)</dd>
+        {f.venue && <><dt>Estádio</dt><dd>{f.venue}</dd></>}
+        <dt>Situação</dt><dd>{STATUS_LABEL[f.status]}</dd>
+      </dl>
+
+      <h2 id="veja-tambem">Veja também</h2>
+      <ul>{related.map((r) => <li><a href={r.href}>{r.label}</a></li>)}</ul>
+    </div>
+  </div>
+</BaseLayout>

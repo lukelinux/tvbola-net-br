@@ -1,0 +1,73 @@
+{
+  "path": "/canais/prime-video/",
+  "lead": "O Prime Video é o serviço de streaming da Amazon. O acesso exige conta e assinatura, e eventos esportivos ao vivo aparecem em páginas próprias dentro do app quando a plataforma tem os direitos. Para saber se um jogo está no Prime Video, confira a página do evento no app oficial e o comunicado do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma de streaming"
+    },
+    {
+      "label": "Grupo",
+      "value": "Amazon"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App e site oficiais; também pode estar em parceiros autorizados"
+    },
+    {
+      "label": "Exigência",
+      "value": "Conta e assinatura; eventos podem ter regras próprias"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Prime Video?",
+      "body": "No app, eventos ao vivo ficam em destaque e na área de esportes, com data e horário de início. Diferentemente da TV linear, a \"grade\" é a lista de eventos programados, que pode ser publicada perto da data. Ative lembretes no próprio app e confira o horário no dia, porque partidas podem ser remanejadas.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite Prime Video, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Prime Video?",
+      "body": "Plataformas de streaming costumam adquirir pacotes de jogos específicos, e não um campeonato inteiro, e esses pacotes mudam de uma edição para outra. Para checar torneios relacionados:\n\n- [Brasileirão Série A](/campeonatos/brasileirao-serie-a/)\n- [Copa do Brasil](/campeonatos/copa-do-brasil/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O acesso ao Prime Video depende de assinatura, e as formas de contratação mudam ao longo do tempo (direto na Amazon ou por parceiros autorizados). Alguns conteúdos podem ser oferecidos como canais adicionais pagos à parte. Confira na página oficial o que o seu acesso cobre."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Prime Video oficialmente no Brasil?",
+      "body": "Use o app oficial em celular, tablet, smart TV ou dispositivo de streaming compatível, ou o site [primevideo.com](https://www.primevideo.com/). Faça login com a conta Amazon. Se o acesso veio por parceiro (operadora, banco ou loja), siga as instruções de ativação dele.\n\nPara comparar Prime Video com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Checklist para um jogo no Prime Video:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o seu plano inclui o evento | Página oficial do serviço e central de ajuda |\n| Dispositivo compatível | Lista de aparelhos na central de ajuda |\n| Território da conta | Termos de uso; acesso fora do país pode ser bloqueado |\n| Horário e página do evento | Aba de esportes ou agenda dentro do app |\n\nSe a partida não aparecer no app perto do horário, confira o comunicado do organizador: o jogo pode estar com outro detentor. Apps de IPTV pirata que prometem o catálogo de Prime Video são ilegais e inseguros. Os critérios usados para confirmar canal e horário estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Prime Video tem transmissão gratuita?",
+      "a": "Não. O Prime Video é um serviço por assinatura, e as partidas ao vivo, quando há, ficam disponíveis para quem tem acesso ativo. A plataforma pode divulgar trechos em canais oficiais, mas a transmissão integral segue as regras da assinatura."
+    },
+    {
+      "q": "Como descobrir se Prime Video mostra um jogo específico?",
+      "a": "Comece pela fonte primária: o organizador ou o detentor dos direitos costuma divulgar quem exibe cada rodada. Depois confira se o jogo consta na grade oficial de Prime Video para o dia e o horário certos. Na [agenda de jogos de hoje](/jogos-hoje/), o canal de cada partida aparece assim que é confirmado."
+    },
+    {
+      "q": "O acesso de Prime Video é igual em todas as regiões?",
+      "a": "O catálogo e os eventos ao vivo são definidos por país. Uma partida disponível no Brasil pode não estar em outro território, e vice-versa. Dentro do Brasil, a regra costuma ser a mesma, mas confirme na página do evento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Prime Video",
+      "url": "https://www.primevideo.com/",
+      "supports": "site oficial do serviço e central de ajuda"
+    }
+  ]
+}

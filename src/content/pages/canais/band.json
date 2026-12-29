@@ -1,0 +1,73 @@
+{
+  "path": "/canais/band/",
+  "lead": "A Band é a rede de TV aberta do Grupo Bandeirantes: o sinal é gratuito pela antena, mas os jogos exibidos dependem dos direitos de cada temporada e da programação regional. Para confirmar uma partida, consulte a grade oficial da Band para sua cidade e o anúncio do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Rede de TV aberta"
+    },
+    {
+      "label": "Grupo",
+      "value": "Grupo Bandeirantes"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Antena, parabólica, operadoras de TV paga e canais digitais oficiais"
+    },
+    {
+      "label": "Alcance",
+      "value": "Nacional, com emissoras próprias e afiliadas"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de Band?",
+      "body": "A programação é publicada no [portal da Band](https://www.band.com.br/) e varia entre as emissoras da rede. O Grupo Bandeirantes também mantém canal esportivo na TV paga (BandSports), com grade própria; não confunda os dois ao procurar um jogo.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "A programação de Band muda com frequência: horários são ajustados, partidas entram e saem e eventos podem migrar entre canais do mesmo grupo. Por isso o painel no topo só lista jogos com confirmação oficial e indica a fonte de cada um. Se ele estiver vazio, consulte a grade da emissora e o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de Band?",
+      "body": "Estaduais e torneios regionais costumam ter acordos por ciclo e por praça. Para checar organizador e transmissão, veja a página do [Campeonato Carioca](/campeonatos/carioca/) e a lista de [campeonatos de futebol](/campeonatos/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O sinal aberto não exige plano. A variação é regional: um jogo pode ir ao ar só no estado interessado. O canal esportivo do grupo na TV paga depende de pacote de operadora."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar Band oficialmente no Brasil?",
+      "body": "Antena digital ou parabólica, operadoras de TV por assinatura (que incluem os canais abertos) e canais digitais oficiais do grupo, cuja oferta ao vivo deve ser conferida no serviço.\n\nPara comparar Band com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes da partida, confira:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Sinal na sua cidade | Site da emissora ou da afiliada local e sintonia da antena |\n| Jogo exibido na sua praça | Programação regional publicada para o dia |\n| Versão digital | App ou site oficial, que pode pedir login e ter limite territorial |\n| Mudança de horário | Grade atualizada perto do início da partida |\n\nEm caso de divergência entre fontes, vale a mais recente publicada pelo organizador ou pela emissora. Sinais não oficiais e IPTV pirata são ilegais e inseguros: o caminho legal é sempre o sinal da própria emissora, por antena, operadora ou canal digital oficial. Para saber quais fontes contam como oficiais, veja [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Band tem transmissão gratuita?",
+      "a": "Sim, o sinal aberto da Band é gratuito pela antena. Mas um jogo específico só passa na sua região se estiver na grade da emissora local. Conteúdo do canal esportivo do grupo na TV paga exige assinatura."
+    },
+    {
+      "q": "Como descobrir se Band mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de Band e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de Band é igual em todas as regiões?",
+      "a": "Não. As emissoras da rede podem exibir jogos diferentes, sobretudo em competições estaduais. Consulte a grade da emissora que cobre sua cidade no dia."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Band",
+      "url": "https://www.band.com.br/",
+      "supports": "portal oficial da emissora e programação"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+---
+import type { Fixture } from '../types';
+import FixtureCard from './FixtureCard.astro';
+import EmptyState from './EmptyState.astro';
+import { brtDateKey, formatDateLong } from '../utils/fixtures';
+
+interface Props {
+  fixtures: Fixture[];
+  emptyTitle: string;
+  /** agrupa por dia (horário de Brasília) */
+  groupByDate?: boolean;
+  limit?: number;
+  headingLevel?: 'h3' | 'p';
+}
+const { fixtures, emptyTitle, groupByDate = false, limit, headingLevel = 'p' } = Astro.props;
+const list = limit ? fixtures.slice(0, limit) : fixtures;
+const groups = new Map<string, Fixture[]>();
+for (const f of list) {
+  const k = groupByDate ? brtDateKey(f.kickoff) : 'all';
+  groups.set(k, [...(groups.get(k) ?? []), f]);
+}
+const Heading = headingLevel;
+---
+{list.length === 0 ? (
+  <EmptyState title={emptyTitle}><slot name="empty">
+    Enquanto a agenda não é atualizada, consulte o calendário do organizador e a grade oficial da emissora.
+  </slot></EmptyState>
+) : (
+  [...groups.entries()].map(([k, fs]) => (
+    <div class="fixture-group">
+      {groupByDate && <Heading class="panel-title">{formatDateLong(`${k}T12:00:00-03:00`)}</Heading>}
+      <ul class="fixture-list">{fs.map((f) => <FixtureCard fixture={f} showDate={!groupByDate} />)}</ul>
+    </div>
+  ))
+)}

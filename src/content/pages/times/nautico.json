@@ -1,0 +1,83 @@
+{
+  "path": "/times/nautico/",
+  "lead": "Quando o Náutico tiver partida confirmada por fonte oficial, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Para o calendário completo, consulte os canais oficiais do Timbu, a Federação Pernambucana de Futebol e a CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Clube Náutico Capibaribe"
+    },
+    {
+      "label": "Cidade",
+      "value": "Recife (PE)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1901"
+    },
+    {
+      "label": "Apelido",
+      "value": "Timbu"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Pernambucana de Futebol"
+    },
+    {
+      "label": "Clássicos",
+      "value": "Clássico dos Clássicos (Sport) e Clássico das Emoções (Santa Cruz)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Náutico?",
+      "body": "A ficha do topo é a resposta direta: ela mostra o jogo publicado na tabela oficial.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com o jogo confirmado, a ficha traz:\n\n- data e horário de Brasília, o mesmo do Recife;\n- adversário e rodada da tabela oficial;\n- competição, como o Pernambucano, o Brasileiro ou a Copa do Brasil;\n- mando, indicando se o Timbu joga em casa ou fora.\n\nSe a ficha estiver vazia, o clube pode estar entre competições ou com a tabela ainda não detalhada. A página de [jogos de hoje](/jogos-hoje/) mostra os demais jogos da data."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Náutico ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista o canal quando há confirmação oficial daquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O Náutico já transitou entre diferentes séries nacionais, e isso muda o tipo de transmissão. Nas divisões inferiores, a exibição tende a ser regional e fragmentada, com jogos em streaming, em emissoras locais, em canal pago ou sem transmissão.\n\n| O que verificar | Onde |\n|---|---|\n| Se haverá transmissão | anúncio do clube ou do detentor dos direitos |\n| Canal ou plataforma | grade oficial da emissora |\n| Forma de acesso | página oficial da plataforma |\n\nMais orientações no guia de [onde assistir futebol](/onde-assistir/). IPTV pirata é ilegal e arriscado."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Náutico",
+      "body": "O calendário costuma começar pelo [Campeonato Pernambucano](/campeonatos/pernambucano/), organizado pela Federação Pernambucana de Futebol. No Brasileiro, a série depende da edição anterior: confira a edição vigente na tabela da CBF e nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quando o clube estiver nelas.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) e torneios regionais do Nordeste dependem dos critérios de vaga de cada ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Náutico",
+      "body": "O Náutico disputa dois clássicos tradicionais no Recife: o Clássico dos Clássicos, contra o [Sport Recife](/times/sport/), e o Clássico das Emoções, contra o [Santa Cruz](/times/santa-cruz/). No estadual, os três costumam se enfrentar; em competições nacionais, só quando estão na mesma série.\n\nO nome Capibaribe e o apelido alvirrubro lembram a origem do clube, ligada ao remo no rio Capibaribe, e as cores vermelho e branco. O Náutico costuma mandar jogos no Estádio dos Aflitos; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Náutico hoje?",
+      "a": "Consulte a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela foi confirmada por fonte oficial. Se não houver, confira os canais oficiais do clube ou a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Náutico?",
+      "a": "O canal aparece no painel de transmissões confirmadas depois do anúncio oficial do clube ou do detentor dos direitos. Os direitos mudam por competição, série e fase, então confira a cada jogo."
+    },
+    {
+      "q": "Como acompanhar Náutico quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Náutico, que costumam publicar escalação e atualizações, confirme data e local na tabela da Federação Pernambucana ou da CBF e procure narração em rádios do Recife com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

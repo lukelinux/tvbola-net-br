@@ -1,0 +1,83 @@
+{
+  "path": "/times/juventude/",
+  "lead": "O próximo jogo do Juventude aparece na ficha abaixo assim que houver partida confirmada por fonte oficial, com data, horário de Brasília, adversário e competição. Para conferir antes, use o calendário publicado pelo clube de Caxias do Sul, pela CBF e pela Federação Gaúcha de Futebol (FGF).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Esporte Clube Juventude"
+    },
+    {
+      "label": "Cidade",
+      "value": "Caxias do Sul (RS)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1913"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Papo, Alviverde, Ju"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Gaúcha de Futebol (FGF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Ca-Ju, contra o Caxias"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Juventude?",
+      "body": "A ficha no topo desta página mostra a próxima partida do Papo assim que o organizador publica a rodada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a ficha estiver preenchida, ela traz a data, o horário de Brasília, o adversário, a competição, o mando (se o Papo joga em casa ou fora) e a fonte usada. Caxias do Sul segue o horário de Brasília, então não há conversão de fuso para quem acompanha da Serra gaúcha.\n\nAntes de se programar, compare com a tabela do organizador: uma partida pode mudar de dia por decisão da federação ou da CBF. Para ver as outras partidas da data, use a página de [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Juventude ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, lista o canal quando há confirmação oficial para aquela partida específica. Quem exibiu a rodada anterior não define quem exibe a próxima.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de exibição são negociados por competição e, às vezes, por fase. Um jogo do Gauchão pode ter arranjo diferente de uma partida do Brasileiro ou da Copa do Brasil, com divisão entre TV aberta, canal pago e streaming. Para confirmar:\n\n- veja o anúncio do Juventude nos canais oficiais do clube;\n- consulte a grade oficial da emissora ou da plataforma anunciada;\n- confira se o acesso exige assinatura, plano específico ou login.\n\nO guia de [onde assistir futebol](/onde-assistir/) explica essas diferenças. IPTV pirata é ilegal e expõe você a golpes e malware."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Juventude",
+      "body": "O calendário do Juventude combina o estadual com competições nacionais. A divisão do clube no Campeonato Brasileiro muda com acesso e rebaixamento, por isso confirme a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e na tabela oficial da CBF.\n\n| Competição | Organizador | Onde conferir |\n|---|---|---|\n| [Campeonato Gaúcho](/campeonatos/gaucho/) | FGF | tabela da federação e canais do clube |\n| Campeonato Brasileiro (série da edição vigente) | CBF | tabela oficial da CBF |\n| [Copa do Brasil](/campeonatos/copa-do-brasil/) | CBF | chaveamento divulgado a cada fase |\n\nA participação em cada edição depende da tabela oficial.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Juventude",
+      "body": "O clássico tradicional do Juventude é o Ca-Ju, contra o Caxias, rival da mesma cidade. No estadual, os confrontos com [Grêmio](/times/gremio/) e [Internacional](/times/internacional/) costumam mobilizar a torcida da Serra, embora não sejam clássicos locais.\n\nO clube costuma mandar jogos no Estádio Alfredo Jaconi, em Caxias do Sul, mas o local de cada partida deve ser conferido na ficha oficial do jogo, porque interdições e mudanças de mando acontecem.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Juventude hoje?",
+      "a": "Olhe a ficha do próximo jogo no topo da página. Se ela mostrar uma partida com a data de hoje, o jogo está confirmado por fonte oficial. Se não houver partida, confira também os canais oficiais do clube, que divulgam mudanças de última hora."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Juventude?",
+      "a": "A resposta sai quando o detentor dos direitos ou o clube anuncia a transmissão daquela partida. Aí o painel de transmissões confirmadas mostra o canal e a fonte. Os direitos mudam por competição, fase e plano, então confira a cada jogo."
+    },
+    {
+      "q": "Como acompanhar Juventude quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Juventude, que costumam publicar escalação e atualizações durante o jogo. A tabela da FGF ou da CBF confirma data e local. Emissoras de rádio também podem narrar a partida; confira a programação oficial de cada uma."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

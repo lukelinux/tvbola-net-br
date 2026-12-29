@@ -1,0 +1,44 @@
+{
+  "path": "/contato/",
+  "lead": "Use o contato do TVBola para corrigir horário, jogo ou canal, tirar dúvidas editoriais e fazer pedidos sobre privacidade. O site não tem formulário, não coleta dados pessoais e não envia mensagens.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "Como entrar em contato?",
+      "body": "O canal oficial de atendimento do TVBola é divulgado somente nesta página. Desconfie de perfis ou mensagens que usem o nome TVBola pedindo dados ou pagamentos: o site não vende assinaturas nem transmissões.",
+      "subsections": [
+        {
+          "heading": "Responsabilidades, evidência e atualização",
+          "body": "Cada pedido de correção é conferido na fonte oficial antes de qualquer alteração na página. Quem faz o TVBola está em [Sobre o TVBola](/sobre/), e as regras de apuração estão na [Política editorial](/politica-editorial/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como informar erro de horário ou canal?",
+      "body": "Confira primeiro a ficha da partida: ela mostra a fonte consultada e o horário da última verificação. Se a fonte oficial trouxer informação diferente, envie a correção pelo canal oficial desta página. Horários são sempre exibidos no horário de Brasília; diferenças de fuso não são erro."
+    },
+    {
+      "heading": "Que informações ajudam uma correção?",
+      "body": "| O que enviar | Exemplo |\n|---|---|\n| URL da página | endereço da página do jogo, time ou canal |\n| O que está errado | horário, data, status ou canal |\n| Fonte oficial | link do organizador, clube ou grade da emissora |\n\nCom esses três itens, a checagem fica mais rápida. Veja a ordem de prioridade das fontes em [Fontes e metodologia](/fontes/)."
+    },
+    {
+      "heading": "Como protegemos seus dados?",
+      "body": "Para pedir uma correção, não é preciso enviar nome completo, documento ou telefone. O site não tem formulário nem armazena mensagens. O tratamento de dados está descrito na [Política de privacidade](/privacidade/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como comunicar um erro?",
+      "a": "Envie a URL da página, o dado incorreto e a fonte oficial com a informação certa. A alteração só é feita depois de conferida na fonte original."
+    },
+    {
+      "q": "Existe prazo de resposta?",
+      "a": "Correções que afetam jogos do mesmo dia, como horário ou adiamento, têm prioridade na checagem. As demais são analisadas em seguida, sempre com conferência na fonte oficial."
+    },
+    {
+      "q": "Preciso compartilhar dados pessoais?",
+      "a": "Não. Para apontar um erro basta a URL, a descrição do problema e a fonte oficial. Evite enviar documentos, telefone ou endereço: essas informações não são necessárias para a correção."
+    }
+  ],
+  "sources": []
+}

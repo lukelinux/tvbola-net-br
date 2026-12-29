@@ -1,0 +1,1739 @@
+[
+ {
+  "page": "/",
+  "order": 1,
+  "component": "Topo / identidade",
+  "question": "O que é o TVBola?",
+  "content": "Marca própria; guia editorial autorizado, sem player",
+  "href": "/",
+  "anchor": "TVBola"
+ },
+ {
+  "page": "/",
+  "order": 2,
+  "component": "Navegação",
+  "question": "Como chegar aos jogos?",
+  "content": "Menu acessível com cinco principais destinos",
+  "href": "/jogos-hoje/",
+  "anchor": "Jogos de hoje"
+ },
+ {
+  "page": "/",
+  "order": 3,
+  "component": "Hero / agenda",
+  "question": "Quais partidas são confirmadas?",
+  "content": "Data BRT, cards por partida, fonte e estado vazio",
+  "href": "/jogos-hoje/",
+  "anchor": "Agenda de hoje"
+ },
+ {
+  "page": "/",
+  "order": 4,
+  "component": "Diretório clubes",
+  "question": "Onde acompanho meu time?",
+  "content": "Cards por clube; sem resultados inventados",
+  "href": "/times/",
+  "anchor": "Times de futebol"
+ },
+ {
+  "page": "/",
+  "order": 5,
+  "component": "Competições",
+  "question": "Quais ligas e torneios?",
+  "content": "Diretório por país, divisão e categoria",
+  "href": "/campeonatos/",
+  "anchor": "Campeonatos"
+ },
+ {
+  "page": "/",
+  "order": 6,
+  "component": "Guia de transmissão",
+  "question": "Como encontrar o canal?",
+  "content": "TV aberta, assinatura, streaming e verificação por jogo",
+  "href": "/onde-assistir/",
+  "anchor": "Onde assistir"
+ },
+ {
+  "page": "/",
+  "order": 7,
+  "component": "Emissoras",
+  "question": "Quais canais consultar?",
+  "content": "Diretório por acesso e território; sem promessa de direitos",
+  "href": "/canais/",
+  "anchor": "Canais oficiais"
+ },
+ {
+  "page": "/",
+  "order": 8,
+  "component": "Busca",
+  "question": "Como pesquisar entidades?",
+  "content": "Busca por nome, apelido e competição; sem indexar resultados",
+  "href": "/busca/",
+  "anchor": "Buscar"
+ },
+ {
+  "page": "/",
+  "order": 9,
+  "component": "Metodologia",
+  "question": "Quem apura e corrige?",
+  "content": "Link fontes, contato e política editorial",
+  "href": "/fontes/",
+  "anchor": "Nossas fontes"
+ },
+ {
+  "page": "/",
+  "order": 10,
+  "component": "Rodapé",
+  "question": "Quem é o responsável?",
+  "content": "Identidade, privacidade, contato; links institucionais",
+  "href": "/sobre/",
+  "anchor": "Sobre o TVBola"
+ },
+ {
+  "page": "/",
+  "order": 11,
+  "component": "Referência regulatória",
+  "question": "Onde consultar riscos e direitos?",
+  "content": "Somente informação editorial separada; não exibir publicidade ou afiliado",
+  "href": "/apostas/",
+  "anchor": "Legislação e direitos"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Há jogo hoje sem transmissão confirmada?",
+  "content": "Tabela de partidas por horário, mandante, visitante, competição, canal confirmado e fonte; mostrar data real e estado vazio.",
+  "href": "/jogos-hoje/",
+  "anchor": "Jogos de hoje: horários e onde assistir"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/jogos-hoje/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 3,
+  "component": "Link contextual",
+  "question": "Como procurar um clube por apelido?",
+  "content": "Orientar acesso às páginas permanentes dos clubes sem canibalizar suas consultas próprias.",
+  "href": "/times/",
+  "anchor": "times de futebol"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 4,
+  "component": "Link contextual",
+  "question": "Como diferenciar as divisões?",
+  "content": "Ajudar a localizar competições por país, divisão ou categoria.",
+  "href": "/campeonatos/",
+  "anchor": "campeonatos de futebol"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 5,
+  "component": "Link contextual",
+  "question": "Quais canais têm sinal gratuito?",
+  "content": "Organizar emissoras e serviços por modalidade de acesso, sem replicar players.",
+  "href": "/canais/",
+  "anchor": "canais de futebol"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 6,
+  "component": "Link contextual",
+  "question": "O canal listado garante transmissão?",
+  "content": "Tornar verificável a metodologia que sustenta agenda e cobertura.",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/jogos-hoje/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Há jogo hoje sem transmissão confirmada?; O horário é de Brasília?; Como consultar os próximos jogos?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/times/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Como procurar um clube por apelido?",
+  "content": "Busca e diretório por país/região, nome oficial e apelido útil; entradas de clubes com dados completos.",
+  "href": "/times/",
+  "anchor": "Times de futebol: jogos e onde assistir"
+ },
+ {
+  "page": "/times/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/times/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/times/",
+  "order": 3,
+  "component": "Card / diretório: Brasil / Rio de Janeiro, RJ",
+  "question": "Tem jogo de Flamengo hoje?",
+  "content": "Responder quando Flamengo joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/flamengo/",
+  "anchor": "Flamengo"
+ },
+ {
+  "page": "/times/",
+  "order": 4,
+  "component": "Card / diretório: Brasil / São Paulo, SP",
+  "question": "Tem jogo de Corinthians hoje?",
+  "content": "Responder quando Corinthians joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/corinthians/",
+  "anchor": "Corinthians"
+ },
+ {
+  "page": "/times/",
+  "order": 5,
+  "component": "Card / diretório: Brasil / São Paulo, SP",
+  "question": "Tem jogo de Palmeiras hoje?",
+  "content": "Responder quando Palmeiras joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/palmeiras/",
+  "anchor": "Palmeiras"
+ },
+ {
+  "page": "/times/",
+  "order": 6,
+  "component": "Card / diretório: Brasil / São Paulo, SP",
+  "question": "Tem jogo de São Paulo hoje?",
+  "content": "Responder quando São Paulo joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/sao-paulo/",
+  "anchor": "São Paulo"
+ },
+ {
+  "page": "/times/",
+  "order": 7,
+  "component": "Card / diretório: Brasil / Santos, SP",
+  "question": "Tem jogo de Santos hoje?",
+  "content": "Responder quando Santos joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/santos/",
+  "anchor": "Santos"
+ },
+ {
+  "page": "/times/",
+  "order": 8,
+  "component": "Card / diretório: Brasil / Rio de Janeiro, RJ",
+  "question": "Tem jogo de Vasco da Gama hoje?",
+  "content": "Responder quando Vasco da Gama joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/vasco/",
+  "anchor": "Vasco da Gama"
+ },
+ {
+  "page": "/times/",
+  "order": 9,
+  "component": "Card / diretório: Brasil / Rio de Janeiro, RJ",
+  "question": "Tem jogo de Fluminense hoje?",
+  "content": "Responder quando Fluminense joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/fluminense/",
+  "anchor": "Fluminense"
+ },
+ {
+  "page": "/times/",
+  "order": 10,
+  "component": "Card / diretório: Brasil / Rio de Janeiro, RJ",
+  "question": "Tem jogo de Botafogo hoje?",
+  "content": "Responder quando Botafogo joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/botafogo/",
+  "anchor": "Botafogo"
+ },
+ {
+  "page": "/times/",
+  "order": 11,
+  "component": "Card / diretório: Brasil / Belo Horizonte, MG",
+  "question": "Tem jogo de Atlético-MG hoje?",
+  "content": "Responder quando Atlético-MG joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/atletico-mg/",
+  "anchor": "Atlético-MG"
+ },
+ {
+  "page": "/times/",
+  "order": 12,
+  "component": "Card / diretório: Brasil / Belo Horizonte, MG",
+  "question": "Tem jogo de Cruzeiro hoje?",
+  "content": "Responder quando Cruzeiro joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/cruzeiro/",
+  "anchor": "Cruzeiro"
+ },
+ {
+  "page": "/times/",
+  "order": 13,
+  "component": "Card / diretório: Brasil / Porto Alegre, RS",
+  "question": "Tem jogo de Grêmio hoje?",
+  "content": "Responder quando Grêmio joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/gremio/",
+  "anchor": "Grêmio"
+ },
+ {
+  "page": "/times/",
+  "order": 14,
+  "component": "Card / diretório: Brasil / Porto Alegre, RS",
+  "question": "Tem jogo de Internacional hoje?",
+  "content": "Responder quando Internacional joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/internacional/",
+  "anchor": "Internacional"
+ },
+ {
+  "page": "/times/",
+  "order": 15,
+  "component": "Card / diretório: Brasil / Salvador, BA",
+  "question": "Tem jogo de Bahia hoje?",
+  "content": "Responder quando Bahia joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/bahia/",
+  "anchor": "Bahia"
+ },
+ {
+  "page": "/times/",
+  "order": 16,
+  "component": "Card / diretório: Brasil / Salvador, BA",
+  "question": "Tem jogo de Vitória hoje?",
+  "content": "Responder quando Vitória joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/vitoria/",
+  "anchor": "Vitória"
+ },
+ {
+  "page": "/times/",
+  "order": 17,
+  "component": "Card / diretório: Brasil / Recife, PE",
+  "question": "Tem jogo de Sport Recife hoje?",
+  "content": "Responder quando Sport Recife joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/sport/",
+  "anchor": "Sport Recife"
+ },
+ {
+  "page": "/times/",
+  "order": 18,
+  "component": "Card / diretório: Brasil / Fortaleza, CE",
+  "question": "Tem jogo de Fortaleza hoje?",
+  "content": "Responder quando Fortaleza joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/fortaleza/",
+  "anchor": "Fortaleza"
+ },
+ {
+  "page": "/times/",
+  "order": 19,
+  "component": "Card / diretório: Brasil / Fortaleza, CE",
+  "question": "Tem jogo de Ceará hoje?",
+  "content": "Responder quando Ceará joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/ceara/",
+  "anchor": "Ceará"
+ },
+ {
+  "page": "/times/",
+  "order": 20,
+  "component": "Card / diretório: Brasil / Curitiba, PR",
+  "question": "Tem jogo de Athletico-PR hoje?",
+  "content": "Responder quando Athletico-PR joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/athletico-pr/",
+  "anchor": "Athletico-PR"
+ },
+ {
+  "page": "/times/",
+  "order": 21,
+  "component": "Card / diretório: Brasil / Curitiba, PR",
+  "question": "Tem jogo de Coritiba hoje?",
+  "content": "Responder quando Coritiba joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/coritiba/",
+  "anchor": "Coritiba"
+ },
+ {
+  "page": "/times/",
+  "order": 22,
+  "component": "Card / diretório: Brasil / Goiânia, GO",
+  "question": "Tem jogo de Goiás hoje?",
+  "content": "Responder quando Goiás joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/goias/",
+  "anchor": "Goiás"
+ },
+ {
+  "page": "/times/",
+  "order": 23,
+  "component": "Card / diretório: Brasil / Goiânia, GO",
+  "question": "Tem jogo de Atlético-GO hoje?",
+  "content": "Responder quando Atlético-GO joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/atletico-go/",
+  "anchor": "Atlético-GO"
+ },
+ {
+  "page": "/times/",
+  "order": 24,
+  "component": "Card / diretório: Brasil / Goiânia, GO",
+  "question": "Tem jogo de Vila Nova hoje?",
+  "content": "Responder quando Vila Nova joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/vila-nova/",
+  "anchor": "Vila Nova"
+ },
+ {
+  "page": "/times/",
+  "order": 25,
+  "component": "Card / diretório: Brasil / Belo Horizonte, MG",
+  "question": "Tem jogo de América-MG hoje?",
+  "content": "Responder quando América-MG joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/america-mg/",
+  "anchor": "América-MG"
+ },
+ {
+  "page": "/times/",
+  "order": 26,
+  "component": "Card / diretório: Brasil / Caxias do Sul, RS",
+  "question": "Tem jogo de Juventude hoje?",
+  "content": "Responder quando Juventude joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/juventude/",
+  "anchor": "Juventude"
+ },
+ {
+  "page": "/times/",
+  "order": 27,
+  "component": "Card / diretório: Brasil / Bragança Paulista, SP",
+  "question": "Tem jogo de Red Bull Bragantino hoje?",
+  "content": "Responder quando Red Bull Bragantino joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/bragantino/",
+  "anchor": "Red Bull Bragantino"
+ },
+ {
+  "page": "/times/",
+  "order": 28,
+  "component": "Card / diretório: Brasil / Mirassol, SP",
+  "question": "Tem jogo de Mirassol hoje?",
+  "content": "Responder quando Mirassol joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/mirassol/",
+  "anchor": "Mirassol"
+ },
+ {
+  "page": "/times/",
+  "order": 29,
+  "component": "Card / diretório: Brasil / Recife, PE",
+  "question": "Tem jogo de Santa Cruz hoje?",
+  "content": "Responder quando Santa Cruz joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/santa-cruz/",
+  "anchor": "Santa Cruz"
+ },
+ {
+  "page": "/times/",
+  "order": 30,
+  "component": "Card / diretório: Brasil / Recife, PE",
+  "question": "Tem jogo de Náutico hoje?",
+  "content": "Responder quando Náutico joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/nautico/",
+  "anchor": "Náutico"
+ },
+ {
+  "page": "/times/",
+  "order": 31,
+  "component": "Card / diretório: Brasil / Belém, PA",
+  "question": "Tem jogo de Paysandu hoje?",
+  "content": "Responder quando Paysandu joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/paysandu/",
+  "anchor": "Paysandu"
+ },
+ {
+  "page": "/times/",
+  "order": 32,
+  "component": "Card / diretório: Brasil / Belém, PA",
+  "question": "Tem jogo de Remo hoje?",
+  "content": "Responder quando Remo joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/remo/",
+  "anchor": "Remo"
+ },
+ {
+  "page": "/times/",
+  "order": 33,
+  "component": "Card / diretório: Brasil / Florianópolis, SC",
+  "question": "Tem jogo de Avaí hoje?",
+  "content": "Responder quando Avaí joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/avai/",
+  "anchor": "Avaí"
+ },
+ {
+  "page": "/times/",
+  "order": 34,
+  "component": "Card / diretório: Brasil / Florianópolis, SC",
+  "question": "Tem jogo de Figueirense hoje?",
+  "content": "Responder quando Figueirense joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/figueirense/",
+  "anchor": "Figueirense"
+ },
+ {
+  "page": "/times/",
+  "order": 35,
+  "component": "Card / diretório: Brasil / Chapecó, SC",
+  "question": "Tem jogo de Chapecoense hoje?",
+  "content": "Responder quando Chapecoense joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/chapecoense/",
+  "anchor": "Chapecoense"
+ },
+ {
+  "page": "/times/",
+  "order": 36,
+  "component": "Card / diretório: Brasil / Criciúma, SC",
+  "question": "Tem jogo de Criciúma hoje?",
+  "content": "Responder quando Criciúma joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/criciuma/",
+  "anchor": "Criciúma"
+ },
+ {
+  "page": "/times/",
+  "order": 37,
+  "component": "Card / diretório: Brasil / Campinas, SP",
+  "question": "Tem jogo de Ponte Preta hoje?",
+  "content": "Responder quando Ponte Preta joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/ponte-preta/",
+  "anchor": "Ponte Preta"
+ },
+ {
+  "page": "/times/",
+  "order": 38,
+  "component": "Card / diretório: Brasil / Campinas, SP",
+  "question": "Tem jogo de Guarani hoje?",
+  "content": "Responder quando Guarani joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/guarani/",
+  "anchor": "Guarani"
+ },
+ {
+  "page": "/times/",
+  "order": 39,
+  "component": "Card / diretório: Brasil / Novo Horizonte, SP",
+  "question": "Tem jogo de Novorizontino hoje?",
+  "content": "Responder quando Novorizontino joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/novorizontino/",
+  "anchor": "Novorizontino"
+ },
+ {
+  "page": "/times/",
+  "order": 40,
+  "component": "Card / diretório: Brasil / Curitiba, PR",
+  "question": "Tem jogo de Paraná Clube hoje?",
+  "content": "Responder quando Paraná Clube joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/parana/",
+  "anchor": "Paraná Clube"
+ },
+ {
+  "page": "/times/",
+  "order": 41,
+  "component": "Card / diretório: Brasil / Cuiabá, MT",
+  "question": "Tem jogo de Cuiabá hoje?",
+  "content": "Responder quando Cuiabá joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/cuiaba/",
+  "anchor": "Cuiabá"
+ },
+ {
+  "page": "/times/",
+  "order": 42,
+  "component": "Card / diretório: Brasil / Natal, RN",
+  "question": "Tem jogo de ABC hoje?",
+  "content": "Responder quando ABC joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/abc/",
+  "anchor": "ABC"
+ },
+ {
+  "page": "/times/",
+  "order": 43,
+  "component": "Card / diretório: Brasil / Natal, RN",
+  "question": "Tem jogo de América-RN hoje?",
+  "content": "Responder quando América-RN joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/america-rn/",
+  "anchor": "América-RN"
+ },
+ {
+  "page": "/times/",
+  "order": 44,
+  "component": "Card / diretório: Brasil / Maceió, AL",
+  "question": "Tem jogo de CRB hoje?",
+  "content": "Responder quando CRB joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/crb/",
+  "anchor": "CRB"
+ },
+ {
+  "page": "/times/",
+  "order": 45,
+  "component": "Card / diretório: Brasil / Maceió, AL",
+  "question": "Tem jogo de CSA hoje?",
+  "content": "Responder quando CSA joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/csa/",
+  "anchor": "CSA"
+ },
+ {
+  "page": "/times/",
+  "order": 46,
+  "component": "Card / diretório: Brasil / Ribeirão Preto, SP",
+  "question": "Tem jogo de Botafogo-SP hoje?",
+  "content": "Responder quando Botafogo-SP joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/bota-sp/",
+  "anchor": "Botafogo-SP"
+ },
+ {
+  "page": "/times/",
+  "order": 47,
+  "component": "Card / diretório: Europa / Madri, Espanha",
+  "question": "Tem jogo de Real Madrid hoje?",
+  "content": "Responder quando Real Madrid joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/real-madrid/",
+  "anchor": "Real Madrid"
+ },
+ {
+  "page": "/times/",
+  "order": 48,
+  "component": "Card / diretório: Europa / Barcelona, Espanha",
+  "question": "Tem jogo de Barcelona hoje?",
+  "content": "Responder quando Barcelona joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/barcelona/",
+  "anchor": "Barcelona"
+ },
+ {
+  "page": "/times/",
+  "order": 49,
+  "component": "Card / diretório: Europa / Madri, Espanha",
+  "question": "Tem jogo de Atlético de Madrid hoje?",
+  "content": "Responder quando Atlético de Madrid joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/atletico-madrid/",
+  "anchor": "Atlético de Madrid"
+ },
+ {
+  "page": "/times/",
+  "order": 50,
+  "component": "Card / diretório: Europa / Manchester, Inglaterra",
+  "question": "Tem jogo de Manchester United hoje?",
+  "content": "Responder quando Manchester United joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/manchester-united/",
+  "anchor": "Manchester United"
+ },
+ {
+  "page": "/times/",
+  "order": 51,
+  "component": "Card / diretório: Europa / Manchester, Inglaterra",
+  "question": "Tem jogo de Manchester City hoje?",
+  "content": "Responder quando Manchester City joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/manchester-city/",
+  "anchor": "Manchester City"
+ },
+ {
+  "page": "/times/",
+  "order": 52,
+  "component": "Card / diretório: Europa / Liverpool, Inglaterra",
+  "question": "Tem jogo de Liverpool hoje?",
+  "content": "Responder quando Liverpool joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/liverpool/",
+  "anchor": "Liverpool"
+ },
+ {
+  "page": "/times/",
+  "order": 53,
+  "component": "Card / diretório: Europa / Londres, Inglaterra",
+  "question": "Tem jogo de Arsenal hoje?",
+  "content": "Responder quando Arsenal joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/arsenal/",
+  "anchor": "Arsenal"
+ },
+ {
+  "page": "/times/",
+  "order": 54,
+  "component": "Card / diretório: Europa / Londres, Inglaterra",
+  "question": "Tem jogo de Chelsea hoje?",
+  "content": "Responder quando Chelsea joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/chelsea/",
+  "anchor": "Chelsea"
+ },
+ {
+  "page": "/times/",
+  "order": 55,
+  "component": "Card / diretório: Europa / Londres, Inglaterra",
+  "question": "Tem jogo de Tottenham hoje?",
+  "content": "Responder quando Tottenham joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/tottenham/",
+  "anchor": "Tottenham"
+ },
+ {
+  "page": "/times/",
+  "order": 56,
+  "component": "Card / diretório: Europa / Newcastle, Inglaterra",
+  "question": "Tem jogo de Newcastle United hoje?",
+  "content": "Responder quando Newcastle United joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/newcastle/",
+  "anchor": "Newcastle United"
+ },
+ {
+  "page": "/times/",
+  "order": 57,
+  "component": "Card / diretório: Europa / Liverpool, Inglaterra",
+  "question": "Tem jogo de Everton hoje?",
+  "content": "Responder quando Everton joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/everton/",
+  "anchor": "Everton"
+ },
+ {
+  "page": "/times/",
+  "order": 58,
+  "component": "Card / diretório: Europa / Birmingham, Inglaterra",
+  "question": "Tem jogo de Aston Villa hoje?",
+  "content": "Responder quando Aston Villa joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/aston-villa/",
+  "anchor": "Aston Villa"
+ },
+ {
+  "page": "/times/",
+  "order": 59,
+  "component": "Card / diretório: Europa / Munique, Alemanha",
+  "question": "Tem jogo de Bayern de Munique hoje?",
+  "content": "Responder quando Bayern de Munique joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/bayern/",
+  "anchor": "Bayern de Munique"
+ },
+ {
+  "page": "/times/",
+  "order": 60,
+  "component": "Card / diretório: Europa / Dortmund, Alemanha",
+  "question": "Tem jogo de Borussia Dortmund hoje?",
+  "content": "Responder quando Borussia Dortmund joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/borussia-dortmund/",
+  "anchor": "Borussia Dortmund"
+ },
+ {
+  "page": "/times/",
+  "order": 61,
+  "component": "Card / diretório: Europa / Leverkusen, Alemanha",
+  "question": "Tem jogo de Bayer Leverkusen hoje?",
+  "content": "Responder quando Bayer Leverkusen joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/bayer-leverkusen/",
+  "anchor": "Bayer Leverkusen"
+ },
+ {
+  "page": "/times/",
+  "order": 62,
+  "component": "Card / diretório: Europa / Paris, França",
+  "question": "Tem jogo de Paris Saint-Germain hoje?",
+  "content": "Responder quando Paris Saint-Germain joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/psg/",
+  "anchor": "Paris Saint-Germain"
+ },
+ {
+  "page": "/times/",
+  "order": 63,
+  "component": "Card / diretório: Europa / Marselha, França",
+  "question": "Tem jogo de Olympique de Marseille hoje?",
+  "content": "Responder quando Olympique de Marseille joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/marseille/",
+  "anchor": "Olympique de Marseille"
+ },
+ {
+  "page": "/times/",
+  "order": 64,
+  "component": "Card / diretório: Europa / Lyon, França",
+  "question": "Tem jogo de Lyon hoje?",
+  "content": "Responder quando Lyon joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/lyon/",
+  "anchor": "Lyon"
+ },
+ {
+  "page": "/times/",
+  "order": 65,
+  "component": "Card / diretório: Europa / Turim, Itália",
+  "question": "Tem jogo de Juventus hoje?",
+  "content": "Responder quando Juventus joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/juventus/",
+  "anchor": "Juventus"
+ },
+ {
+  "page": "/times/",
+  "order": 66,
+  "component": "Card / diretório: Europa / Milão, Itália",
+  "question": "Tem jogo de Internazionale hoje?",
+  "content": "Responder quando Internazionale joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/inter-milao/",
+  "anchor": "Internazionale"
+ },
+ {
+  "page": "/times/",
+  "order": 67,
+  "component": "Card / diretório: Europa / Milão, Itália",
+  "question": "Tem jogo de Milan hoje?",
+  "content": "Responder quando Milan joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/milan/",
+  "anchor": "Milan"
+ },
+ {
+  "page": "/times/",
+  "order": 68,
+  "component": "Card / diretório: Europa / Nápoles, Itália",
+  "question": "Tem jogo de Napoli hoje?",
+  "content": "Responder quando Napoli joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/napoli/",
+  "anchor": "Napoli"
+ },
+ {
+  "page": "/times/",
+  "order": 69,
+  "component": "Card / diretório: Europa / Roma, Itália",
+  "question": "Tem jogo de Roma hoje?",
+  "content": "Responder quando Roma joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/roma/",
+  "anchor": "Roma"
+ },
+ {
+  "page": "/times/",
+  "order": 70,
+  "component": "Card / diretório: Europa / Roma, Itália",
+  "question": "Tem jogo de Lazio hoje?",
+  "content": "Responder quando Lazio joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/lazio/",
+  "anchor": "Lazio"
+ },
+ {
+  "page": "/times/",
+  "order": 71,
+  "component": "Card / diretório: Europa / Lisboa, Portugal",
+  "question": "Tem jogo de Benfica hoje?",
+  "content": "Responder quando Benfica joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/benfica/",
+  "anchor": "Benfica"
+ },
+ {
+  "page": "/times/",
+  "order": 72,
+  "component": "Card / diretório: Europa / Lisboa, Portugal",
+  "question": "Tem jogo de Sporting CP hoje?",
+  "content": "Responder quando Sporting CP joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/sporting/",
+  "anchor": "Sporting CP"
+ },
+ {
+  "page": "/times/",
+  "order": 73,
+  "component": "Card / diretório: Europa / Porto, Portugal",
+  "question": "Tem jogo de Porto hoje?",
+  "content": "Responder quando Porto joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/porto/",
+  "anchor": "Porto"
+ },
+ {
+  "page": "/times/",
+  "order": 74,
+  "component": "Card / diretório: Europa / Amsterdã, Países Baixos",
+  "question": "Tem jogo de Ajax hoje?",
+  "content": "Responder quando Ajax joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/ajax/",
+  "anchor": "Ajax"
+ },
+ {
+  "page": "/times/",
+  "order": 75,
+  "component": "Card / diretório: Europa / Eindhoven, Países Baixos",
+  "question": "Tem jogo de PSV Eindhoven hoje?",
+  "content": "Responder quando PSV Eindhoven joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/psv/",
+  "anchor": "PSV Eindhoven"
+ },
+ {
+  "page": "/times/",
+  "order": 76,
+  "component": "Card / diretório: Europa / Roterdã, Países Baixos",
+  "question": "Tem jogo de Feyenoord hoje?",
+  "content": "Responder quando Feyenoord joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/feyenoord/",
+  "anchor": "Feyenoord"
+ },
+ {
+  "page": "/times/",
+  "order": 77,
+  "component": "Card / diretório: América do Sul / Buenos Aires, Argentina",
+  "question": "Tem jogo de Boca Juniors hoje?",
+  "content": "Responder quando Boca Juniors joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/boca-juniors/",
+  "anchor": "Boca Juniors"
+ },
+ {
+  "page": "/times/",
+  "order": 78,
+  "component": "Card / diretório: América do Sul / Buenos Aires, Argentina",
+  "question": "Tem jogo de River Plate hoje?",
+  "content": "Responder quando River Plate joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/river-plate/",
+  "anchor": "River Plate"
+ },
+ {
+  "page": "/times/",
+  "order": 79,
+  "component": "Card / diretório: América do Sul / Avellaneda, Argentina",
+  "question": "Tem jogo de Racing Club hoje?",
+  "content": "Responder quando Racing Club joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/racing/",
+  "anchor": "Racing Club"
+ },
+ {
+  "page": "/times/",
+  "order": 80,
+  "component": "Card / diretório: América do Sul / Avellaneda, Argentina",
+  "question": "Tem jogo de Independiente hoje?",
+  "content": "Responder quando Independiente joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/independiente/",
+  "anchor": "Independiente"
+ },
+ {
+  "page": "/times/",
+  "order": 81,
+  "component": "Card / diretório: América do Sul / Montevidéu, Uruguai",
+  "question": "Tem jogo de Peñarol hoje?",
+  "content": "Responder quando Peñarol joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/penarol/",
+  "anchor": "Peñarol"
+ },
+ {
+  "page": "/times/",
+  "order": 82,
+  "component": "Card / diretório: América do Sul / Montevidéu, Uruguai",
+  "question": "Tem jogo de Nacional hoje?",
+  "content": "Responder quando Nacional joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/nacional-uru/",
+  "anchor": "Nacional"
+ },
+ {
+  "page": "/times/",
+  "order": 83,
+  "component": "Card / diretório: América do Sul / Santiago, Chile",
+  "question": "Tem jogo de Colo-Colo hoje?",
+  "content": "Responder quando Colo-Colo joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/colo-colo/",
+  "anchor": "Colo-Colo"
+ },
+ {
+  "page": "/times/",
+  "order": 84,
+  "component": "Card / diretório: Outros países / Miami, EUA",
+  "question": "Tem jogo de Inter Miami hoje?",
+  "content": "Responder quando Inter Miami joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/inter-miami/",
+  "anchor": "Inter Miami"
+ },
+ {
+  "page": "/times/",
+  "order": 85,
+  "component": "Card / diretório: Outros países / Riade, Arábia Saudita",
+  "question": "Tem jogo de Al Nassr hoje?",
+  "content": "Responder quando Al Nassr joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/al-nassr/",
+  "anchor": "Al Nassr"
+ },
+ {
+  "page": "/times/",
+  "order": 86,
+  "component": "Card / diretório: Outros países / Riade, Arábia Saudita",
+  "question": "Tem jogo de Al Hilal hoje?",
+  "content": "Responder quando Al Hilal joga e como encontrar a transmissão autorizada no Brasil; servir como página durável do clube.",
+  "href": "/times/al-hilal/",
+  "anchor": "Al Hilal"
+ },
+ {
+  "page": "/times/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Como procurar um clube por apelido?; O diretório inclui futebol internacional?; Onde conferir o próximo jogo?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Como diferenciar as divisões?",
+  "content": "Diretório por Brasil, estaduais, internacionais e seleções; indicar edição e links de calendário.",
+  "href": "/campeonatos/",
+  "anchor": "Campeonatos de futebol: calendário e transmissões"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/campeonatos/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 3,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Brasileirão Série A?",
+  "content": "Informar como acompanhar Brasileirão Série A pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/brasileirao-serie-a/",
+  "anchor": "Brasileirão Série A"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 4,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Brasileirão Série B?",
+  "content": "Informar como acompanhar Brasileirão Série B pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/brasileirao-serie-b/",
+  "anchor": "Brasileirão Série B"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 5,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Brasileirão Série C?",
+  "content": "Informar como acompanhar Brasileirão Série C pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/brasileirao-serie-c/",
+  "anchor": "Brasileirão Série C"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 6,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Brasileirão Série D?",
+  "content": "Informar como acompanhar Brasileirão Série D pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/brasileirao-serie-d/",
+  "anchor": "Brasileirão Série D"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 7,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Copa do Brasil?",
+  "content": "Informar como acompanhar Copa do Brasil pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/copa-do-brasil/",
+  "anchor": "Copa do Brasil"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 8,
+  "component": "Card / diretório: CBF; organizador oficial",
+  "question": "Qual canal transmite Copa do Nordeste?",
+  "content": "Informar como acompanhar Copa do Nordeste pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/copa-do-nordeste/",
+  "anchor": "Copa do Nordeste"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 9,
+  "component": "Card / diretório: CBF",
+  "question": "Qual canal transmite Brasileirão Feminino?",
+  "content": "Informar como acompanhar Brasileirão Feminino pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/brasileirao-feminino/",
+  "anchor": "Brasileirão Feminino"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 10,
+  "component": "Card / diretório: Federação Paulista de Futebol",
+  "question": "Qual canal transmite Copa São Paulo de Futebol Júnior?",
+  "content": "Informar como acompanhar Copa São Paulo de Futebol Júnior pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/copinha/",
+  "anchor": "Copa São Paulo de Futebol Júnior"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 11,
+  "component": "Card / diretório: Federação Paulista de Futebol",
+  "question": "Qual canal transmite Campeonato Paulista?",
+  "content": "Informar como acompanhar Campeonato Paulista pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/paulistao/",
+  "anchor": "Campeonato Paulista"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 12,
+  "component": "Card / diretório: FERJ",
+  "question": "Qual canal transmite Campeonato Carioca?",
+  "content": "Informar como acompanhar Campeonato Carioca pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/carioca/",
+  "anchor": "Campeonato Carioca"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 13,
+  "component": "Card / diretório: Federação Mineira de Futebol",
+  "question": "Qual canal transmite Campeonato Mineiro?",
+  "content": "Informar como acompanhar Campeonato Mineiro pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/mineiro/",
+  "anchor": "Campeonato Mineiro"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 14,
+  "component": "Card / diretório: Federação Gaúcha de Futebol",
+  "question": "Qual canal transmite Campeonato Gaúcho?",
+  "content": "Informar como acompanhar Campeonato Gaúcho pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/gaucho/",
+  "anchor": "Campeonato Gaúcho"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 15,
+  "component": "Card / diretório: Federação Bahiana de Futebol",
+  "question": "Qual canal transmite Campeonato Baiano?",
+  "content": "Informar como acompanhar Campeonato Baiano pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/baiano/",
+  "anchor": "Campeonato Baiano"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 16,
+  "component": "Card / diretório: Federação Cearense de Futebol",
+  "question": "Qual canal transmite Campeonato Cearense?",
+  "content": "Informar como acompanhar Campeonato Cearense pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/cearense/",
+  "anchor": "Campeonato Cearense"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 17,
+  "component": "Card / diretório: Federação Pernambucana de Futebol",
+  "question": "Qual canal transmite Campeonato Pernambucano?",
+  "content": "Informar como acompanhar Campeonato Pernambucano pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/pernambucano/",
+  "anchor": "Campeonato Pernambucano"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 18,
+  "component": "Card / diretório: Federação Paranaense de Futebol",
+  "question": "Qual canal transmite Campeonato Paranaense?",
+  "content": "Informar como acompanhar Campeonato Paranaense pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/paranaense/",
+  "anchor": "Campeonato Paranaense"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 19,
+  "component": "Card / diretório: CONMEBOL",
+  "question": "Qual canal transmite Copa Libertadores?",
+  "content": "Informar como acompanhar Copa Libertadores pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/libertadores/",
+  "anchor": "Copa Libertadores"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 20,
+  "component": "Card / diretório: CONMEBOL",
+  "question": "Qual canal transmite Copa Sul-Americana?",
+  "content": "Informar como acompanhar Copa Sul-Americana pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/sul-americana/",
+  "anchor": "Copa Sul-Americana"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 21,
+  "component": "Card / diretório: CONMEBOL",
+  "question": "Qual canal transmite Copa América?",
+  "content": "Informar como acompanhar Copa América pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/copa-america/",
+  "anchor": "Copa América"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 22,
+  "component": "Card / diretório: UEFA",
+  "question": "Qual canal transmite UEFA Champions League?",
+  "content": "Informar como acompanhar UEFA Champions League pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/champions-league/",
+  "anchor": "UEFA Champions League"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 23,
+  "component": "Card / diretório: UEFA",
+  "question": "Qual canal transmite UEFA Europa League?",
+  "content": "Informar como acompanhar UEFA Europa League pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/europa-league/",
+  "anchor": "UEFA Europa League"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 24,
+  "component": "Card / diretório: Premier League",
+  "question": "Qual canal transmite Premier League?",
+  "content": "Informar como acompanhar Premier League pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/premier-league/",
+  "anchor": "Premier League"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 25,
+  "component": "Card / diretório: LaLiga",
+  "question": "Qual canal transmite La Liga?",
+  "content": "Informar como acompanhar La Liga pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/la-liga/",
+  "anchor": "La Liga"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 26,
+  "component": "Card / diretório: Bundesliga; DFL",
+  "question": "Qual canal transmite Bundesliga?",
+  "content": "Informar como acompanhar Bundesliga pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/bundesliga/",
+  "anchor": "Bundesliga"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 27,
+  "component": "Card / diretório: Lega Serie A",
+  "question": "Qual canal transmite Serie A Italiana?",
+  "content": "Informar como acompanhar Serie A Italiana pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/serie-a-italiana/",
+  "anchor": "Serie A Italiana"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 28,
+  "component": "Card / diretório: LFP; Ligue 1",
+  "question": "Qual canal transmite Ligue 1?",
+  "content": "Informar como acompanhar Ligue 1 pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/ligue-1/",
+  "anchor": "Ligue 1"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 29,
+  "component": "Card / diretório: Liga Portugal",
+  "question": "Qual canal transmite Liga Portugal?",
+  "content": "Informar como acompanhar Liga Portugal pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/liga-portugal/",
+  "anchor": "Liga Portugal"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 30,
+  "component": "Card / diretório: Eredivisie; KNVB",
+  "question": "Qual canal transmite Eredivisie?",
+  "content": "Informar como acompanhar Eredivisie pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/eredivisie/",
+  "anchor": "Eredivisie"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 31,
+  "component": "Card / diretório: Major League Soccer",
+  "question": "Qual canal transmite Major League Soccer?",
+  "content": "Informar como acompanhar Major League Soccer pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/mls/",
+  "anchor": "Major League Soccer"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 32,
+  "component": "Card / diretório: FIFA",
+  "question": "Qual canal transmite Copa do Mundo FIFA?",
+  "content": "Informar como acompanhar Copa do Mundo FIFA pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/copa-do-mundo/",
+  "anchor": "Copa do Mundo FIFA"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 33,
+  "component": "Card / diretório: FIFA; confederação regional",
+  "question": "Qual canal transmite Eliminatórias da Copa do Mundo?",
+  "content": "Informar como acompanhar Eliminatórias da Copa do Mundo pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/eliminatorias/",
+  "anchor": "Eliminatórias da Copa do Mundo"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 34,
+  "component": "Card / diretório: FIFA",
+  "question": "Qual canal transmite Mundial de Clubes FIFA?",
+  "content": "Informar como acompanhar Mundial de Clubes FIFA pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/mundial-de-clubes/",
+  "anchor": "Mundial de Clubes FIFA"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 35,
+  "component": "Card / diretório: CBF; FIFA",
+  "question": "Qual canal transmite Seleção Brasileira?",
+  "content": "Informar como acompanhar Seleção Brasileira pela edição vigente, com calendário e canais por partida.",
+  "href": "/campeonatos/selecao-brasileira/",
+  "anchor": "Seleção Brasileira"
+ },
+ {
+  "page": "/campeonatos/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Como diferenciar as divisões?; Onde acompanhar competições femininas?; Como conferir a programação de um torneio?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/canais/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Quais canais têm sinal gratuito?",
+  "content": "Diretório com tipo de acesso, país/território, página de cada canal e fontes oficiais.",
+  "href": "/canais/",
+  "anchor": "Canais de futebol ao vivo: diretório oficial"
+ },
+ {
+  "page": "/canais/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/canais/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/canais/",
+  "order": 3,
+  "component": "Card / diretório: TV aberta e acesso digital regional",
+  "question": "TV Globo tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se TV Globo exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/globo/",
+  "anchor": "TV Globo"
+ },
+ {
+  "page": "/canais/",
+  "order": 4,
+  "component": "Card / diretório: canal de TV por assinatura",
+  "question": "SporTV tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se SporTV exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/sportv/",
+  "anchor": "SporTV"
+ },
+ {
+  "page": "/canais/",
+  "order": 5,
+  "component": "Card / diretório: pacote esportivo por assinatura",
+  "question": "Premiere tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Premiere exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/premiere/",
+  "anchor": "Premiere"
+ },
+ {
+  "page": "/canais/",
+  "order": 6,
+  "component": "Card / diretório: streaming",
+  "question": "Globoplay tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Globoplay exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/globoplay/",
+  "anchor": "Globoplay"
+ },
+ {
+  "page": "/canais/",
+  "order": 7,
+  "component": "Card / diretório: canal digital esportivo",
+  "question": "GE TV tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se GE TV exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/ge-tv/",
+  "anchor": "GE TV"
+ },
+ {
+  "page": "/canais/",
+  "order": 8,
+  "component": "Card / diretório: TV aberta",
+  "question": "Record tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Record exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/record/",
+  "anchor": "Record"
+ },
+ {
+  "page": "/canais/",
+  "order": 9,
+  "component": "Card / diretório: canal digital",
+  "question": "CazéTV tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se CazéTV exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/cazetv/",
+  "anchor": "CazéTV"
+ },
+ {
+  "page": "/canais/",
+  "order": 10,
+  "component": "Card / diretório: streaming",
+  "question": "Prime Video tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Prime Video exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/prime-video/",
+  "anchor": "Prime Video"
+ },
+ {
+  "page": "/canais/",
+  "order": 11,
+  "component": "Card / diretório: canais esportivos por assinatura",
+  "question": "ESPN tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se ESPN exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/espn/",
+  "anchor": "ESPN"
+ },
+ {
+  "page": "/canais/",
+  "order": 12,
+  "component": "Card / diretório: streaming",
+  "question": "Disney+ tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Disney+ exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/disney-plus/",
+  "anchor": "Disney+"
+ },
+ {
+  "page": "/canais/",
+  "order": 13,
+  "component": "Card / diretório: marca e canais esportivos",
+  "question": "TNT Sports tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se TNT Sports exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/tnt-sports/",
+  "anchor": "TNT Sports"
+ },
+ {
+  "page": "/canais/",
+  "order": 14,
+  "component": "Card / diretório: streaming",
+  "question": "HBO Max tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se HBO Max exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/hbo-max/",
+  "anchor": "HBO Max"
+ },
+ {
+  "page": "/canais/",
+  "order": 15,
+  "component": "Card / diretório: streaming",
+  "question": "Paramount+ tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Paramount+ exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/paramount-plus/",
+  "anchor": "Paramount+"
+ },
+ {
+  "page": "/canais/",
+  "order": 16,
+  "component": "Card / diretório: TV aberta",
+  "question": "SBT tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se SBT exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/sbt/",
+  "anchor": "SBT"
+ },
+ {
+  "page": "/canais/",
+  "order": 17,
+  "component": "Card / diretório: TV aberta",
+  "question": "Band tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Band exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/band/",
+  "anchor": "Band"
+ },
+ {
+  "page": "/canais/",
+  "order": 18,
+  "component": "Card / diretório: canal digital",
+  "question": "Canal GOAT tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Canal GOAT exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/canal-goat/",
+  "anchor": "Canal GOAT"
+ },
+ {
+  "page": "/canais/",
+  "order": 19,
+  "component": "Card / diretório: streaming",
+  "question": "DAZN tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se DAZN exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/dazn/",
+  "anchor": "DAZN"
+ },
+ {
+  "page": "/canais/",
+  "order": 20,
+  "component": "Card / diretório: serviço esportivo",
+  "question": "Nosso Futebol tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Nosso Futebol exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/nosso-futebol/",
+  "anchor": "Nosso Futebol"
+ },
+ {
+  "page": "/canais/",
+  "order": 21,
+  "component": "Card / diretório: TV pública aberta",
+  "question": "TV Brasil tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se TV Brasil exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/tv-brasil/",
+  "anchor": "TV Brasil"
+ },
+ {
+  "page": "/canais/",
+  "order": 22,
+  "component": "Card / diretório: plataforma FIFA",
+  "question": "FIFA+ tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se FIFA+ exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/fifa-plus/",
+  "anchor": "FIFA+"
+ },
+ {
+  "page": "/canais/",
+  "order": 23,
+  "component": "Card / diretório: canal institucional digital",
+  "question": "CBF TV tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se CBF TV exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/cbf-tv/",
+  "anchor": "CBF TV"
+ },
+ {
+  "page": "/canais/",
+  "order": 24,
+  "component": "Card / diretório: plataforma de vídeo",
+  "question": "YouTube oficial tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se YouTube oficial exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/youtube-oficial/",
+  "anchor": "YouTube oficial"
+ },
+ {
+  "page": "/canais/",
+  "order": 25,
+  "component": "Card / diretório: portal e serviço digital",
+  "question": "UOL tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se UOL exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/uol/",
+  "anchor": "UOL"
+ },
+ {
+  "page": "/canais/",
+  "order": 26,
+  "component": "Card / diretório: plataforma/canal esportivo",
+  "question": "N Sports tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se N Sports exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/n-sports/",
+  "anchor": "N Sports"
+ },
+ {
+  "page": "/canais/",
+  "order": 27,
+  "component": "Card / diretório: plataforma digital",
+  "question": "Apple TV tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se Apple TV exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/apple-tv/",
+  "anchor": "Apple TV"
+ },
+ {
+  "page": "/canais/",
+  "order": 28,
+  "component": "Card / diretório: TV pública aberta",
+  "question": "TV Cultura tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se TV Cultura exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/tv-cultura/",
+  "anchor": "TV Cultura"
+ },
+ {
+  "page": "/canais/",
+  "order": 29,
+  "component": "Card / diretório: TV pública estadual",
+  "question": "TVE Bahia tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se TVE Bahia exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/tve-bahia/",
+  "anchor": "TVE Bahia"
+ },
+ {
+  "page": "/canais/",
+  "order": 30,
+  "component": "Card / diretório: TV aberta",
+  "question": "RedeTV! tem transmissão gratuita?",
+  "content": "Ajudar o leitor a confirmar se RedeTV! exibe uma partida e localizar o meio autorizado, sem retransmitir.",
+  "href": "/canais/redetv/",
+  "anchor": "RedeTV!"
+ },
+ {
+  "page": "/canais/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Quais canais têm sinal gratuito?; O que significa conteúdo por assinatura?; A grade é igual para todo o Brasil?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Como ver futebol pela internet de forma oficial?",
+  "content": "Resposta direta: procure a partida na agenda e confirme a grade; matriz por tipo de acesso e restrições.",
+  "href": "/onde-assistir/",
+  "anchor": "Onde assistir futebol ao vivo: TV e streaming"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/onde-assistir/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 3,
+  "component": "Link contextual",
+  "question": "Há jogo hoje sem transmissão confirmada?",
+  "content": "Responder rapidamente o que acontece na data de Brasília e onde assistir legalmente.",
+  "href": "/jogos-hoje/",
+  "anchor": "jogos de hoje"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 4,
+  "component": "Link contextual",
+  "question": "Quais canais têm sinal gratuito?",
+  "content": "Organizar emissoras e serviços por modalidade de acesso, sem replicar players.",
+  "href": "/canais/",
+  "anchor": "canais de futebol"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 5,
+  "component": "Link contextual",
+  "question": "Como diferenciar as divisões?",
+  "content": "Ajudar a localizar competições por país, divisão ou categoria.",
+  "href": "/campeonatos/",
+  "anchor": "campeonatos de futebol"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 6,
+  "component": "Link contextual",
+  "question": "O canal listado garante transmissão?",
+  "content": "Tornar verificável a metodologia que sustenta agenda e cobertura.",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/onde-assistir/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Como ver futebol pela internet de forma oficial?; O canal pode mudar?; É sempre gratuito?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ },
+ {
+  "page": "/apostas/",
+  "order": 1,
+  "component": "H1 / resposta direta",
+  "question": "Apostas de quota fixa e loterias são a mesma coisa?",
+  "content": "Resumo datado do quadro legal, link ao texto da norma e atalhos para restituições e segurança.",
+  "href": "/apostas/",
+  "anchor": "Apostas no Brasil: legislação, riscos e direitos"
+ },
+ {
+  "page": "/apostas/",
+  "order": 2,
+  "component": "Filtros e navegação",
+  "question": "Como localizar item específico?",
+  "content": "Filtros úteis por data / região / tipo / tema conforme a entidade; estados vazios; sem facetas indexáveis",
+  "href": "/apostas/",
+  "anchor": "Filtrar resultados"
+ },
+ {
+  "page": "/apostas/",
+  "order": 3,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "Uma antiga autorização continua válida?",
+  "content": "Responder o status institucional das antigas plataformas, sem ranking ou indicação de operador.",
+  "href": "/apostas/casas-de-apostas/",
+  "anchor": "casas de apostas no Brasil"
+ },
+ {
+  "page": "/apostas/",
+  "order": 4,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "MP é o mesmo que lei definitiva?",
+  "content": "Explicar escopo e tramitação da MP sem substituir orientação jurídica.",
+  "href": "/apostas/legislacao/",
+  "anchor": "lei das apostas 2026"
+ },
+ {
+  "page": "/apostas/",
+  "order": 5,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "Uma lista de 2025 representa o cenário atual?",
+  "content": "Ensinar leitura crítica de listas antigas sem criar catálogo de operadores.",
+  "href": "/apostas/bets-autorizadas/",
+  "anchor": "bets autorizadas Brasil"
+ },
+ {
+  "page": "/apostas/",
+  "order": 6,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "Há prazo atualizado para devolução?",
+  "content": "Orientar leitura dos procedimentos oficiais de restituição sem solicitar dados ou executar transações.",
+  "href": "/apostas/saldos-e-restituicoes/",
+  "anchor": "saldo em bet devolução"
+ },
+ {
+  "page": "/apostas/",
+  "order": 7,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "É seguro compartilhar código de acesso?",
+  "content": "Ajudar o leitor a reconhecer fraude e proteger dados pessoais.",
+  "href": "/apostas/fraudes-e-golpes/",
+  "anchor": "golpe casa de apostas"
+ },
+ {
+  "page": "/apostas/",
+  "order": 8,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "O que fazer se o hábito prejudica a rotina?",
+  "content": "Informar riscos e caminhos de apoio com linguagem não estigmatizante.",
+  "href": "/apostas/jogo-responsavel/",
+  "anchor": "riscos das apostas esportivas"
+ },
+ {
+  "page": "/apostas/",
+  "order": 9,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "Cotação era uma garantia?",
+  "content": "Definir cotação como conceito histórico e estatístico, sem ensinar seleção ou execução de apostas.",
+  "href": "/apostas/odds/",
+  "anchor": "o que são odds"
+ },
+ {
+  "page": "/apostas/",
+  "order": 10,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "A página oferece códigos de bônus?",
+  "content": "Responder intenção histórica sobre bônus sem promoção, códigos ou mecanismo de resgate.",
+  "href": "/apostas/bonus/",
+  "anchor": "bônus de apostas Brasil"
+ },
+ {
+  "page": "/apostas/",
+  "order": 11,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "É necessário pagar taxa para liberar saldo?",
+  "content": "Explicar proteção financeira e o contexto regulatório sem instruir depósitos.",
+  "href": "/apostas/pagamentos-e-pix/",
+  "anchor": "Pix em casas de apostas legislação"
+ },
+ {
+  "page": "/apostas/",
+  "order": 12,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "Um APK recebido por mensagem é confiável?",
+  "content": "Informar riscos de apps antigos e falsas atualizações, sem encaminhar instalação.",
+  "href": "/apostas/aplicativos/",
+  "anchor": "aplicativos de apostas Brasil"
+ },
+ {
+  "page": "/apostas/",
+  "order": 13,
+  "component": "Card / diretório: Apostas (informativo)",
+  "question": "A proibição abrange toda loteria?",
+  "content": "Distinguir categorias jurídicas sem recomendar modalidade.",
+  "href": "/apostas/loterias-e-quota-fixa/",
+  "anchor": "loterias e apostas de quota fixa"
+ },
+ {
+  "page": "/apostas/",
+  "order": 1000,
+  "component": "FAQ e fontes",
+  "question": "O que ainda preciso confirmar?",
+  "content": "Apostas de quota fixa e loterias são a mesma coisa?; Onde conferir a norma vigente?; Como consultar informações de devolução?; data real de atualização",
+  "href": "/fontes/",
+  "anchor": "Fontes e metodologia"
+ }
+]

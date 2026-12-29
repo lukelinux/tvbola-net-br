@@ -1,0 +1,88 @@
+{
+  "path": "/times/guarani/",
+  "lead": "Quando o Guarani tiver partida confirmada, a ficha abaixo mostra data, horário de Brasília, adversário, competição e mando. Se ela disser que não há jogo confirmado, partida e canal ainda não foram anunciados por fonte oficial. O calendário pode ser conferido nos canais oficiais do Bugre, na Federação Paulista de Futebol e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Guarani Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Campinas (SP)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1911"
+    },
+    {
+      "label": "Apelido",
+      "value": "Bugre"
+    },
+    {
+      "label": "Título nacional histórico",
+      "value": "Campeonato Brasileiro de 1978"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Dérbi Campineiro, contra a Ponte Preta"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Guarani?",
+      "body": "Sem confirmação oficial, a ficha não mostra nenhuma data. O aviso de jogo não confirmado é a resposta honesta enquanto a tabela não estiver publicada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com a partida confirmada, a ficha mostra a data, o horário de Brasília, o adversário, a competição e o mando, além da fonte. Campinas usa o horário de Brasília, então o horário exibido é o mesmo do estádio.\n\nUm detalhe útil: tabelas de competições nacionais costumam sair com datas-base, e o detalhamento de dia e hora vem depois. Até lá, o jogo pode não aparecer na ficha. Para o panorama da rodada, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Guarani ao vivo?",
+      "body": "O painel acima mostra o canal somente quando há confirmação para aquela partida. Painel vazio não significa que o jogo não será exibido, apenas que ainda não há comprovação.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O Guarani já passou por diferentes séries do Brasileiro, e o tipo de transmissão muda com a série. Nas divisões inferiores, é comum a exibição ficar dividida entre plataformas de streaming, canais pagos e jogos sem transmissão. O estadual segue o contrato da FPF.\n\nRoteiro de checagem:\n\n1. anúncio oficial do Guarani ou do detentor dos direitos;\n2. grade oficial da emissora ou plataforma indicada;\n3. condições de acesso: aberto, pago ou plano específico.\n\nVeja também [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/). Links piratas são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Guarani",
+      "body": "O ano do Bugre começa, em geral, pelo [Campeonato Paulista](/campeonatos/paulistao/), organizado pela FPF; a divisão estadual também depende do resultado da edição anterior. Depois vem o Campeonato Brasileiro, na série vigente, que pode ser conferida nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) ou na tabela da CBF.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de vaga de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Guarani",
+      "body": "O Guarani é o único clube do interior paulista campeão brasileiro, com o título de 1978, um dado histórico que ajuda a explicar a dimensão da torcida. O clássico tradicional é o Dérbi Campineiro, contra a [Ponte Preta](/times/ponte-preta/), disputado quando os dois clubes estão na mesma competição.\n\nAs cores são o verde e o branco. O clube costuma mandar jogos no Estádio Brinco de Ouro da Princesa, em Campinas, mas confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Guarani hoje?",
+      "a": "A ficha do próximo jogo responde: partida com a data de hoje indica jogo confirmado por fonte oficial. Se a ficha mostrar o aviso de jogo não confirmado, não há partida do Guarani anunciada para hoje. Os canais oficiais do clube trazem alterações de última hora."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Guarani?",
+      "a": "Depende do anúncio oficial. Quando o detentor dos direitos ou o clube divulga a transmissão, o painel de transmissões confirmadas mostra o canal e a fonte. Os direitos variam por competição, série e fase, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar Guarani quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Guarani, que costumam publicar escalação e atualizações. Confirme data e local na tabela da FPF ou da CBF e procure narração em rádios com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

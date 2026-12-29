@@ -1,0 +1,93 @@
+{
+  "path": "/times/nacional-uru/",
+  "lead": "O calendário do **Nacional** de Montevidéu, o Bolso, está no site oficial do Club Nacional de Football e na AUF; os jogos continentais, na CONMEBOL. Quando houver confirmação, a ficha abaixo traz data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Nacional de Football"
+    },
+    {
+      "label": "Cidade",
+      "value": "Montevidéu, Uruguai"
+    },
+    {
+      "label": "Fundação",
+      "value": "1899"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Bolso, Tricolor"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Gran Parque Central"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clássico uruguaio (contra o Peñarol)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Nacional?",
+      "body": "Atenção ao nome: esta página é do Nacional do Uruguai, não de clubes homônimos de outros países. Quando houver partida confirmada, a ficha acima mostra data, horário de Brasília, adversário, competição, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Nacional costuma mandar seus jogos no Gran Parque Central, em Montevidéu, estádio histórico ligado à primeira Copa do Mundo, de 1930. Clássicos e jogos de maior público podem ir para o Estadio Centenario, então confirme o local na comunicação oficial. A AUF fixa dia e hora das rodadas e pode alterá-los."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Nacional ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há anúncio oficial para o jogo do Nacional no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Campeonato uruguaio e torneios da CONMEBOL são negociados separadamente e mudam por edição e território:\n\n1. procure o anúncio de direitos da emissora ou plataforma;\n2. confira a grade oficial do dia;\n3. veja se é preciso assinatura ou plano.\n\nMais detalhes em [onde assistir futebol](/onde-assistir/) e na lista de [canais de futebol](/canais/). Sinais não oficiais e IPTV pirata são ilegais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Nacional",
+      "body": "O Nacional disputa tradicionalmente o campeonato uruguaio da primeira divisão, organizado pela AUF. Quando se classifica na edição vigente, participa da [Copa Libertadores](/campeonatos/libertadores/) ou da [Copa Sul-Americana](/campeonatos/sul-americana/), da CONMEBOL; confirme no site da confederação.\n\nOs horários do TVBola ficam em horário de Brasília (America/Sao_Paulo). Montevidéu costuma estar no mesmo horário de Brasília; mesmo assim, use a ficha como referência.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Nacional",
+      "body": "O **clássico uruguaio**, contra o [Peñarol](/times/penarol/), divide Montevidéu há mais de um século. O apelido Bolso vem do bolso que aparecia na camisa do clube, e Tricolor das cores branco, azul e vermelho.\n\n| Para quê | Fonte |\n| --- | --- |\n| Calendário do clube | Site oficial do Nacional |\n| Campeonato uruguaio | AUF |\n| Torneios continentais | CONMEBOL |\n\nVeja também [jogos de hoje](/jogos-hoje/) e [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Nacional hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Sem confirmação, consulte o site oficial do Nacional ou o calendário da AUF."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Nacional?",
+      "a": "A transmissão depende do detentor dos direitos da competição no Brasil naquela edição. Confirme pelo comunicado oficial e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar Nacional quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Nacional, a AUF para tabela e resultados e a CONMEBOL em jogos continentais."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club Nacional de Football",
+      "url": "https://nacional.uy/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Asociación Uruguaya de Fútbol (AUF)",
+      "url": "https://www.auf.org.uy/",
+      "supports": "campeonato uruguaio e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "path": "/canais/globo/",
+  "lead": "A TV Globo é uma rede de TV aberta: o sinal pode ser recebido sem custo com antena, mas o jogo exibido depende do evento e da sua região, porque as afiliadas regionais montam parte da grade. Para saber se uma partida passa na Globo, confira a programação oficial da emissora da sua cidade e o anúncio do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Rede de TV aberta"
+    },
+    {
+      "label": "Grupo",
+      "value": "Grupo Globo"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Antena (sinal digital), parabólica, operadoras de TV paga e canais digitais do grupo"
+    },
+    {
+      "label": "Alcance",
+      "value": "Nacional, por emissoras próprias e afiliadas regionais"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de TV Globo?",
+      "body": "A programação da TV Globo é publicada pela própria rede e pelas afiliadas, e a versão que vale para você é a da emissora que cobre sua cidade. No Rio Grande do Sul, por exemplo, quem exibe o sinal da rede é a RBS TV; no Paraná, a RPC. Em dias de futebol, a grade pode mudar com pouca antecedência, por isso vale abrir a programação no próprio dia.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a TV Globo: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de TV Globo?",
+      "body": "Cada página explica quem organiza o torneio e onde conferir o detentor dos direitos:\n\n- [Brasileirão Série A](/campeonatos/brasileirao-serie-a/)\n- [Copa do Brasil](/campeonatos/copa-do-brasil/)\n- [Copa Libertadores](/campeonatos/libertadores/)\n- [Seleção Brasileira](/campeonatos/selecao-brasileira/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Na TV aberta não existe plano para receber o sinal pela antena. A variável principal é a praça: uma afiliada pode exibir um jogo do estadual local enquanto outra região vê uma partida diferente no mesmo horário. Versões digitais da programação, nos apps do grupo, podem exigir login e seguem regras próprias de disponibilidade por região."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar TV Globo oficialmente no Brasil?",
+      "body": "Há três caminhos oficiais. O primeiro é a antena: o sinal digital da Globo é captado em boa parte do país, e a parabólica atende áreas sem cobertura terrestre. O segundo são as operadoras de TV por assinatura, que incluem o sinal da afiliada local. O terceiro são os canais digitais do Grupo Globo, como o [Globoplay](https://globoplay.globo.com/), cuja oferta de sinal ao vivo deve ser conferida na central de ajuda do serviço.\n\nPara comparar TV Globo com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes do jogo, confirme estes pontos:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Sinal na sua cidade | Site da emissora ou da afiliada local e sintonia da antena |\n| Jogo exibido na sua praça | Programação regional publicada para o dia |\n| Versão digital | App ou site oficial, que pode pedir login e ter limite territorial |\n| Mudança de horário | Grade atualizada perto do início da partida |\n\nEm caso de divergência entre fontes, vale a mais recente publicada pelo organizador ou pela emissora. Sinais não oficiais e IPTV pirata são ilegais e inseguros: o caminho legal é sempre o sinal da própria emissora, por antena, operadora ou canal digital oficial. Para saber quais fontes contam como oficiais, veja [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "TV Globo tem transmissão gratuita?",
+      "a": "Sim, o sinal aberto da TV Globo é recebido sem custo com antena ou parabólica. Isso não garante que um jogo específico vá passar na sua região: cada afiliada monta parte da grade. Assistir pelos apps do grupo pode exigir cadastro, login ou assinatura, conforme o serviço."
+    },
+    {
+      "q": "Como descobrir se TV Globo mostra um jogo específico?",
+      "a": "Procure a partida na [agenda de jogos de hoje](/jogos-hoje/) e veja se há canal confirmado. Em seguida, abra a programação oficial de TV Globo e o comunicado do organizador da competição. Se as duas fontes coincidirem, a informação é sólida; se divergirem, prevalece o anúncio mais recente de quem detém os direitos."
+    },
+    {
+      "q": "O acesso de TV Globo é igual em todas as regiões?",
+      "a": "Não. A Globo trabalha com emissoras próprias e afiliadas, e partidas regionais costumam ser exibidas só para o estado ou a praça interessada. Em um mesmo horário, regiões diferentes podem ver jogos diferentes. Consulte sempre a programação da emissora que cobre sua cidade."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Portal globo.com (Grupo Globo)",
+      "url": "https://www.globo.com/",
+      "supports": "portal oficial do Grupo Globo e acesso à programação"
+    },
+    {
+      "label": "Globoplay",
+      "url": "https://globoplay.globo.com/",
+      "supports": "serviço oficial de streaming do Grupo Globo"
+    }
+  ]
+}

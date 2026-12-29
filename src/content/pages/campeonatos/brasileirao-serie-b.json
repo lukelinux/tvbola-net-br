@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/brasileirao-serie-b/",
+  "lead": "Os próximos jogos do Brasileirão Série B entram na agenda do TVBola apenas depois de publicados no calendário oficial da CBF, com horário de Brasília. Sem confirmação oficial de transmissão, a partida fica marcada como “transmissão ainda não confirmada”. Na segunda divisão, a briga pelo acesso à Série A costuma ir até as últimas rodadas.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional (Brasil)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 2ª divisão"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Brasileirão Série B?",
+      "body": "Acima aparecem os confrontos da segundona que já saíram no detalhamento da CBF. A competição costuma ocupar praticamente o ano inteiro, com rodadas que começam na sexta e terminam na segunda-feira à noite. Cada item mostra rodada, mandante, visitante, cidade e horário de Brasília. Se a lista estiver vazia, ainda não há jogo validado; o panorama do dia fica em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A CBF publica a tabela da Série B com a sequência de rodadas e, em blocos, define datas e horários. Como vários clubes também disputam estaduais, Copa do Brasil ou Copa do Nordeste, mudanças são frequentes no início da temporada. Conferimos cada jogo no documento oficial antes de marcá-lo como confirmado, conforme descrito em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Brasileirão Série B no Brasil?",
+      "body": "O painel de transmissões só exibe canal com comprovação. Na Série B, a exibição costuma combinar canais pagos, streaming e, em alguns jogos, TV aberta, e a divisão pode mudar de uma temporada para outra. Para entender o que cada serviço oferece, veja [ESPN](/canais/espn/), [Disney+](/canais/disney-plus/), [RedeTV!](/canais/redetv/) e [Canal GOAT](/canais/canal-goat/). O detentor da Série B na temporada só vale depois do anúncio oficial.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "O que verificar: se o jogo do seu clube está no pacote que você assina, se a exibição na TV aberta vale para a sua região e se o aplicativo funciona fora do país. Torcedores de clubes do Norte e do Nordeste às vezes encontram grade regional diferente da nacional. Evite sinais piratas: são ilegais e inseguros. Mais orientações em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Brasileirão Série B?",
+      "body": "A Série B é a segunda divisão nacional masculina, organizada pela CBF. Nas edições recentes, o regulamento previu 20 clubes em pontos corridos, com turno e returno. O interesse da tabela fica concentrado nas duas pontas: os mais bem colocados sobem para a Série A e os últimos caem para a Série C. Nas temporadas recentes, foram quatro vagas de acesso e quatro de rebaixamento.\n\nA divisão reúne clubes de quase todas as regiões do país, com viagens longas e sequências de jogos apertadas. A composição muda todo ano, porque recebe os rebaixados da Série A e os promovidos da Série C. Quantidade de vagas, critérios de desempate e datas devem ser conferidos no regulamento da edição vigente.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Profissional masculino, 2ª divisão nacional |\n| Formato de referência | Pontos corridos, turno e returno (edições recentes) |\n| O que está em jogo | Acesso à Série A e rebaixamento à Série C |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Brasileirão Série B",
+      "body": "A classificação da Série B é uma tabela única, mas a leitura útil é por faixas: zona de acesso no topo e zona de rebaixamento no fim. O painel acima mostra pontos, jogos, saldo e a data da atualização, destacando essas faixas conforme o regulamento. Para conferir a situação de um clube, consulte a página dele na lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Brasileirão Série B?",
+      "a": "O TVBola ainda não comprovou nenhum canal para a edição em curso. A segunda divisão costuma ter cobertura repartida entre serviços pagos, streaming e eventual TV aberta, e o arranjo pode mudar a cada temporada. Confira o comunicado do detentor dos direitos e a grade oficial na semana da rodada; quando houver prova, o canal aparecerá no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Brasileirão Série B?",
+      "a": "A tabela oficial e o regulamento estão no [site oficial da CBF](https://www.cbf.com.br/). Na Série B, preste atenção às faixas de acesso e de rebaixamento previstas no regulamento do ano, porque é nelas que se concentra a disputa. Para ver o desempenho de um clube específico, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Brasileirão Série B está em Brasília?",
+      "a": "Sim. Todos os horários do TVBola estão em Brasília. A Série B costuma ter partidas em estados com fuso diferente, como os da região Norte e do Centro-Oeste; nesses casos, o horário exibido continua sendo o de Brasília, não o local. Confirme mudanças de última hora no detalhamento da CBF."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

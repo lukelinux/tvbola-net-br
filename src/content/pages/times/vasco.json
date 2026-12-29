@@ -1,0 +1,89 @@
+{
+  "path": "/times/vasco/",
+  "lead": "Para saber quando o Cruzmaltino joga, o caminho mais seguro é o calendário oficial do Vasco da Gama, junto com as tabelas da CBF e da FERJ. Quando a partida for publicada, a ficha desta página mostra data, horário de Brasília, adversário e o canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club de Regatas Vasco da Gama"
+    },
+    {
+      "label": "Cidade",
+      "value": "Rio de Janeiro (RJ)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1898"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Gigante da Colina, Cruzmaltino"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "FERJ"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Vasco da Gama?",
+      "body": "Olhe primeiro para a ficha acima. Ela responde de uma vez à pergunta \"quando o Vasco joga?\" com dados confirmados, sem horário provisório que pode mudar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida for confirmada, você verá quatro informações principais. A **data** e o **horário de Brasília**, que podem ser alterados pelo organizador; o **adversário** e a **rodada**, tirados da tabela oficial; a **competição**, que deve ser conferida na edição vigente; e o **mando**. O Vasco costuma receber adversários em São Januário, na Zona Norte do Rio, mas jogos de maior público podem ser levados a outro estádio. Por isso o local aparece sempre como informação da partida, não do clube."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Vasco da Gama ao vivo?",
+      "body": "Quem procura onde assistir o Vasco da Gama ao vivo precisa saber que a resposta muda conforme o torneio. O painel acima só mostra emissora ou plataforma quando há confirmação oficial para aquele jogo específico.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Antes de assinar qualquer serviço, confira três pontos:\n\n1. **Quem tem os direitos**: a grade oficial da emissora ou do streaming precisa listar o jogo.\n2. **Tipo de acesso**: TV aberta, TV paga, streaming por assinatura ou pay-per-view.\n3. **Abrangência**: algumas exibições valem só para certas regiões.\n\nLinks e listas de IPTV pirata são ilegais e podem roubar dados. Para entender a diferença entre os formatos legais, veja o guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Vasco da Gama",
+      "body": "Na maior parte das temporadas, o calendário vascaíno começa pelo estadual e segue com as competições nacionais. A divisão do Brasileirão em que o clube joga deve ser verificada a cada ano nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). A [Copa do Brasil](/campeonatos/copa-do-brasil/) e o [Campeonato Carioca](/campeonatos/carioca/), organizado pela FERJ, completam o quadro mais comum. A tabela oficial de cada torneio é a referência final.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Vasco da Gama",
+      "body": "O **Clássico dos Milhões**, contra o [Flamengo](/times/flamengo/), é a rivalidade mais famosa do Gigante da Colina. Os duelos com o [Fluminense](/times/fluminense/) e com o [Botafogo](/times/botafogo/) completam os grandes clássicos do Rio. Em semanas de clássico, mudanças de estádio e de horário são frequentes; a ficha do próximo jogo é atualizada quando a mudança é publicada oficialmente.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Vasco da Gama hoje?",
+      "a": "Se houver, ela aparece na ficha do topo com data, horário de Brasília e competição. Se não houver partida listada, confira o site oficial do Vasco e a tabela do organizador."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Vasco da Gama?",
+      "a": "Cada competição tem seu acordo de transmissão, então a resposta depende da edição vigente. O canal aparece aqui depois de confirmado na programação oficial da emissora ou em comunicado do clube."
+    },
+    {
+      "q": "Como acompanhar Vasco da Gama quando não há transmissão confirmada?",
+      "a": "Use os canais oficiais do clube, a tabela da CBF ou da FERJ e a cobertura de rádios esportivas. Aplicativos oficiais das competições costumam ter lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club de Regatas Vasco da Gama",
+      "url": "https://vasco.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação de Futebol do Estado do Rio de Janeiro (FERJ)",
+      "url": "https://www.fferj.com.br/",
+      "supports": "organização do Campeonato Carioca e tabelas estaduais"
+    }
+  ]
+}

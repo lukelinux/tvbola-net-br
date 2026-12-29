@@ -1,0 +1,85 @@
+{
+  "path": "/apostas/bets-autorizadas/",
+  "lead": "Listas de bets autorizadas publicadas até setembro de 2026 mostram quem tinha permissão da Secretaria de Prêmios e Apostas naquela época. Segundo o texto da MP 1.394/2026, consultado em 29/12/2026, essas autorizações foram extintas e a atividade de quota fixa passou a ser proibida no país. Uma lista antiga é registro histórico, não prova de que uma empresa pode funcionar hoje.",
+  "facts": [
+    {
+      "label": "Órgão que concedia autorizações",
+      "value": "Secretaria de Prêmios e Apostas (SPA/MF)"
+    },
+    {
+      "label": "Exigência histórica",
+      "value": "Desde 01/01/2025, só empresas autorizadas podiam operar nacionalmente"
+    },
+    {
+      "label": "Situação pela MP 1.394/2026",
+      "value": "Autorizações extintas; novos pedidos vedados"
+    },
+    {
+      "label": "Tramitação (consulta em 29/12/2026)",
+      "value": "MP aguardando instalação da comissão mista"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Por que listas de bets autorizadas podem estar desatualizadas?",
+      "body": "Porque o fundamento delas deixou de existir. Entre 2025 e setembro de 2026, a SPA mantinha o regime de autorização previsto na Lei 14.790/2023. Segundo a [página da secretaria](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa), cada autorização permitia até três marcas, cada uma com site próprio no domínio \".bet.br\".\n\nO texto da MP 1.394/2026 extinguiu essas autorizações no prazo de 30 dias da publicação e impediu novos pedidos; os que estavam em análise perderam o objeto. Qualquer lista feita antes disso, por mais oficial que tenha sido, retrata um momento que já passou.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "As afirmações foram conferidas em 29/12/2026 no [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), na [tramitação da MP no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) e na [página da SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa). A MP ainda pode ser alterada ou perder a eficácia no Congresso; o status de qualquer empresa deve ser conferido na fonte oficial na data da consulta."
+        }
+      ]
+    },
+    {
+      "heading": "Como distinguir status histórico e vigente?",
+      "body": "Faça três perguntas a qualquer informação sobre autorização:\n\n1. **Qual é a data?** Antes de 25/09/2026, \"autorizada\" significava permissão vigente; depois, não.\n2. **Qual é a fonte?** Só a SPA concedia autorizações federais. Blogs, anúncios e perfis em redes sociais não são fonte.\n3. **O que diz a norma hoje?** Pelo texto da MP, a atividade está proibida para todos, autorizados ou não.",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "| Informação | Natureza | Como tratar |\n|---|---|---|\n| Lista de autorizadas de 2025 | Histórica | Contexto do mercado anterior à MP |\n| Portaria de autorização de uma empresa | Histórica | Prova de operação legal no período |\n| \"Selo\" de autorização exibido em site hoje | Suspeita | Não comprova permissão atual |\n| Texto da MP e tramitação | Vigente | Referência para o status atual |\n\nA explicação do regime anterior e do atual está em [lei das apostas 2026](/apostas/legislacao/) e em [casas de apostas no Brasil](/apostas/casas-de-apostas/)."
+        }
+      ]
+    },
+    {
+      "heading": "Que informações oficiais consultar?",
+      "body": "As referências públicas são:\n\n- o [texto da MP 1.394/2026](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), que define a proibição e a extinção das autorizações;\n- a [página da MP no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871), que mostra se a norma foi aprovada, alterada ou perdeu a validade;\n- a [página da SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa), onde a secretaria publica avisos e atos;\n- o Sistema de Gestão de Apostas (Sigap), usado pela SPA e citado na MP para o envio de dados pelas operadoras no encerramento.\n\nO Sigap é um sistema de gestão do governo, não um serviço de consulta para apostadores.",
+      "subsections": []
+    },
+    {
+      "heading": "Como identificar páginas enganosas?",
+      "body": "Alguns sinais de página enganosa:\n\n- afirma que uma empresa \"continua autorizada\" sem citar ato oficial posterior à MP;\n- usa brasão, nome ou cores de órgãos públicos em domínio que não é gov.br;\n- mistura \"lista oficial\" com convite para criar conta, transferir dinheiro ou baixar aplicativo;\n- promete que o site \"voltou a ser liberado\" sem link para norma ou tramitação;\n- pede CPF, senha ou código recebido por SMS para \"consultar\" a situação.\n\nAo encontrar uma dessas situações, não informe dados. Veja como agir em [golpe casa de apostas](/apostas/fraudes-e-golpes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Uma lista de 2025 representa o cenário atual?",
+      "a": "Não. Uma lista de 2025 mostra quais empresas tinham autorização da SPA naquele ano. Pelo texto da MP 1.394/2026, essas autorizações foram extintas e a atividade passou a ser proibida. A lista serve como registro histórico; o cenário atual deve ser conferido no texto da MP e na tramitação no Congresso."
+    },
+    {
+      "q": "Domínio antigo prova autorização?",
+      "a": "Não. Um domínio \".bet.br\" ou um endereço que funcionou no passado não comprova autorização vigente. Domínios podem ser mantidos, vendidos ou imitados por terceiros. Pelo texto da MP, as autorizações foram extintas; qualquer site que ainda aceite apostas está fora do que a norma permite."
+    },
+    {
+      "q": "Onde verificar alterações regulatórias?",
+      "a": "Na [página de tramitação do Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871), que registra votações, emendas e prazos, e no texto da norma publicado pelo Planalto. A SPA/MF publica avisos e atos complementares na sua página oficial. Anote a data de cada consulta."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    }
+  ]
+}

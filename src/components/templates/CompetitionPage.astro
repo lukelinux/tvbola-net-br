@@ -1,0 +1,48 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import FixtureList from '../FixtureList.astro';
+import EmptyState from '../EmptyState.astro';
+import { upcoming, forCompetition, channelLabel } from '../../utils/fixtures';
+import { entityName, slugOf } from '../../utils/routes';
+import { SITE } from '../../data/site';
+import { graph, organization, website, webPage, sportsEvent } from '../../utils/schema';
+import { teamLabel } from '../../utils/fixtures';
+import { competitionLogo } from '../../utils/logos';
+import type { PageContent, RouteDef } from '../../types';
+
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const slug = slugOf(route.path);
+const name = entityName(route);
+const games = upcoming(forCompetition(slug));
+const lastVerified = games.map((g) => g.verifiedAt).sort().at(-1) ?? null;
+const channels = [...new Map(games.flatMap((f) => f.broadcasts.filter((b) => b.confirmed)).map((b) => [b.channel ?? b.name, b])).values()];
+const jsonLd = graph([
+  organization(), website(),
+  webPage(route, {
+    dateModified: lastVerified ?? SITE.contentPreparedAt,
+    itemList: games.map((f) => ({ name: `${teamLabel(f.home).name} x ${teamLabel(f.away).name}` })),
+  }),
+  ...games.slice(0, 20).map(sportsEvent),
+]);
+---
+<ArticleLayout route={route} content={content} jsonLd={jsonLd} factsTitle={`Ficha: ${name}`} factsImage={competitionLogo(slug)} dataVerifiedAt={lastVerified}>
+  <div slot="m0" class="panel">
+    <p class="panel-title">Próximos jogos</p>
+    <FixtureList fixtures={games} emptyTitle={`Nenhuma partida de ${name} publicada no momento`} groupByDate limit={30} />
+  </div>
+  <div slot="m1" class="panel">
+    <p class="panel-title">Transmissões confirmadas nesta edição</p>
+    {channels.length ? (
+      <ul>{channels.map((b) => { const ch = channelLabel(b.channel, b.name); return <li>{ch.href ? <a href={ch.href}>{ch.name}</a> : ch.name}{b.scope && ` (${b.scope})`} · fonte: <a href={b.source.url} rel="noopener external" class="ext">{b.source.label}</a></li>; })}</ul>
+    ) : (
+      <EmptyState title="Nenhuma transmissão publicada">Os canais aparecem aqui assim que forem anunciados para cada rodada.</EmptyState>
+    )}
+  </div>
+  {(
+    <div slot="m3" class="panel">
+      <p class="panel-title">Tabela e fases</p>
+      <EmptyState title="Classificação">Consulte a tabela atualizada no site oficial do organizador.</EmptyState>
+    </div>
+  )}
+</ArticleLayout>

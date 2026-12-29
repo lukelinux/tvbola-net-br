@@ -1,0 +1,89 @@
+{
+  "path": "/times/chelsea/",
+  "lead": "O Chelsea ainda não tem jogo confirmado na agenda, e nenhum canal no Brasil anunciou a próxima partida. Assim que houver confirmação oficial, a ficha acima mostra data, horário de Brasília e adversário. Para conferir desde já, use o [site oficial do Chelsea FC](https://www.chelseafc.com/) e a tabela da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Chelsea Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Londres (oeste), Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1905"
+    },
+    {
+      "label": "Apelido",
+      "value": "Blues"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Chelsea?",
+      "body": "Sem confirmação, a ficha acima informa que não há jogo do Chelsea. Ela volta a ser preenchida assim que o clube ou o organizador publicar a partida.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Os Blues costumam dividir a agenda entre o campeonato inglês, as copas nacionais e, quando classificados, os torneios da UEFA. Datas de copa e de competições europeias dependem de sorteios e de fases anteriores, então podem surgir em cima da hora.\n\nTodos os horários da agenda estão em Brasília. O Reino Unido muda o relógio no horário de verão europeu; o Brasil não. A diferença entre Londres e Brasília, portanto, varia ao longo do ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Chelsea ao vivo?",
+      "body": "Não há canal confirmado para o próximo jogo do Chelsea. O painel de transmissões só lista emissora ou plataforma com confirmação oficial para aquela partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Dicas práticas para achar o jogo de forma legal:\n\n1. Identifique a competição na ficha do jogo.\n2. Consulte a grade oficial dos serviços com direitos daquele torneio no Brasil.\n3. Veja se o acesso é aberto, pago ou por streaming e se seu plano inclui o jogo.\n\nEm [canais de futebol](/canais/) você entende a diferença entre os tipos de acesso. Evite sinais não oficiais: são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Chelsea",
+      "body": "O Chelsea disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. Torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação e devem ser checados no site da [UEFA](https://www.uefa.com/) em cada temporada.\n\nO clube costuma mandar jogos em Stamford Bridge, no oeste de Londres.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Chelsea",
+      "body": "Londres tem vários clubes na elite, e o Chelsea não tem um único rival oficial: os clássicos londrinos contra [Arsenal](/times/arsenal/), [Tottenham](/times/tottenham/) e outros vizinhos costumam ser os jogos mais esperados pela torcida.\n\nNo dia da partida, a lista de [jogos de hoje](/jogos-hoje/) mostra o horário já convertido.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Chelsea hoje?",
+      "a": "Veja a ficha no início da página: se houver jogo confirmado para hoje, ele aparece ali em horário de Brasília. Se a ficha estiver vazia, confira o calendário oficial do Chelsea."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Chelsea?",
+      "a": "Ainda não há canal confirmado. O canal depende da competição e dos direitos vigentes no Brasil. Quando houver confirmação, o painel de transmissões mostra o canal e a fonte."
+    },
+    {
+      "q": "Como acompanhar Chelsea quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e o app oficiais do Chelsea e as centrais de jogos da Premier League e da UEFA, que trazem escalações, placar e melhores momentos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Chelsea FC",
+      "url": "https://www.chelseafc.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

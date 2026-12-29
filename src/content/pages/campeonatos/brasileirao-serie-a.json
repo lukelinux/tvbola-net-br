@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/brasileirao-serie-a/",
+  "lead": "O TVBola lista os próximos jogos do Brasileirão Série A somente depois que a rodada aparece no calendário oficial da CBF, sempre em horário de Brasília. Se nenhuma partida estiver validada, a página diz isso com clareza; e, sem canal comprovado, cada jogo aparece como “transmissão ainda não confirmada”. Tabela e regulamento da edição vigente ficam no site da CBF, onde também saem as mudanças de data.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Nacional (Brasil)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino, 1ª divisão"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da CBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Brasileirão Série A?",
+      "body": "As partidas listadas acima seguem a tabela básica que a CBF divulga antes da temporada, mas só ganham horário depois do detalhamento oficial. Com 38 rodadas nas edições recentes, é comum ver jogos distantes ainda sem hora definida. Cada item traz mandante, visitante, rodada, estádio e fonte. Para cruzar com outras competições do dia, abra os [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "Na Série A, a CBF costuma detalhar algumas rodadas de cada vez, encaixando dia e horário conforme grade de TV, segurança e compromissos dos clubes na Libertadores, na Sul-Americana e na Copa do Brasil. Uma mesma rodada pode ser espalhada por vários dias. Só tratamos como confirmada a data publicada no detalhamento. Os critérios estão em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Brasileirão Série A no Brasil?",
+      "body": "Vazio, o painel acima quer dizer uma coisa: nenhum canal foi comprovado para os jogos listados. Na primeira divisão, a cobertura costuma se dividir entre TV aberta, canais fechados, pay-per-view e streaming, e cada rodada pode ter jogos em meios diferentes. Páginas como [TV Globo](/canais/globo/), [Premiere](/canais/premiere/), [Record](/canais/record/) e [Prime Video](/canais/prime-video/) ajudam a entender cada tipo de acesso, sem confirmar a edição atual.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Na TV aberta, cada afiliada monta a grade da sua praça: o jogo exibido em São Paulo pode não ser o mesmo exibido em Porto Alegre ou no Recife. Em pay-per-view e streaming, confira se o plano inclui o pacote do campeonato. Fora do Brasil, aplicativos nacionais costumam bloquear o sinal. IPTV pirata é ilegal e arriscada; veja alternativas oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Brasileirão Série A?",
+      "body": "O Campeonato Brasileiro Série A é a primeira divisão nacional masculina, organizada pela CBF. Nas edições recentes, o regulamento previu 20 clubes em pontos corridos, com turno e returno: cada time enfrenta todos os outros duas vezes, uma como mandante e outra como visitante, em 38 rodadas. Os quatro últimos colocados foram rebaixados para a Série B, e as primeiras posições renderam vagas em torneios da CONMEBOL.\n\nO número exato de vagas continentais depende de outros resultados da temporada, como o campeão da Copa do Brasil, e é fixado a cada ano. Critérios de desempate, datas e quantidade de vagas valem apenas para a edição descrita no regulamento específico; não presuma que repetem a temporada anterior.\n\n| Item | O que saber |\n|---|---|\n| Organizador | CBF |\n| Categoria | Profissional masculino, 1ª divisão nacional |\n| Formato de referência | Pontos corridos, turno e returno (edições recentes) |\n| Acesso e rebaixamento | Ligação com a Série B, conforme regulamento |\n| Edição vigente | Confirmar no regulamento oficial da CBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Brasileirão Série A",
+      "body": "Como é disputado em pontos corridos, o Brasileirão Série A tem uma tabela única: pontos, jogos, vitórias, empates, derrotas, gols marcados, gols sofridos e saldo. A ordem dos critérios de desempate está no regulamento da edição. O painel acima mostra a classificação com a data da última atualização. Para acompanhar um clube específico, use a lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Brasileirão Série A?",
+      "a": "Nenhum canal está confirmado pelo TVBola para a edição atual. Os direitos da elite nacional costumam ser fatiados entre TV aberta, TV fechada, pay-per-view e streaming, com divisões diferentes por clube e por rodada. O caminho seguro é conferir o anúncio oficial e a grade da emissora perto do jogo; a confirmação aparecerá no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Brasileirão Série A?",
+      "a": "Consulte a classificação no [site oficial da CBF](https://www.cbf.com.br/), junto com o regulamento da temporada. Observe a data da última atualização: partidas adiadas deixam clubes com número diferente de jogos, e isso distorce a leitura. Para comparar com outros torneios, veja o guia de [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Brasileirão Série A está em Brasília?",
+      "a": "Sim. O TVBola exibe todos os horários em Brasília (America/Sao_Paulo). Jogos em cidades com outro fuso, como Manaus ou Cuiabá, continuam listados em horário de Brasília, mesmo que o relógio local marque uma hora a menos. Como horários podem mudar por decisão da CBF, confira o detalhamento oficial da rodada."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

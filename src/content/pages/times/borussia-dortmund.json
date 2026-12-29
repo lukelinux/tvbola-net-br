@@ -1,0 +1,93 @@
+{
+  "path": "/times/borussia-dortmund/",
+  "lead": "O Borussia Dortmund ainda não tem jogo confirmado na agenda, e nenhum canal brasileiro anunciou a próxima partida. A ficha acima é preenchida com data, horário de Brasília e fonte quando houver confirmação oficial. Antes disso, consulte o [site oficial do BVB](https://www.bvb.de/) e a [Bundesliga](https://www.bundesliga.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Ballspielverein Borussia 09 e.V. Dortmund"
+    },
+    {
+      "label": "Cidade",
+      "value": "Dortmund, Renânia do Norte-Vestfália (Alemanha)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1909"
+    },
+    {
+      "label": "Apelidos",
+      "value": "BVB, Schwarzgelben (aurinegros)"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Bundesliga"
+    },
+    {
+      "label": "Clássicos",
+      "value": "Revierderby (Schalke 04) e Der Klassiker (Bayern)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Borussia Dortmund?",
+      "body": "Hoje a ficha não mostra jogo do BVB porque nenhuma partida foi confirmada por fonte oficial. Assim que houver, ela traz os dados completos.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando preenchida, a ficha mostra:\n\n- data e hora em Brasília;\n- adversário e se o jogo é em Dortmund ou fora;\n- competição e rodada ou fase;\n- fonte da confirmação.\n\nDortmund segue o horário da Europa Central, com horário de verão. Como o Brasil não muda o relógio, a diferença entre as cidades não é fixa durante o ano."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Borussia Dortmund ao vivo?",
+      "body": "Não há transmissão confirmada para o Borussia Dortmund neste momento. O painel acima só recebe canal com confirmação oficial do jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de cada competição alemã e europeia são negociados separadamente para o Brasil. Por isso, confira sempre a grade oficial no dia, o tipo de acesso (aberto, pago ou streaming) e se o seu plano inclui a partida.\n\nVeja a página de [canais de futebol](/canais/) para entender os tipos de acesso. Evite listas de IPTV pirata: são ilegais e arriscadas."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Borussia Dortmund",
+      "body": "O BVB disputa tradicionalmente a [Bundesliga](/campeonatos/bundesliga/), organizada pela DFL, e a Copa da Alemanha, da federação alemã (DFB). Torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação; confirme no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no Westfalenstadion, conhecido pelo nome comercial Signal Iduna Park e pela famosa arquibancada sul, a Gelbe Wand.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Borussia Dortmund",
+      "body": "O Revierderby, contra o Schalke 04, é o clássico da região industrial do Ruhr e só acontece quando os dois estão na mesma divisão. Der Klassiker, contra o [Bayern de Munique](/times/bayern/), é o confronto nacional de maior repercussão.\n\nPara os horários do dia, veja os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Borussia Dortmund hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se ela mostrar partida com a data de hoje, o jogo está confirmado. Se não, confira o calendário oficial do Borussia Dortmund."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Borussia Dortmund?",
+      "a": "Nenhum canal está confirmado agora. A transmissão depende da competição e dos direitos no Brasil naquela temporada. Quando houver confirmação oficial, o painel de transmissões mostrará o canal."
+    },
+    {
+      "q": "Como acompanhar Borussia Dortmund quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e o app oficiais do BVB e as centrais da Bundesliga e da UEFA para placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Borussia Dortmund",
+      "url": "https://www.bvb.de/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Bundesliga",
+      "url": "https://www.bundesliga.com/",
+      "supports": "calendário do campeonato alemão"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

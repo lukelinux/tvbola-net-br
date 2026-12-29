@@ -1,0 +1,84 @@
+{
+  "path": "/campeonatos/eliminatorias/",
+  "lead": "O TVBola mostra os jogos das Eliminatórias da Copa do Mundo quando a confederação responsável (na América do Sul, a CONMEBOL) publica datas e horários oficiais, convertidos para o horário de Brasília. As rodadas acontecem nas datas FIFA, então pode haver meses sem jogos. Sem canal comprovado, a indicação é “transmissão ainda não confirmada”.",
+  "facts": [
+    {
+      "label": "Regulamentação",
+      "value": "FIFA, com disputa organizada por cada confederação"
+    },
+    {
+      "label": "Na América do Sul",
+      "value": "CONMEBOL"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Seleções de cada continente"
+    },
+    {
+      "label": "Ciclo vigente",
+      "value": "Confirmar vagas e calendário na FIFA e na CONMEBOL"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Eliminatórias da Copa do Mundo?",
+      "body": "As eliminatórias só têm jogos nas janelas internacionais do calendário FIFA, em geral com duas rodadas por janela, separadas por poucos dias. A agenda acima mostra rodada, seleções, cidade e horário convertido para Brasília. Entre uma janela e outra, a lista fica vazia. Para os jogos de clubes hoje, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "Na América do Sul, a CONMEBOL define a ordem dos confrontos do ciclo e publica a tabela completa no início, confirmando horários e estádios perto de cada janela. Outras confederações usam sorteios de grupos e fases. Jogos em altitude e de alto risco podem ter local revisado. Conferimos tudo na fonte oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Eliminatórias da Copa do Mundo no Brasil?",
+      "body": "O painel acima fica vazio até haver canal comprovado. Os direitos dos jogos de eliminatórias costumam ser negociados de forma diferente dos de outros torneios. Na América do Sul, há casos em que a seleção mandante controla a venda, então a exibição de um jogo fora de casa pode variar. O guia de [canais de futebol](/canais/) explica os tipos de acesso.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Para jogos do Brasil, verifique se a partida está na TV aberta, na TV fechada ou em streaming, e se isso muda entre jogos em casa e fora. Para jogos de outras seleções, a exibição no Brasil pode nem existir. Não use VPN para driblar bloqueios nem IPTV pirata; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Eliminatórias da Copa do Mundo?",
+      "body": "As Eliminatórias definem quem disputa a Copa do Mundo. A FIFA fixa quantas vagas cada confederação recebe, e cada uma organiza seu próprio processo. Na América do Sul, a CONMEBOL conduz a disputa: nos ciclos recentes, as dez seleções jogaram em grupo único, todos contra todos em ida e volta, e as mais bem colocadas se classificaram diretamente, com uma vaga extra decidida em repescagem intercontinental.\n\nOutras confederações, como UEFA, CAF, AFC, CONCACAF e OFC, usam formatos próprios, com grupos e fases. Número de vagas, formato e datas variam de um ciclo para outro; confira sempre o regulamento do ciclo vigente.\n\n| Item | O que saber |\n|---|---|\n| Regulamentação geral | FIFA |\n| América do Sul | CONMEBOL; grupo único em ida e volta (ciclos recentes) |\n| Quando há jogos | Datas FIFA (janelas internacionais) |\n| Repescagem | Intercontinental, conforme regulamento do ciclo |\n| Ciclo vigente | Confirmar vagas e calendário na FIFA e na CONMEBOL |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Eliminatórias da Copa do Mundo",
+      "body": "Nas eliminatórias sul-americanas, a tabela é única, com pontos, saldo e gols, e a leitura é por faixas: vaga direta, repescagem e eliminação. O painel acima mostra essa classificação, com data de atualização. Para outros continentes, a tabela segue o formato de cada confederação.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Eliminatórias da Copa do Mundo?",
+      "a": "Não há canal confirmado. Nas eliminatórias, os direitos podem variar conforme o mandante e o ciclo, e a exibição de jogos do Brasil em casa e fora pode estar em meios diferentes. Acompanhe o anúncio oficial antes de cada janela FIFA; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Eliminatórias da Copa do Mundo?",
+      "a": "Para a América do Sul, consulte a tabela no [site oficial da CONMEBOL](https://www.conmebol.com/); para regras gerais e vagas por confederação, o [site oficial da FIFA](https://www.fifa.com/). Leia a tabela por faixas: vaga direta, repescagem e eliminação. Para outros torneios de seleções, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Eliminatórias da Copa do Mundo está em Brasília?",
+      "a": "Sim. O TVBola converte os horários para Brasília. Nas eliminatórias sul-americanas, os jogos acontecem em países com fusos diferentes, e alguns mudam o relógio em parte do ano, então o horário local pode não coincidir com o de Brasília. Confira sempre a fonte oficial da CONMEBOL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "calendário, regulamentos e tabelas das competições da FIFA"
+    },
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário, regulamentos e tabelas dos torneios sul-americanos"
+    }
+  ]
+}

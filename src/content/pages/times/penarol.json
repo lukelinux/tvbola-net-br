@@ -1,0 +1,89 @@
+{
+  "path": "/times/penarol/",
+  "lead": "Para saber quando os Carboneros jogam, consulte o site oficial do Club Atlético **Peñarol** e a AUF; em torneios continentais, a CONMEBOL. Com a partida confirmada, a ficha desta página mostra data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Club Atlético Peñarol"
+    },
+    {
+      "label": "Cidade",
+      "value": "Montevidéu, Uruguai"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Carboneros, Manyas, Aurinegros"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estadio Campeón del Siglo"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clássico uruguaio (contra o Nacional)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Peñarol?",
+      "body": "A ficha acima é a resposta rápida. Quando houver partida confirmada, ela traz data, horário de Brasília, adversário, competição, rodada, mando e fonte. Antes disso, siga as fontes oficiais desta página.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Peñarol costuma mandar seus jogos no Estadio Campeón del Siglo, na periferia de Montevidéu, mas partidas grandes podem ser levadas a outro estádio, como o Centenario. Por isso, o campo \"mando\" da ficha diz quem é o anfitrião, e o local deve ser confirmado na comunicação oficial. A AUF define a programação das rodadas e pode ajustá-la."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Peñarol ao vivo?",
+      "body": "O painel de transmissões confirmadas lista o canal quando há fonte oficial para o jogo do Peñarol no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Jogos do campeonato uruguaio raramente seguem o mesmo caminho de transmissão dos torneios da CONMEBOL; são contratos diferentes, renovados por edição e território. Confira o anúncio de direitos, a grade oficial do dia e se o acesso exige assinatura. O passo a passo está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e expõe o aparelho a riscos."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Peñarol",
+      "body": "O Peñarol disputa tradicionalmente o campeonato uruguaio da primeira divisão, organizado pela AUF. Quando se classifica na edição vigente, joga também a [Copa Libertadores](/campeonatos/libertadores/) ou a [Copa Sul-Americana](/campeonatos/sul-americana/), da CONMEBOL; confira a participação no site da confederação.\n\nNo TVBola, os horários aparecem em horário de Brasília (America/Sao_Paulo). Montevidéu costuma estar no mesmo horário de Brasília, mas use o horário convertido da ficha para não depender de suposições.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Peñarol",
+      "body": "O **clássico uruguaio**, contra o [Nacional](/times/nacional-uru/), é o jogo que para Montevidéu e um dos clássicos mais antigos das Américas. O apelido Carboneros lembra as origens do clube ligadas à ferrovia e ao carvão, e Aurinegros vem das cores amarelo e preto.\n\nPara acompanhar, combine o site oficial do Peñarol, a AUF e a CONMEBOL. O resumo do dia está em [jogos de hoje](/jogos-hoje/), e nossa metodologia em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Peñarol hoje?",
+      "a": "Confira a ficha desta página: jogo confirmado hoje aparece ali com horário de Brasília. Sem confirmação, consulte o site oficial do Peñarol ou o calendário da AUF."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Peñarol?",
+      "a": "A transmissão no Brasil depende do contrato de direitos da competição naquela edição. Verifique o comunicado oficial e a grade da emissora."
+    },
+    {
+      "q": "Como acompanhar Peñarol quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Peñarol para escalação e resultado, e a CONMEBOL em jogos continentais. A AUF publica a tabela e os resultados do campeonato uruguaio."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Club Atlético Peñarol",
+      "url": "https://www.penarol.org/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Asociación Uruguaya de Fútbol (AUF)",
+      "url": "https://www.auf.org.uy/",
+      "supports": "campeonato uruguaio e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

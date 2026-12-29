@@ -1,0 +1,78 @@
+{
+  "path": "/canais/espn/",
+  "lead": "A ESPN é uma marca de canais esportivos de TV por assinatura pertencente à The Walt Disney Company, com mais de um canal no Brasil. Assistir exige pacote de operadora ou serviço digital autorizado que inclua os canais. Se um jogo está na ESPN depende dos direitos da edição vigente; confira na grade oficial.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Canais esportivos de TV por assinatura"
+    },
+    {
+      "label": "Grupo",
+      "value": "The Walt Disney Company"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Operadoras de TV paga e serviços digitais autorizados do grupo"
+    },
+    {
+      "label": "Exigência",
+      "value": "Pacote que inclua os canais"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de ESPN?",
+      "body": "A programação é publicada no site [espn.com.br](https://www.espn.com.br/) e no guia da operadora. Como a marca tem vários canais, confira em qual deles a partida está: futebol europeu de madrugada ou manhã e sul-americano à noite podem dividir espaço entre canais diferentes no mesmo dia.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a ESPN: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de ESPN?",
+      "body": "Os direitos de ligas estrangeiras e torneios continentais são renegociados por ciclo, e uma mesma liga pode trocar de emissora no Brasil. Para checar organizador e detentor de cada torneio:\n\n- [Premier League](/campeonatos/premier-league/)\n- [La Liga](/campeonatos/la-liga/)\n- [Serie A Italiana](/campeonatos/serie-a-italiana/)\n- [Copa Libertadores](/campeonatos/libertadores/)\n- [Brasileirão Série B](/campeonatos/brasileirao-serie-b/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Os canais ESPN entram em pacotes de TV por assinatura, e cada operadora decide em qual combinação. A Disney também oferece conteúdo esportivo em ambientes digitais, com regras próprias de assinatura. Antes do jogo, confira se o canal que exibe a partida faz parte do que você contratou."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar ESPN oficialmente no Brasil?",
+      "body": "Pela operadora de TV por assinatura e, digitalmente, pelos serviços oficiais do grupo, como o [Disney+](https://www.disneyplus.com/), conforme as condições vigentes. Em apps, o acesso pode pedir login da operadora.\n\nPara comparar ESPN com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de uma partida na ESPN:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Canal incluído no seu pacote | Operadora de TV por assinatura (fatura, app ou atendimento) |\n| Qual feed exibe o jogo | Grade oficial do canal no dia |\n| Acesso em celular ou computador | App oficial, com login da operadora quando exigido |\n| Restrições de território | Termos de uso do app e da operadora |\n\nSe algo não bater, fale com a operadora antes do jogo, não depois. Listas de IPTV pirata que oferecem canais como ESPN são ilegais e expõem seus dados. Para saber quais fontes contam como oficiais, veja [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "ESPN tem transmissão gratuita?",
+      "a": "Não. A ESPN é um conjunto de canais por assinatura. O site oficial publica notícias e vídeos curtos, mas as transmissões ao vivo dependem de pacote contratado em operadora ou de serviço digital autorizado."
+    },
+    {
+      "q": "Como descobrir se ESPN mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de ESPN e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de ESPN é igual em todas as regiões?",
+      "a": "A grade é nacional, mas a disponibilidade dos canais varia por operadora e pacote. Em alguns eventos pode haver restrição regional. Confira a grade oficial e as regras do seu provedor."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ESPN Brasil",
+      "url": "https://www.espn.com.br/",
+      "supports": "site oficial com programação e notícias"
+    },
+    {
+      "label": "Disney+",
+      "url": "https://www.disneyplus.com/",
+      "supports": "serviço oficial de streaming do grupo Disney"
+    }
+  ]
+}

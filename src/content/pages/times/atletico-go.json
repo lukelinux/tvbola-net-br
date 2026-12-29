@@ -1,0 +1,89 @@
+{
+  "path": "/times/atletico-go/",
+  "lead": "Ainda não há próximo jogo do Atlético-GO confirmado em fonte oficial, por isso a ficha desta página está sem data, horário e canal. Para saber quando o Dragão joga, consulte o calendário do Atlético Clube Goianiense e as tabelas da CBF e da Federação Goiana de Futebol. Quando houver confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Atlético Clube Goianiense"
+    },
+    {
+      "label": "Cidade",
+      "value": "Goiânia (GO)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1937"
+    },
+    {
+      "label": "Apelido",
+      "value": "Dragão"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Goiana de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Atlético-GO?",
+      "body": "Nas tabelas, o clube aparece como Atlético-GO ou Atlético Goianiense, para diferenciá-lo de outros Atléticos do país. A ficha acima só exibe o próximo jogo depois que o organizador o publica; hoje, ela mostra o aviso de partida não confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo | O que observar |\n|---|---|\n| Data e horário | Horário de Brasília, o mesmo seguido hoje em Goiânia; sujeitos a remarcação |\n| Adversário e rodada | Da tabela oficial |\n| Competição | Conferida na edição vigente |\n| Mando | O Dragão costuma mandar jogos no Estádio Antônio Accioly, no bairro de Campinas; o local é confirmado a cada partida |"
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Atlético-GO ao vivo?",
+      "body": "Para saber onde assistir o Atlético-GO ao vivo, consulte o painel de transmissões confirmadas, acima. Ele só lista um canal quando há confirmação oficial para aquele jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Com o painel vazio, procure a partida na grade oficial da emissora ou do aplicativo e confira o anúncio do clube ou do organizador. Verifique ainda as condições de acesso (TV aberta, TV paga, streaming ou pay-per-view) e eventuais restrições regionais. Direitos mudam por competição e edição. IPTV pirata é ilegal e inseguro. Veja o guia de [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Atlético-GO",
+      "body": "O Atlético-GO costuma disputar o Campeonato Goiano, organizado pela Federação Goiana de Futebol, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional do clube depende da edição vigente. Confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). Para ver as partidas confirmadas do dia, use [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Atlético-GO",
+      "body": "O Dragão disputa os clássicos de Goiânia contra o [Goiás](/times/goias/) e o [Vila Nova](/times/vila-nova/). Os três dividem a torcida da capital e se enfrentam com frequência no estadual. O Atlético é o mais antigo dos três grandes goianienses, fundado poucos anos depois da criação da cidade. Acompanhe a página de [canais de futebol](/canais/) para entender os tipos de transmissão.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Atlético-GO hoje?",
+      "a": "Veja a ficha do topo: com jogo confirmado, ela mostra data e horário de Brasília. Se indicar que não há partida, consulte o site oficial do Atlético-GO e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Atlético-GO?",
+      "a": "O canal depende da competição e do acordo de direitos da edição vigente. A emissora ou plataforma entra na ficha depois de aparecer na grade oficial ou em comunicado oficial."
+    },
+    {
+      "q": "Como acompanhar Atlético-GO quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Dragão, as tabelas da CBF e da Federação Goiana e as rádios de Goiânia. Aplicativos oficiais de competição trazem o lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Atlético Clube Goianiense",
+      "url": "https://www.atleticogoianiense.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/",
+      "supports": "organização do Campeonato Goiano e tabelas estaduais"
+    }
+  ]
+}

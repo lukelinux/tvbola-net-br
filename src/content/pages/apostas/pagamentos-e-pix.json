@@ -1,0 +1,110 @@
+{
+  "path": "/apostas/pagamentos-e-pix/",
+  "lead": "Pelo texto da MP 1.394/2026, consultado em 29/12/2026, bancos e instituições de pagamento não podem processar transações de apostas de quota fixa, salvo as necessárias ao encerramento e à devolução de valores aos apostadores. A devolução prevista era feita pelas instituições financeiras, de preferência para a conta de origem. Nenhuma regra consultada prevê que o apostador pague taxa por Pix para liberar saldo.",
+  "facts": [
+    {
+      "label": "Transações de quota fixa",
+      "value": "Vedadas pelo texto da MP, salvo encerramento e devolução"
+    },
+    {
+      "label": "Devolução preferencial",
+      "value": "Para a conta de origem do depósito"
+    },
+    {
+      "label": "Conta para valores não devolvidos",
+      "value": "Conta específica na Caixa Econômica Federal"
+    },
+    {
+      "label": "Regulador do Pix",
+      "value": "Banco Central do Brasil"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "O que mudou nos pagamentos relacionados às bets?",
+      "body": "Antes de 25/09/2026, depósitos e saques em plataformas autorizadas eram feitos principalmente por Pix e transferência, a partir de contas em nome do próprio apostador.\n\nPelo texto publicado da MP 1.394/2026:\n\n- ficou proibida a entrada de novos recursos nas contas dos apostadores;\n- instituições financeiras e de pagamento não podem processar nem liquidar transações de apostas de quota fixa, salvo as de encerramento e restituição;\n- o Banco Central deve organizar mecanismos para recusar e devolver transferências desse tipo.\n\nOu seja, um Pix para \"depositar em bet\" hoje contraria a norma, e o destinatário pode não ser quem diz ser.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "Consultas feitas em 29/12/2026: [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), [tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871), [SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa), [cronograma do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/) e [notícia da Secom sobre a reserva financeira](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores). Para regras do Pix, a referência é o [Banco Central do Brasil](https://www.bcb.gov.br/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como se relacionam restituição e instituições financeiras?",
+      "body": "Segundo o texto da MP, as operadoras deveriam informar os saldos e os dados dos apostadores, e as instituições financeiras deveriam devolver os valores em até sete dias após receber as informações. O [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/) indicou devolução pelos bancos entre 9 e 14 de outubro de 2026 e a [Caixa](https://www.caixa.gov.br/) como intermediária a partir de 14/10.\n\nPara empresas sem recursos suficientes, a Instrução Normativa SPA/MF nº 32 regulou o uso da reserva financeira, transferida à Caixa para as restituições, segundo a [Secom](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores).",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "O cronograma de outubro de 2026 é histórico. Créditos posteriores podem ocorrer por etapas regulamentadas depois, como o uso da reserva financeira. Confira o extrato da conta usada nos depósitos e as notícias oficiais mais recentes. O passo a passo está em [saldo em bet devolução](/apostas/saldos-e-restituicoes/), e a base legal em [lei das apostas 2026](/apostas/legislacao/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como reconhecer uma fraude via Pix?",
+      "body": "Sinais de fraude via Pix ligados a antigas bets:\n\n- cobrança de \"taxa\", \"imposto\" ou \"tarifa\" para liberar saldo;\n- chave Pix em nome de pessoa física ou de empresa sem relação com o assunto;\n- QR Code ou \"Pix copia e cola\" enviado por mensagem;\n- pedido para \"testar\" a conta com um Pix de valor baixo;\n- comprovante falso de crédito para pressionar uma transferência de volta.\n\nAntes de qualquer Pix, o aplicativo do banco mostra o nome do recebedor. Se não for o esperado, cancele. Veja outros sinais em [golpe casa de apostas](/apostas/fraudes-e-golpes/).",
+      "subsections": []
+    },
+    {
+      "heading": "Onde consultar orientação oficial?",
+      "body": "- **Banco**: pelo aplicativo oficial ou pelos telefones impressos no cartão, para contestar transações e pedir o uso do Mecanismo Especial de Devolução (MED) do Pix, previsto pelo [Banco Central](https://www.bcb.gov.br/);\n- **[Consumidor.gov.br](https://www.consumidor.gov.br/)** ou Procon, para reclamações contra empresas;\n- **Polícia Civil**, para boletim de ocorrência em caso de golpe;\n- **[SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa)** e Ministério da Fazenda, para comunicados sobre devoluções.\n\nGuarde comprovantes de depósitos, saques e protocolos de atendimento.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "É necessário pagar taxa para liberar saldo?",
+      "a": "Não. O texto da MP 1.394/2026 prevê devolução integral dos valores das apostas anuladas, sem descontos, e as regras consultadas não preveem taxa para o apostador. Pedido de Pix para liberar saldo é sinal de golpe: não pague e avise o seu banco por canal oficial."
+    },
+    {
+      "q": "Como conferir mensagem do banco?",
+      "a": "Não use links nem telefones da mensagem. Abra o aplicativo do banco que você instalou ou ligue para o número impresso no cartão e confirme se o aviso existe. Bancos não pedem senha, código de verificação nem transferência para \"proteger\" ou \"liberar\" valores."
+    },
+    {
+      "q": "Onde verificar o andamento de restituições?",
+      "a": "No extrato da conta usada nos depósitos, já que a devolução preferencial era para a conta de origem, e nos comunicados oficiais do Ministério da Fazenda, da Secom e da SPA. Para dúvidas sobre créditos, fale com o seu banco; para problemas com a empresa, use o Consumidor.gov.br."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: notícia sobre o prazo de retirada voluntária de recursos (05/10/2026)",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+      "supports": "cronograma oficial de retirada e devolução de saldos e papel da Caixa; consulta em 29/12/2026"
+    },
+    {
+      "label": "Secom/Governo Federal: regras para uso da reserva financeira na devolução de valores (11/11/2026)",
+      "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+      "supports": "Instrução Normativa SPA/MF nº 32 e uso da reserva financeira para restituições; consulta em 29/12/2026"
+    },
+    {
+      "label": "Banco Central do Brasil",
+      "url": "https://www.bcb.gov.br/",
+      "supports": "regras do Pix e orientações ao cidadão sobre golpes e contestação"
+    },
+    {
+      "label": "Caixa Econômica Federal",
+      "url": "https://www.caixa.gov.br/",
+      "supports": "canais oficiais da Caixa, citada pelo governo como intermediária de devoluções"
+    },
+    {
+      "label": "Consumidor.gov.br (Senacon/Ministério da Justiça)",
+      "url": "https://www.consumidor.gov.br/",
+      "supports": "canal público de reclamação de consumidores"
+    }
+  ]
+}

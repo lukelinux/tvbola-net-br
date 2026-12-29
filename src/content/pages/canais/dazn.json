@@ -1,0 +1,73 @@
+{
+  "path": "/canais/dazn/",
+  "lead": "O DAZN é uma plataforma internacional de streaming esportivo, com oferta que muda de país para país. No Brasil, o que está disponível depende dos direitos daquele momento e do tipo de acesso da conta. Para confirmar uma partida, consulte a página do evento no app oficial e o comunicado do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma de streaming esportivo"
+    },
+    {
+      "label": "Atuação",
+      "value": "Internacional, com oferta que varia por país"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App e site oficiais"
+    },
+    {
+      "label": "Exigência",
+      "value": "Conta; eventos podem exigir assinatura ou compra"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de DAZN?",
+      "body": "No app e no [site oficial do DAZN](https://www.dazn.com/), a programação aparece como agenda de eventos, filtrável por esporte. Como o catálogo é definido por país, a agenda vista de fora do Brasil não serve de referência para quem está aqui.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas no topo só mostra um jogo quando uma fonte oficial liga a partida a DAZN: grade publicada, comunicado do organizador ou anúncio do detentor dos direitos. Cada item traz data, horário de Brasília, competição e a fonte consultada. Painel sem jogo não quer dizer que a partida deixará de passar, só que a confirmação oficial ainda não saiu."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de DAZN?",
+      "body": "A plataforma já mudou de catálogo no país ao longo do tempo. Para checar torneios relacionados:\n\n- [Mundial de Clubes FIFA](/campeonatos/mundial-de-clubes/)\n- [Brasileirão Série C](/campeonatos/brasileirao-serie-c/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O acesso pode ser por assinatura, por compra de evento ou, em casos específicos definidos pela plataforma, com conta simples. As modalidades variam por país e período. Confira na página do evento qual é a exigência."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar DAZN oficialmente no Brasil?",
+      "body": "Pelo app oficial em celular, smart TV e dispositivos compatíveis, ou pelo site. Faça login com a conta cadastrada no Brasil. O uso de VPN para simular outro país pode violar os termos de uso.\n\nPara comparar DAZN com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Checklist para um evento no DAZN:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o seu plano inclui o evento | Página oficial do serviço e central de ajuda |\n| Dispositivo compatível | Lista de aparelhos na central de ajuda |\n| Território da conta | Termos de uso; acesso fora do país pode ser bloqueado |\n| Horário e página do evento | Aba de esportes ou agenda dentro do app |\n\nSe a partida não aparecer no app perto do horário, confira o comunicado do organizador: o jogo pode estar com outro detentor. Apps de IPTV pirata que prometem o catálogo de DAZN são ilegais e inseguros. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "DAZN tem transmissão gratuita?",
+      "a": "Depende do evento e do país. O DAZN trabalha principalmente com assinatura e compra de eventos, e eventuais conteúdos sem cobrança são definidos pela própria plataforma. A página do evento informa o tipo de acesso."
+    },
+    {
+      "q": "Como descobrir se DAZN mostra um jogo específico?",
+      "a": "Comece pela fonte primária: o organizador ou o detentor dos direitos costuma divulgar quem exibe cada rodada. Depois confira se o jogo consta na grade oficial de DAZN para o dia e o horário certos. Na [agenda de jogos de hoje](/jogos-hoje/), o canal de cada partida aparece assim que é confirmado."
+    },
+    {
+      "q": "O acesso de DAZN é igual em todas as regiões?",
+      "a": "Dentro do Brasil, a oferta tende a ser a mesma, mas os direitos são definidos por país: o que aparece no Brasil é diferente do catálogo em outros territórios. Confira a página do evento."
+    }
+  ],
+  "sources": [
+    {
+      "label": "DAZN",
+      "url": "https://www.dazn.com/",
+      "supports": "site oficial da plataforma"
+    }
+  ]
+}

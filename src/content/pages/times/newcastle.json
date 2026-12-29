@@ -1,0 +1,93 @@
+{
+  "path": "/times/newcastle/",
+  "lead": "Quando o próximo jogo do Newcastle United for oficial, a ficha acima mostra data, horário de Brasília, adversário, fonte e o canal no Brasil, se a transmissão estiver anunciada. Para checar agora, consulte o [site oficial do Newcastle United](https://www.newcastleunited.com/) e a [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Newcastle United Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Newcastle upon Tyne, Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1892"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Magpies, Toon"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico regional",
+      "value": "Tyne-Wear derby (Sunderland)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Newcastle United?",
+      "body": "Os Magpies aparecem na ficha acima com partida confirmada oficialmente. Na Inglaterra, dia e hora dos jogos podem mudar depois da tabela inicial, então confira de novo perto da data.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Newcastle fica no nordeste da Inglaterra, mas segue o mesmo fuso de Londres, com horário de verão. Como o Brasil não muda o relógio, a diferença para Brasília varia em parte do ano. Por isso convertemos cada partida a partir do horário local oficial.\n\nNa ficha, você verá o dia, a hora, o adversário, a competição e se o jogo é em casa ou fora."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Newcastle United ao vivo?",
+      "body": "O painel de transmissões mostra emissora ou plataforma do Newcastle United quando há confirmação oficial para o jogo.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Antes de procurar a transmissão:\n\n- confirme a competição (liga, copa ou torneio da UEFA);\n- veja na grade oficial do canal ou do app se o jogo está programado;\n- cheque se o acesso é aberto, pago ou streaming e se o plano inclui a partida.\n\nVeja também [canais de futebol](/canais/). Transmissões não oficiais são ilegais e arriscadas."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Newcastle United",
+      "body": "O Newcastle disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas da FA. A participação em torneios europeus, como a [UEFA Champions League](/campeonatos/champions-league/), depende da classificação; confirme sempre no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos no St James' Park, no centro da cidade.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Newcastle United",
+      "body": "O grande rival regional é o Sunderland, no Tyne-Wear derby, confronto que depende de os dois clubes estarem na mesma divisão. Na Premier League, jogos contra [Liverpool](/times/liverpool/), [Manchester City](/times/manchester-city/) e outros grandes costumam estar entre os mais procurados pelos brasileiros.\n\nNo dia, confira os [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Newcastle United hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se ela não mostrar partida para hoje, consulte o calendário oficial do Newcastle United ou a tabela da Premier League."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Newcastle United?",
+      "a": "O canal depende da competição e dos direitos de transmissão no Brasil na temporada. Assim que houver confirmação, ele aparece no painel de transmissões."
+    },
+    {
+      "q": "Como acompanhar Newcastle United quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Newcastle United e as centrais da Premier League e da UEFA, que publicam placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Newcastle United",
+      "url": "https://www.newcastleunited.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

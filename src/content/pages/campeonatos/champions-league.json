@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/champions-league/",
+  "lead": "O TVBola mostra os próximos jogos da UEFA Champions League depois que a UEFA confirma data e horário, sempre convertidos para o horário de Brasília. Sem confirmação oficial de quem exibe cada partida no Brasil, a indicação é “transmissão ainda não confirmada”. Desde 2024/25, a primeira etapa é uma fase de liga com tabela única.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "União das Associações Europeias de Futebol (UEFA)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Continental (clubes europeus)"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino"
+    },
+    {
+      "label": "Formato desde 2024/25",
+      "value": "Fase de liga com 36 clubes + mata-mata"
+    },
+    {
+      "label": "Temporada vigente",
+      "value": "Confirmar no regulamento oficial da UEFA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de UEFA Champions League?",
+      "body": "Na fase de liga, cada clube faz oito jogos distribuídos em datas entre setembro e janeiro, nas edições recentes; depois vêm playoffs e mata-mata até a final, no fim da temporada europeia. A agenda acima mostra fase, rodada, mandante, visitante, cidade e horário de Brasília. Para os outros jogos do dia, inclusive brasileiros, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A UEFA sorteia os adversários da fase de liga e, em seguida, divulga o calendário com dias e horários de cada partida. O mata-mata tem sorteios próprios. Jogos raramente mudam de data, mas podem trocar de horário por segurança ou por conflito com outro evento na mesma cidade. Conferimos cada partida no site oficial da UEFA; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir UEFA Champions League no Brasil?",
+      "body": "O painel acima só lista canal confirmado para o Brasil. Os direitos da Champions no território brasileiro costumam ser vendidos em pacotes, com uma partida por rodada em TV aberta em alguns ciclos e as demais em TV fechada ou streaming. Para entender esses meios, veja [SBT](/canais/sbt/), [TNT Sports](/canais/tnt-sports/) e [HBO Max](/canais/hbo-max/), páginas que não confirmam o ciclo atual.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Em noites com vários jogos simultâneos, confirme qual partida está na TV aberta e quais estão só no serviço pago ou no streaming. Fora do Brasil, o detentor é outro, e o aplicativo assinado aqui pode não funcionar. Usar VPN para contornar a restrição pode violar os termos do serviço; IPTV pirata é ilegal. Mais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de UEFA Champions League?",
+      "body": "A partir da temporada 2024/25, a UEFA Champions League passou a ter uma fase de liga única com 36 clubes. Cada um faz oito jogos contra adversários diferentes, definidos por sorteio, e todos entram em uma só tabela. Os oito primeiros avançam direto às oitavas de final; do 9º ao 24º lugar, os clubes disputam playoffs em ida e volta; os demais são eliminados.\n\nO mata-mata segue em ida e volta até a final, em jogo único e em sede escolhida pela UEFA. Antes da fase de liga, rodadas de qualificação definem parte dos participantes. Os clubes se classificam pelas ligas nacionais e por critérios da UEFA, então os nomes mudam a cada temporada.\n\n| Item | O que saber |\n|---|---|\n| Organizador | UEFA |\n| Fase de liga | 36 clubes, oito jogos cada, tabela única (desde 2024/25) |\n| Classificação | 1º ao 8º às oitavas; 9º ao 24º aos playoffs |\n| Mata-mata | Ida e volta; final em jogo único |\n| Temporada vigente | Confirmar no regulamento oficial da UEFA |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de UEFA Champions League",
+      "body": "Na fase de liga, a Champions tem uma tabela única com os 36 clubes, e as faixas importam mais do que a posição exata: top 8, faixa dos playoffs e eliminados. Depois, o painel passa a mostrar o chaveamento. Para acompanhar um clube, consulte a lista de [times de futebol](/times/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite UEFA Champions League?",
+      "a": "Nenhum canal está confirmado pelo TVBola para a temporada atual. A UEFA vende os direitos por território e por ciclo de três temporadas, e no Brasil eles costumam ser repartidos entre TV aberta, TV fechada e streaming. Veja o anúncio oficial do detentor e a grade da noite do jogo; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de UEFA Champions League?",
+      "a": "A tabela única da fase de liga e o chaveamento estão no [site oficial da UEFA](https://www.uefa.com/). Observe as faixas do 1º ao 8º e do 9º ao 24º, que definem quem avança direto e quem disputa playoffs. Para seguir um clube europeu, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de UEFA Champions League está em Brasília?",
+      "a": "Sim. O TVBola converte os jogos para Brasília (America/Sao_Paulo). Como o Brasil não tem horário de verão, a diferença para a Europa Central é de quatro horas no inverno europeu e de cinco no verão europeu; para Londres e Lisboa, de três e quatro horas. Na prática, as noites de Champions caem à tarde em Brasília."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário, regulamento e tabelas das competições de clubes da UEFA"
+    }
+  ]
+}

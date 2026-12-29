@@ -1,0 +1,89 @@
+{
+  "path": "/times/roma/",
+  "lead": "Para saber quando a AS **Roma** joga, use o calendário do site oficial do clube e o da Lega Serie A; em jogos europeus, a UEFA. Quando houver confirmação, a ficha abaixo mostra data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Associazione Sportiva Roma"
+    },
+    {
+      "label": "Cidade",
+      "value": "Roma, Itália"
+    },
+    {
+      "label": "Fundação",
+      "value": "1927"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Giallorossi, Lupi"
+    },
+    {
+      "label": "Clássico",
+      "value": "Derby della Capitale (contra a Lazio)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Roma?",
+      "body": "Quando houver partida confirmada, a ficha acima mostra data, horário de Brasília, adversário, competição, mando e a fonte da informação.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Um detalhe que confunde quem acompanha de longe: a Roma costuma mandar seus jogos no Stadio Olimpico, o mesmo usado pela Lazio. No dérbi, os dois clubes jogam no mesmo estádio e só muda quem tem o mando. Datas e horários da Serie A são definidos pela liga por blocos de rodadas e podem ser remarcados, então confirme sempre na véspera."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Roma ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há fonte oficial para o jogo da Roma no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Direitos de TV variam conforme o campeonato, a edição e o território. Liga nacional, copa e torneios da UEFA podem estar com empresas diferentes, e um mesmo serviço pode exibir só parte dos jogos. Três checagens resolvem a maioria das dúvidas: comunicado de direitos da emissora, grade oficial do dia e exigência de plano ou assinatura. O passo a passo está em [onde assistir futebol](/onde-assistir/); as emissoras estão em [canais de futebol](/canais/). IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Roma",
+      "body": "A Roma joga tradicionalmente a [Serie A Italiana](/campeonatos/serie-a-italiana/) e a Coppa Italia. Torneios da UEFA, incluindo a [UEFA Champions League](/campeonatos/champions-league/), dependem da vaga conquistada na temporada anterior; confira a edição vigente antes de procurar o jogo.\n\nNo TVBola, os horários aparecem no fuso de Brasília (America/Sao_Paulo). A Itália segue o horário de verão europeu, e a diferença em relação ao Brasil varia ao longo do ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Roma",
+      "body": "O **Derby della Capitale**, contra a [Lazio](/times/lazio/), divide Roma ao meio e costuma ser a data mais marcada do calendário giallorosso. Outro confronto tradicional é o Derby del Sole, contra o [Napoli](/times/napoli/).\n\n| Para quê | Fonte |\n| --- | --- |\n| Calendário e notícias do clube | Site oficial da AS Roma |\n| Rodadas e remarcações | Lega Serie A |\n| Jogos europeus | UEFA |\n\nVeja o panorama diário em [jogos de hoje](/jogos-hoje/) e entenda nossos critérios em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Roma hoje?",
+      "a": "Confira a ficha no topo da página: se houver jogo confirmado hoje, ele aparece com horário de Brasília. Sem confirmação, consulte o calendário oficial da AS Roma ou da Lega Serie A."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Roma?",
+      "a": "A transmissão no Brasil depende do contrato de direitos daquela competição e edição. Verifique o anúncio oficial da detentora e a grade do dia."
+    },
+    {
+      "q": "Como acompanhar Roma quando não há transmissão confirmada?",
+      "a": "Siga o site e os perfis oficiais do clube e o site da Lega Serie A para escalações e resultados. Em jogos europeus, consulte também a UEFA."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da AS Roma",
+      "url": "https://www.asroma.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Lega Serie A",
+      "url": "https://www.legaseriea.it/",
+      "supports": "calendário, rodadas e eventuais remarcações da Serie A"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

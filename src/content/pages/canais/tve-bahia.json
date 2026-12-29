@@ -1,0 +1,63 @@
+{
+  "path": "/canais/tve-bahia/",
+  "lead": "A TVE Bahia é a emissora pública de TV do governo do estado da Bahia, de sinal aberto. Na área de cobertura, a recepção pela antena não tem custo; jogos de futebol só aparecem na grade quando há acordo para aquela edição. Confira a programação oficial e o anúncio da federação ou do organizador.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "TV pública estadual"
+    },
+    {
+      "label": "Estado",
+      "value": "Bahia"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "Antena na área de cobertura, operadoras locais e canais digitais oficiais"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de TVE Bahia?",
+      "body": "A programação é divulgada nos canais oficiais da emissora. Como se trata de TV estadual, o foco é o público baiano, e a grade esportiva costuma acompanhar o calendário local. Confira a grade do dia, porque partidas regionais mudam de horário com frequência.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "A programação de TVE Bahia muda com frequência: horários são ajustados, partidas entram e saem e eventos podem migrar entre canais do mesmo grupo. Por isso o painel no topo só lista jogos com confirmação oficial e indica a fonte de cada um. Se ele estiver vazio, consulte a grade da emissora e o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de TVE Bahia?",
+      "body": "Para checar organizador e onde conferir a transmissão do estadual, veja a página do [Campeonato Baiano](/campeonatos/baiano/) e a lista de [campeonatos de futebol](/campeonatos/).",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "Não há plano para o sinal aberto, mas a cobertura é estadual: fora da Bahia, o sinal terrestre não chega. A versão on-line, quando oferecida, pode ter restrição conforme o direito de cada evento."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar TVE Bahia oficialmente no Brasil?",
+      "body": "Pela antena na área de cobertura, por operadoras que incluam o canal na região e pelos canais digitais oficiais da emissora. Para quem está fora do estado, o caminho são os canais digitais, se o evento for liberado.\n\nPara comparar TVE Bahia com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de um jogo na TVE Bahia:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se a emissora chega à sua cidade | Site oficial e lista de emissoras parceiras ou retransmissoras |\n| Programação regional | Grade publicada para o dia |\n| Versão on-line | Site ou app oficial da emissora |\n| Mudança de horário | Grade atualizada e redes oficiais da emissora |\n\nEmissoras públicas também publicam mudanças de grade nas redes oficiais. Sinais não oficiais e IPTV pirata são ilegais e inseguros, mesmo quando o conteúdo original é aberto. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "TVE Bahia tem transmissão gratuita?",
+      "a": "Sim, o sinal aberto é gratuito na área de cobertura, com antena. Se um jogo será exibido depende dos direitos da edição. Fora da Bahia, o acesso depende dos canais digitais oficiais e das restrições do evento."
+    },
+    {
+      "q": "Como descobrir se TVE Bahia mostra um jogo específico?",
+      "a": "Cruze três informações: o jogo na [agenda de jogos de hoje](/jogos-hoje/), a grade oficial de TVE Bahia e o comunicado da competição ou do clube. Desconfie de listas sem fonte e de perfis não verificados. Perto do horário, confira de novo, porque trocas de canal e de horário acontecem."
+    },
+    {
+      "q": "O acesso de TVE Bahia é igual em todas as regiões?",
+      "a": "Não. A TVE Bahia é uma emissora estadual, com sinal terrestre concentrado na Bahia. Fora do estado, só os canais digitais oficiais podem oferecer acesso, e eventos podem ter bloqueio territorial."
+    }
+  ],
+  "sources": []
+}

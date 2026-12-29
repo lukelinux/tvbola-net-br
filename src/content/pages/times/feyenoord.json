@@ -1,0 +1,89 @@
+{
+  "path": "/times/feyenoord/",
+  "lead": "Ainda não há próximo jogo do **Feyenoord** confirmado, nem canal anunciado no Brasil. O calendário do clube de Roterdã está no site oficial do Feyenoord e no da Eredivisie; partidas europeias, na UEFA. Com a confirmação, a ficha desta página traz o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Feyenoord"
+    },
+    {
+      "label": "Cidade",
+      "value": "Roterdã, Países Baixos"
+    },
+    {
+      "label": "Fundação",
+      "value": "1908"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos em De Kuip (Stadion Feijenoord)"
+    },
+    {
+      "label": "Clássico",
+      "value": "De Klassieker (contra o Ajax)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Feyenoord?",
+      "body": "Com partida confirmada, a ficha acima mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte. Se avisar que não há jogo confirmado, é porque ainda não há informação oficial para publicar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Feyenoord costuma mandar seus jogos em **De Kuip**, apelido do Stadion Feijenoord, em Roterdã; \"kuip\" quer dizer \"banheira\", referência ao formato das arquibancadas. Horários da Eredivisie podem ser ajustados pela liga e pelas autoridades locais, especialmente no clássico contra o Ajax. Confira na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Feyenoord ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só preenche canal com fonte oficial. Hoje não há transmissão de jogo do Feyenoord confirmada no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Liga holandesa, copa nacional e competições da UEFA são vendidas separadamente e mudam por edição e território. O acesso pode ser por TV paga, streaming ou nem existir para determinado jogo. Antes da partida, confira o comunicado de direitos, a grade oficial e o plano exigido. O passo a passo está em [onde assistir futebol](/onde-assistir/); as emissoras, em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Feyenoord",
+      "body": "O Feyenoord disputa tradicionalmente a [Eredivisie](/campeonatos/eredivisie/) e a KNVB Beker. Uma vaga na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio europeu depende da classificação anterior; confira a edição vigente no site da UEFA.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). Os Países Baixos seguem o horário de verão europeu, então a diferença com Roterdã muda ao longo do ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Feyenoord",
+      "body": "**De Klassieker**, contra o [Ajax](/times/ajax/), é o jogo mais aguardado pela torcida: Roterdã, cidade portuária e operária, contra Amsterdã, a capital. Os confrontos com o [PSV Eindhoven](/times/psv/) completam o trio que tradicionalmente disputa a liderança no país.\n\nPara acompanhar sem depender de boatos, combine o site oficial do Feyenoord, a Eredivisie e o resumo de [jogos de hoje](/jogos-hoje/). Nossos critérios estão em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Feyenoord hoje?",
+      "a": "Se houver, a partida aparece na ficha desta página com horário de Brasília. Sem jogo confirmado, consulte o calendário oficial do Feyenoord ou o site da Eredivisie."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Feyenoord?",
+      "a": "Ainda não há canal confirmado. Ele depende do detentor dos direitos daquela competição no Brasil, na edição vigente. Confirme pelo comunicado oficial e pela grade do dia."
+    },
+    {
+      "q": "Como acompanhar Feyenoord quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube e o site da liga para escalação, placar e notícias."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Feyenoord",
+      "url": "https://www.feyenoord.com/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Eredivisie",
+      "url": "https://eredivisie.nl/",
+      "supports": "calendário e horários oficiais da liga holandesa"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

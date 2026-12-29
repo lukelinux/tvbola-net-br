@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/copa-do-nordeste/",
+  "lead": "Os próximos jogos da Copa do Nordeste aparecem no TVBola depois de confirmados no calendário oficial da competição, em horário de Brasília. Sem confirmação de quem exibe a partida, a indicação é “transmissão ainda não confirmada”. É o torneio que coloca frente a frente clubes de estados nordestinos diferentes.",
+  "facts": [
+    {
+      "label": "Organização",
+      "value": "Conforme regulamento da edição, com chancela da CBF"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Regional, com clubes dos nove estados do Nordeste"
+    },
+    {
+      "label": "Categoria",
+      "value": "Profissional masculino"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Copa do Nordeste?",
+      "body": "O torneio regional divide o primeiro semestre com os estaduais, e a agenda acima reflete isso: jogos de meio de semana intercalados com rodadas locais. Cada item mostra fase, grupo, mandante, visitante, estádio e horário de Brasília. Se houver fase preliminar, os jogos dela aparecem antes da fase principal. Para o restante do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A tabela é publicada pelo organizador indicado no regulamento e pode ser ajustada para evitar choques com estaduais e com a Copa do Brasil. Clássicos regionais costumam ter horário definido com atenção à segurança. Só marcamos uma data como confirmada depois de vê-la na publicação oficial, como explicado em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Copa do Nordeste no Brasil?",
+      "body": "O painel acima permanece vazio enquanto nenhum canal for comprovado. A cobertura da competição regional costuma reunir TV aberta, streaming e canais ligados ao futebol nordestino, e a divisão pode mudar por edição. Para entender o que cada meio exige, veja [SBT](/canais/sbt/), [Nosso Futebol](/canais/nosso-futebol/) e [CBF TV](/canais/cbf-tv/), páginas que não confirmam direitos atuais.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Torcedores que vivem fora do Nordeste devem verificar se a exibição aberta vale para a sua praça, já que emissoras podem limitar o sinal à região. Em streaming, confira se o serviço exige assinatura e se cobre todos os jogos ou só uma seleção. Sinais piratas são ilegais e inseguros; alternativas oficiais em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Copa do Nordeste?",
+      "body": "A Copa do Nordeste é um torneio regional entre clubes dos nove estados nordestinos, com chancela da CBF. O regulamento de cada edição indica o organizador e como os clubes se classificam: em geral, por desempenho nos estaduais, por ranking e, para parte deles, por uma fase preliminar.\n\nNas edições recentes, a fase principal teve grupos seguidos de mata-mata até a final. O atrativo são os clássicos regionais entre clubes de estados diferentes (baianos, pernambucanos, cearenses e outros), que raramente se enfrentam fora das divisões nacionais. O campeão costuma ganhar vantagem em outras competições, como vaga em fases adiantadas da Copa do Brasil, mas isso depende do regulamento da edição.\n\n| Item | O que saber |\n|---|---|\n| Organização | Indicada no regulamento, com chancela da CBF |\n| Abrangência | Clubes de AL, BA, CE, MA, PB, PE, PI, RN e SE |\n| Formato de referência | Fase preliminar + grupos + mata-mata (edições recentes) |\n| Classificação | Estaduais, ranking e fase preliminar, conforme regulamento |\n| Edição vigente | Confirmar no regulamento oficial |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Copa do Nordeste",
+      "body": "Na fase de grupos, a Copa do Nordeste tem tabelas com pontos e saldo; depois, a disputa vira chaveamento de mata-mata. O painel acima mostra a fase em andamento. Atenção a um detalhe comum em regulamentos recentes: clubes podem enfrentar adversários do outro grupo e somar pontos na própria chave. Confira essa regra na edição vigente antes de interpretar a tabela.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Copa do Nordeste?",
+      "a": "Ainda não há canal confirmado. Na Copa do Nordeste, a exibição costuma combinar TV aberta em parte da região e streaming, e um jogo pode estar disponível em uma praça e não em outra. Consulte o anúncio do organizador e a grade da emissora; havendo confirmação, ela aparecerá no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Copa do Nordeste?",
+      "a": "A fonte primária é o site do organizador oficial indicado no regulamento, que pode ser conferido junto ao [site oficial da CBF](https://www.cbf.com.br/). Verifique se o regulamento faz clubes de um grupo enfrentarem os do outro, regra que muda a leitura das chaves. Para outros torneios, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Copa do Nordeste está em Brasília?",
+      "a": "Sim. O TVBola mostra os jogos em horário de Brasília, e os nove estados do Nordeste seguem esse mesmo fuso. A exceção é o arquipélago de Fernando de Noronha, sem jogos da competição. Confira alterações de dia ou horário no calendário oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    }
+  ]
+}

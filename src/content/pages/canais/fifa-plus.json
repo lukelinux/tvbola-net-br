@@ -1,0 +1,73 @@
+{
+  "path": "/canais/fifa-plus/",
+  "lead": "FIFA+ é a plataforma digital da própria FIFA, com conteúdo de futebol em vídeo. A disponibilidade de partidas ao vivo varia por país, porque a FIFA licencia seus torneios a emissoras em cada território. Para saber se um jogo está no FIFA+ no Brasil, confira a página do evento na plataforma oficial.",
+  "facts": [
+    {
+      "label": "Tipo de serviço",
+      "value": "Plataforma digital da FIFA"
+    },
+    {
+      "label": "Responsável",
+      "value": "FIFA"
+    },
+    {
+      "label": "Acesso oficial",
+      "value": "App e site oficiais da FIFA"
+    },
+    {
+      "label": "Exigência",
+      "value": "Varia por conteúdo e país"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Como consultar a programação de FIFA+?",
+      "body": "A programação do FIFA+ aparece como agenda de eventos na plataforma, acessível a partir do [site da FIFA](https://www.fifa.com/). Como a FIFA tem parceiros de mídia em cada país, um jogo pode estar ao vivo no FIFA+ em um território e só em emissora parceira em outro.",
+      "subsections": [
+        {
+          "heading": "Grade atual e evento confirmado",
+          "body": "O painel de partidas acima só recebe jogos com fonte oficial que cite FIFA+, com competição, horário de Brasília e origem da informação. Painel vazio não diz nada sobre a transmissão: consulte a grade oficial no dia e compare com o comunicado do organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Quais jogos de futebol aparecem na grade de FIFA+?",
+      "body": "Para as principais competições da entidade, a regra é conferir o comunicado da FIFA sobre parceiros de mídia por território:\n\n- [Copa do Mundo FIFA](/campeonatos/copa-do-mundo/)\n- [Mundial de Clubes FIFA](/campeonatos/mundial-de-clubes/)\n\nA página de [campeonatos de futebol](/campeonatos/) reúne os demais torneios.",
+      "subsections": [
+        {
+          "heading": "Exigência de plano e região",
+          "body": "O acesso pode pedir cadastro, e a oferta muda por país e por evento. Verifique na própria plataforma se a partida está liberada para o Brasil e quais são as condições."
+        }
+      ]
+    },
+    {
+      "heading": "Como acessar FIFA+ oficialmente no Brasil?",
+      "body": "Pelo site oficial da FIFA e pelo app oficial nas lojas de aplicativos. Não use páginas que imitam a marca da FIFA: só a plataforma oficial é autorizada.\n\nPara comparar FIFA+ com outros meios, veja o guia de [onde assistir futebol](/onde-assistir/) e o diretório de [canais de futebol](/canais/)."
+    },
+    {
+      "heading": "O que verificar sobre região, plano e disponibilidade?",
+      "body": "Antes de procurar um jogo no FIFA+:\n\n| O que conferir | Onde conferir |\n|---|---|\n| Se o canal é o oficial | Selo de verificação e link a partir do site oficial |\n| Restrição de país ou idade | Aviso exibido na própria transmissão |\n| Conteúdo restrito a membros ou assinantes | Descrição do vídeo ou da página do evento |\n| Horário confirmado | Aba de transmissões programadas do canal |\n\nNa dúvida sobre um link, volte à fonte oficial e siga o caminho a partir dela. Espelhos de transmissão e IPTV pirata são ilegais e frequentemente trazem golpes. Os critérios de checagem estão em [como verificamos as fontes](/fontes/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "FIFA+ tem transmissão gratuita?",
+      "a": "Depende do conteúdo e do país. A plataforma oferece vídeos e, em alguns casos, partidas ao vivo, mas a disponibilidade e as condições são definidas pela FIFA por território. Confira a página do evento."
+    },
+    {
+      "q": "Como descobrir se FIFA+ mostra um jogo específico?",
+      "a": "Comece pela fonte primária: o organizador ou o detentor dos direitos costuma divulgar quem exibe cada rodada. Depois confira se o jogo consta na grade oficial de FIFA+ para o dia e o horário certos. Na [agenda de jogos de hoje](/jogos-hoje/), o canal de cada partida aparece assim que é confirmado."
+    },
+    {
+      "q": "O acesso de FIFA+ é igual em todas as regiões?",
+      "a": "A oferta é definida por país, e não por região dentro do Brasil. O que está disponível aqui pode ser diferente de outros países, onde a FIFA tem outros parceiros. Verifique na plataforma oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "site oficial da FIFA, com acesso ao FIFA+ e comunicados de mídia"
+    }
+  ]
+}

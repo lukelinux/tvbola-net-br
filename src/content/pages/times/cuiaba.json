@@ -1,0 +1,83 @@
+{
+  "path": "/times/cuiaba/",
+  "lead": "O próximo jogo do Cuiabá aparece na ficha abaixo quando confirmado por fonte oficial, com data, horário de Brasília, adversário, competição e mando. Atenção ao fuso: a ficha usa o horário de Brasília, e Cuiabá fica uma hora atrás. Se a ficha mostrar que não há jogo confirmado, não há partida ou canal comprovados agora; consulte o clube, a Federação Mato-grossense de Futebol e a CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Cuiabá Esporte Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Cuiabá (MT)"
+    },
+    {
+      "label": "Fundação",
+      "value": "2001"
+    },
+    {
+      "label": "Apelido",
+      "value": "Dourado"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Mato-grossense de Futebol (FMF)"
+    },
+    {
+      "label": "Fuso local",
+      "value": "uma hora a menos que Brasília"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Cuiabá?",
+      "body": "A ficha só é preenchida com partida publicada pelo organizador. Até lá, exibe o aviso de jogo não confirmado.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na ficha confirmada, o horário está sempre no fuso de Brasília. Para quem está em Mato Grosso, subtraia uma hora: um jogo marcado para 20h em Brasília começa às 19h no horário local de Cuiabá. Nas partidas fora de casa, vale o mesmo raciocínio, porque o horário exibido não muda com o estádio.\n\nA ficha também traz adversário, competição, mando e fonte. Para a agenda completa do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Cuiabá ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, lista o canal só quando há confirmação oficial daquela partida. Vazio, indica que ela ainda não existe.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "A transmissão de um jogo do Cuiabá depende da competição e da série. O estadual mato-grossense tem acordos próprios; no Brasileiro, cada série tem seus contratos, e nas divisões inferiores a exibição costuma ser mais fragmentada.\n\nTambém é comum que emissoras afiliadas transmitam programação regional diferente da nacional, então confira a grade oficial para Mato Grosso, não apenas a de outra praça. Confirme quem anunciou o jogo, em que plataforma e com que tipo de acesso. Mais orientações em [onde assistir futebol](/onde-assistir/) e [canais de futebol](/canais/). IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Cuiabá",
+      "body": "O calendário reúne o Campeonato Mato-grossense, organizado pela FMF, e as competições nacionais da CBF. A série do Brasileiro varia com acesso e rebaixamento; confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) ou na tabela da CBF.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) e torneios regionais, como a Copa Verde, dependem de vaga ou convite de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Cuiabá",
+      "body": "Fundado em 2001, o Cuiabá é um clube jovem em comparação com os rivais da região Centro-Oeste. Nas competições nacionais, encontra com frequência clubes goianos como [Goiás](/times/goias/) e [Atlético-GO](/times/atletico-go/), confrontos regionais que dependem da série de cada um na edição.\n\nConhecido como Dourado, o clube usa as cores verde e amarelo. O Cuiabá costuma mandar jogos na Arena Pantanal, em Cuiabá; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Cuiabá hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Se houver partida com a data de hoje, ela está confirmada e com horário de Brasília (em Cuiabá, uma hora a menos). Se a ficha indicar que não há jogo confirmado, não há partida do Cuiabá anunciada para hoje."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Cuiabá?",
+      "a": "O canal aparece no painel de transmissões confirmadas quando o detentor dos direitos ou o clube anunciar a partida. Os direitos variam por competição, série e região de exibição, então a emissora pode mudar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar Cuiabá quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Cuiabá para escalação e atualizações, confirme data e local na tabela da FMF ou da CBF e procure narração em rádios de Mato Grosso com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

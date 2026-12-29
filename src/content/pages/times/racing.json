@@ -1,0 +1,93 @@
+{
+  "path": "/times/racing/",
+  "lead": "Para saber quando La Academia joga, consulte o site oficial do **Racing Club** e a AFA; em torneios continentais, a CONMEBOL. Com a partida confirmada, a ficha desta página traz data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome",
+      "value": "Racing Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Avellaneda (Grande Buenos Aires), Argentina"
+    },
+    {
+      "label": "Fundação",
+      "value": "1903"
+    },
+    {
+      "label": "Apelido",
+      "value": "La Academia"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estadio Presidente Perón, o Cilindro"
+    },
+    {
+      "label": "Clássico",
+      "value": "Clásico de Avellaneda (contra o Independiente)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Racing Club?",
+      "body": "A ficha acima mostra o próximo compromisso do Racing quando ele estiver confirmado: data, horário de Brasília, adversário, competição, rodada, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Racing costuma mandar seus jogos no Estadio Presidente Perón, conhecido como **El Cilindro** pelo formato circular, em Avellaneda. O estádio fica a poucas quadras do estádio do Independiente, o que dá ao clássico local um clima de bairro. Horários do futebol argentino costumam ser fixados perto da rodada; confira na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Racing Club ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, mostra o canal quando há fonte oficial para o jogo do Racing no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos da liga argentina e das competições da CONMEBOL mudam por edição, fase e território, e nem todo jogo do campeonato argentino tem transmissão no Brasil. Confirme com o comunicado da detentora dos direitos, a grade do dia e a exigência de plano. O passo a passo está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Racing Club",
+      "body": "O Racing disputa tradicionalmente o campeonato argentino da primeira divisão e a Copa Argentina. Quando se classifica na edição vigente, joga também a [Copa Libertadores](/campeonatos/libertadores/) ou a [Copa Sul-Americana](/campeonatos/sul-americana/), da CONMEBOL; a participação deve ser confirmada no site da confederação.\n\nOs horários do TVBola ficam em horário de Brasília (America/Sao_Paulo). Avellaneda segue o fuso de Buenos Aires, que costuma coincidir com o de Brasília; ainda assim, confie no horário convertido pela ficha.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Racing Club",
+      "body": "O **Clásico de Avellaneda**, contra o [Independiente](/times/independiente/), é o jogo mais esperado pela torcida racinguista: dois clubes grandes, da mesma cidade, com estádios quase vizinhos. O apelido La Academia vem do estilo de jogo associado ao clube no início do século 20, e as cores celeste e branco lembram a bandeira argentina.\n\nPara acompanhar, use o site oficial do Racing, a AFA e a CONMEBOL; o resumo diário está em [jogos de hoje](/jogos-hoje/). Nossos critérios, em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Racing Club hoje?",
+      "a": "Veja a ficha no topo da página: com jogo confirmado hoje, ele aparece com horário de Brasília. Sem confirmação, consulte o site oficial do Racing Club ou o calendário da AFA."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Racing Club?",
+      "a": "A transmissão no Brasil depende de quem tem os direitos da competição naquela edição. Verifique o anúncio oficial e a grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Racing Club quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Racing para escalações e placar, e a CONMEBOL em jogos continentais. O site da AFA traz a tabela e os resultados de cada rodada."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Racing Club",
+      "url": "https://www.racingclub.com.ar/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Asociación del Fútbol Argentino (AFA)",
+      "url": "https://www.afa.com.ar/",
+      "supports": "competições nacionais argentinas e calendário"
+    },
+    {
+      "label": "CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário e participantes da Libertadores e da Sul-Americana"
+    }
+  ]
+}

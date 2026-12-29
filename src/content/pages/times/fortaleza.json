@@ -1,0 +1,89 @@
+{
+  "path": "/times/fortaleza/",
+  "lead": "Por enquanto, o próximo jogo do Fortaleza não foi confirmado em fonte oficial. Sem data, horário e canal, a ficha desta página aparece vazia. Para saber quando o Leão do Pici joga, consulte o calendário do Fortaleza Esporte Clube e as tabelas da CBF e da Federação Cearense de Futebol. Quando houver confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Fortaleza Esporte Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Fortaleza (CE)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1918"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Leão do Pici, Tricolor do Pici"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Cearense de Futebol (FCF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Fortaleza?",
+      "body": "O clube divide o nome com a capital cearense, o que às vezes confunde buscas. A ficha acima trata do time de futebol e mostra o próximo jogo apenas quando ele é publicado pelo organizador. Sem essa publicação, aparece o aviso de partida não confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo | O que saber |\n|---|---|\n| Data e horário | Horário de Brasília, hoje igual ao do Ceará; podem ser remarcados |\n| Adversário e rodada | Da tabela oficial |\n| Competição | Conferida na edição vigente |\n| Mando | O Fortaleza costuma mandar jogos na Arena Castelão; o Pici, que inspira os apelidos, é a sede do clube |"
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Fortaleza ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, mostra onde assistir o Fortaleza ao vivo quando o canal tem confirmação oficial para aquele jogo. Painel vazio quer dizer que ainda não há canal validado.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para conferir por conta própria, procure a partida na grade oficial da emissora ou do aplicativo, confirme no anúncio do clube ou do organizador e verifique se o seu plano inclui a exibição: TV aberta, TV paga, streaming ou pay-per-view. Os direitos mudam por competição, fase e edição. IPTV pirata é ilegal e inseguro. Entenda os formatos na página de [canais de futebol](/canais/)."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Fortaleza",
+      "body": "Uma temporada típica do Tricolor do Pici inclui o [Campeonato Cearense](/campeonatos/cearense/), organizado pela FCF, competições regionais do Nordeste, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional e eventuais vagas continentais são conferidas na edição vigente; veja as páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). As partidas confirmadas do dia ficam em [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Fortaleza",
+      "body": "O **Clássico-Rei**, contra o [Ceará](/times/ceara/), é o jogo de maior rivalidade do estado e costuma lotar o Castelão. Nas competições regionais, o Fortaleza tem duelos frequentes com o [Bahia](/times/bahia/) e o [Sport Recife](/times/sport/). Em semanas de Clássico-Rei, ajustes de horário são comuns: confirme na véspera.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Fortaleza hoje?",
+      "a": "A ficha no topo mostra o jogo do dia quando ele é confirmado oficialmente. Se ela indicar que não há partida, consulte o site oficial do Fortaleza e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Fortaleza?",
+      "a": "Depende do torneio e do contrato de direitos daquela edição. O canal entra na ficha depois de aparecer na grade oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Fortaleza quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Fortaleza, as tabelas da CBF e da FCF e as rádios cearenses. Aplicativos oficiais de competição trazem o lance a lance."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Fortaleza Esporte Clube",
+      "url": "https://fortaleza1918.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Cearense de Futebol (FCF)",
+      "url": "https://www.futebolcearense.com.br/",
+      "supports": "organização do Campeonato Cearense e tabelas estaduais"
+    }
+  ]
+}

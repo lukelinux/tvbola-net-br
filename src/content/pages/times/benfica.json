@@ -1,0 +1,94 @@
+{
+  "path": "/times/benfica/",
+  "lead": "O próximo jogo do **Benfica** ainda não foi confirmado, e nenhum canal no Brasil anunciou a transmissão. Para saber quando as Águias jogam, consulte o site oficial do Sport Lisboa e Benfica e o calendário da Liga Portugal; em jogos europeus, a UEFA. Com confirmação, a ficha desta página mostra o horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sport Lisboa e Benfica"
+    },
+    {
+      "label": "Cidade",
+      "value": "Lisboa, Portugal"
+    },
+    {
+      "label": "Fundação",
+      "value": "1904"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Águias, Encarnados"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estádio da Luz"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Benfica?",
+      "body": "A ficha acima responde primeiro. Quando houver partida confirmada, ela mostra data, horário de Brasília, adversário, competição, rodada, mando e fonte. Se avisar que não há jogo confirmado, não há dado oficial suficiente para publicar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Os Encarnados costumam mandar seus jogos no Estádio da Luz, em Lisboa. Em Portugal, a Liga divulga o calendário da época antes do início, mas dia e hora exatos de cada jornada são fixados mais tarde e podem mudar quando o clube tem compromisso europeu no meio da semana. Confirme sempre o horário na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Benfica ao vivo?",
+      "body": "O painel de transmissões confirmadas fica vazio até que haja confirmação oficial. Neste momento, não há canal confirmado para jogos do Benfica no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Jogos de clubes portugueses chegam ao Brasil por contratos que mudam por edição e por competição: liga, taças nacionais e torneios da UEFA podem ter detentores diferentes. Antes de procurar o jogo, confira o anúncio de direitos da emissora ou plataforma, a grade oficial e se há exigência de assinatura. O passo a passo está em [onde assistir futebol](/onde-assistir/), e as emissoras estão em [canais de futebol](/canais/). IPTV pirata é ilegal e inseguro."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Benfica",
+      "body": "O Benfica disputa tradicionalmente a [Liga Portugal](/campeonatos/liga-portugal/), organizada pela Liga Portuguesa de Futebol Profissional, além da Taça de Portugal, organizada pela FPF, e da Taça da Liga. A participação na [UEFA Champions League](/campeonatos/champions-league/) ou em outra competição europeia depende da classificação anterior e deve ser conferida na edição vigente.\n\nTodos os horários da agenda estão em horário de Brasília (America/Sao_Paulo). Portugal adota horário de verão, então a diferença para Lisboa muda ao longo do ano; prefira o horário já convertido pela ficha.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Benfica",
+      "body": "Dois jogos dominam o calendário benfiquista:\n\n- o **dérbi de Lisboa**, contra o [Sporting CP](/times/sporting/), clássico da capital;\n- **O Clássico**, contra o [Porto](/times/porto/), o duelo entre as duas maiores cidades do país.\n\nComo muitos brasileiros acompanham o futebol português, vale guardar as fontes certas: site oficial do Benfica para comunicados, Liga Portugal para horários e UEFA para jogos europeus. O resumo diário fica em [jogos de hoje](/jogos-hoje/), e nossos critérios em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Benfica hoje?",
+      "a": "Confira a ficha desta página: jogo confirmado hoje aparece ali com horário de Brasília. Sem confirmação, o calendário oficial do Benfica e o site da Liga Portugal são as referências."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Benfica?",
+      "a": "Ainda não há canal confirmado. A emissora depende de quem detém os direitos daquela competição no Brasil na edição em curso. Verifique o comunicado oficial e a grade do dia."
+    },
+    {
+      "q": "Como acompanhar Benfica quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do clube e o site da Liga Portugal para escalações e placar."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Sport Lisboa e Benfica",
+      "url": "https://www.slbenfica.pt/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Liga Portugal",
+      "url": "https://www.ligaportugal.pt/",
+      "supports": "calendário e horários oficiais da liga portuguesa"
+    },
+    {
+      "label": "Federação Portuguesa de Futebol",
+      "url": "https://www.fpf.pt/",
+      "supports": "Taça de Portugal e competições federativas"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

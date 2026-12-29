@@ -1,0 +1,22 @@
+---
+import { refsFor } from '../utils/routes';
+/**
+ * Fontes da página: (1) sites oficiais citados no conteúdo; (2) apurações planejadas ainda pendentes,
+ * exibidas sem link inventado. Inclui a nota de metodologia (link para /fontes/).
+ */
+interface Props { path: string; sources: { label: string; url: string; supports: string }[] }
+const { path, sources } = Astro.props;
+// Referências internas de planejamento (snapshot histórico, benchmark de arquitetura) não são fontes de conteúdo.
+const internalOnly = /wayback|gazeta esportiva/i;
+const planned = refsFor(path).filter((r) => r.url && !internalOnly.test(r.entity) && !sources.some((s) => s.url === r.url));
+---
+<section class="sources-block" aria-label="Fontes">
+  <p class="panel-title">Fontes</p>
+  {(sources.length > 0 || planned.length > 0) && (
+    <ul class="sources">
+      {sources.map((s) => <li><a href={s.url} rel="noopener external" class="ext">{s.label}</a>: {s.supports}</li>)}
+      {planned.map((r) => <li><a href={r.url!} rel="noopener external" class="ext">{r.anchor || r.entity}</a>: {r.supports}{r.checked && r.checked !== 'Indisponível' && ` (consulta: ${r.checked})`}</li>)}
+    </ul>
+  )}
+  <p>Veja <a href="/fontes/">nossas fontes</a> ou <a href="/contato/">envie uma correção</a>.</p>
+</section>

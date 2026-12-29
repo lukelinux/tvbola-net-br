@@ -1,0 +1,89 @@
+{
+  "path": "/times/gremio/",
+  "lead": "Ainda não há próximo jogo do Grêmio confirmado em fonte oficial. Sem data, horário e canal, a ficha desta página está vazia. Para saber quando o Imortal joga, consulte o calendário do clube e as tabelas da CBF e da Federação Gaúcha de Futebol. Assim que houver confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Grêmio Foot-Ball Porto Alegrense"
+    },
+    {
+      "label": "Cidade",
+      "value": "Porto Alegre (RS)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1903"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Imortal, Tricolor gaúcho"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Gaúcha de Futebol (FGF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Grêmio?",
+      "body": "A ficha logo acima resume o próximo compromisso do Grêmio, mas só com dados publicados pelo organizador. Quando ela mostra que não há jogo confirmado, é porque ainda não temos uma fonte oficial para citar.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Preenchida, a ficha informa data, horário de Brasília, adversário, competição, rodada e mando. Em casa, o Grêmio costuma jogar na Arena do Grêmio, no bairro Humaitá, na Zona Norte de Porto Alegre; o local, porém, é confirmado em cada partida. O Rio Grande do Sul segue o mesmo fuso de Brasília, então o horário local do torcedor gaúcho coincide com o da ficha. Em jogos no exterior, confira a hora local informada pelo organizador."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Grêmio ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, indica onde assistir o Grêmio ao vivo quando há confirmação oficial para aquela partida. Se ele estiver vazio, nenhum canal foi validado até agora.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos de transmissão variam por competição e por edição, e às vezes por fase. Para confirmar:\n\n- procure o jogo na grade oficial da emissora ou do aplicativo;\n- confira o comunicado do clube ou do organizador;\n- verifique se o seu acesso cobre a exibição (aberto, TV paga, streaming ou pay-per-view).\n\nIPTV pirata é ilegal e pode expor seus dados. O guia de [onde assistir futebol](/onde-assistir/) explica as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Grêmio",
+      "body": "O calendário do Tricolor gaúcho normalmente começa pelo [Campeonato Gaúcho](/campeonatos/gaucho/), organizado pela FGF, e segue pelo Campeonato Brasileiro e pela [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional muda de acordo com a campanha anterior: confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). Competições sul-americanas dependem de classificação. A página de [jogos de hoje](/jogos-hoje/) lista as partidas confirmadas do dia.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Grêmio",
+      "body": "O **Gre-Nal**, contra o [Internacional](/times/internacional/), é um dos clássicos mais intensos do país e divide Porto Alegre ao meio. No estadual, o [Juventude](/times/juventude/), de Caxias do Sul, é um adversário frequente. O apelido Imortal vem da fama do clube de reagir em situações adversas.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Grêmio hoje?",
+      "a": "A ficha no topo responde quando há partida confirmada. Se ela indicar que não há jogo, consulte o site oficial do Grêmio e a tabela da competição antes de concluir."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Grêmio?",
+      "a": "O canal depende do torneio e do contrato de direitos daquela edição. A emissora ou plataforma entra na ficha depois de aparecer na grade oficial ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Grêmio quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Grêmio, as tabelas da CBF e da FGF e a cobertura das rádios gaúchas, muito tradicionais no acompanhamento do futebol local."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Grêmio Foot-Ball Porto Alegrense",
+      "url": "https://gremio.net/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Gaúcha de Futebol (FGF)",
+      "url": "https://www.fgf.com.br/",
+      "supports": "organização do Campeonato Gaúcho e tabelas estaduais"
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+[
+ {
+  "page": "/campeonatos/brasileirao-serie-a/",
+  "entity": "CBF",
+  "url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro/campeonato-brasileiro-serie-a/onde-assistir-a-ultima-rodada-do-brasileirao-serie-a",
+  "note": null,
+  "anchor": "Exemplo de guia de rodada",
+  "supports": "Exemplo de publicação oficial de transmissões por rodada",
+  "checked": "Indisponível",
+  "verification": "URL registrada no diagnóstico; revalidar"
+ },
+ {
+  "page": "/apostas/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/",
+  "entity": "Ministério da Fazenda / Secom",
+  "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+  "note": null,
+  "anchor": "Cronograma oficial",
+  "supports": "Devolução e prazos históricos",
+  "checked": "05/10/2026; revalidar",
+  "verification": "Consultar atualizações; não prometer devolução"
+ },
+ {
+  "page": "/apostas/",
+  "entity": "Governo Federal",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+  "note": null,
+  "anchor": "Reserva financeira",
+  "supports": "Procedimento posterior para restituições",
+  "checked": "11/2026",
+  "verification": "Revalidar requisitos e data"
+ },
+ {
+  "page": "/apostas/casas-de-apostas/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/casas-de-apostas/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/casas-de-apostas/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/legislacao/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/legislacao/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/legislacao/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bets-autorizadas/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bets-autorizadas/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bets-autorizadas/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/saldos-e-restituicoes/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/saldos-e-restituicoes/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/saldos-e-restituicoes/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/saldos-e-restituicoes/",
+  "entity": "Ministério da Fazenda / Secom",
+  "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+  "note": null,
+  "anchor": "Cronograma oficial",
+  "supports": "Devolução e prazos históricos",
+  "checked": "05/10/2026; revalidar",
+  "verification": "Consultar atualizações; não prometer devolução"
+ },
+ {
+  "page": "/apostas/saldos-e-restituicoes/",
+  "entity": "Governo Federal",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+  "note": null,
+  "anchor": "Reserva financeira",
+  "supports": "Procedimento posterior para restituições",
+  "checked": "11/2026",
+  "verification": "Revalidar requisitos e data"
+ },
+ {
+  "page": "/apostas/fraudes-e-golpes/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/fraudes-e-golpes/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/fraudes-e-golpes/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/fraudes-e-golpes/",
+  "entity": "Ministério da Fazenda / Secom",
+  "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+  "note": null,
+  "anchor": "Cronograma oficial",
+  "supports": "Devolução e prazos históricos",
+  "checked": "05/10/2026; revalidar",
+  "verification": "Consultar atualizações; não prometer devolução"
+ },
+ {
+  "page": "/apostas/fraudes-e-golpes/",
+  "entity": "Governo Federal",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+  "note": null,
+  "anchor": "Reserva financeira",
+  "supports": "Procedimento posterior para restituições",
+  "checked": "11/2026",
+  "verification": "Revalidar requisitos e data"
+ },
+ {
+  "page": "/apostas/jogo-responsavel/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/jogo-responsavel/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/jogo-responsavel/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/odds/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/odds/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/odds/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bonus/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bonus/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/bonus/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/pagamentos-e-pix/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/pagamentos-e-pix/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/pagamentos-e-pix/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/pagamentos-e-pix/",
+  "entity": "Ministério da Fazenda / Secom",
+  "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+  "note": null,
+  "anchor": "Cronograma oficial",
+  "supports": "Devolução e prazos históricos",
+  "checked": "05/10/2026; revalidar",
+  "verification": "Consultar atualizações; não prometer devolução"
+ },
+ {
+  "page": "/apostas/pagamentos-e-pix/",
+  "entity": "Governo Federal",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+  "note": null,
+  "anchor": "Reserva financeira",
+  "supports": "Procedimento posterior para restituições",
+  "checked": "11/2026",
+  "verification": "Revalidar requisitos e data"
+ },
+ {
+  "page": "/apostas/aplicativos/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/aplicativos/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/aplicativos/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/aplicativos/",
+  "entity": "Ministério da Fazenda / Secom",
+  "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+  "note": null,
+  "anchor": "Cronograma oficial",
+  "supports": "Devolução e prazos históricos",
+  "checked": "05/10/2026; revalidar",
+  "verification": "Consultar atualizações; não prometer devolução"
+ },
+ {
+  "page": "/apostas/aplicativos/",
+  "entity": "Governo Federal",
+  "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/governo-federal-estabelece-regras-para-uso-da-reserva-financeira-das-bets-na-devolucao-de-valores-aos-apostadores",
+  "note": null,
+  "anchor": "Reserva financeira",
+  "supports": "Procedimento posterior para restituições",
+  "checked": "11/2026",
+  "verification": "Revalidar requisitos e data"
+ },
+ {
+  "page": "/apostas/loterias-e-quota-fixa/",
+  "entity": "SPA/MF",
+  "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+  "note": null,
+  "anchor": "SPA/MF",
+  "supports": "Situação regulatória e escopo atual",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/loterias-e-quota-fixa/",
+  "entity": "Congresso Nacional",
+  "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+  "note": null,
+  "anchor": "Congresso Nacional",
+  "supports": "Vigência, atos e tramitação",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/apostas/loterias-e-quota-fixa/",
+  "entity": "Planalto",
+  "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+  "note": null,
+  "anchor": "Planalto",
+  "supports": "Texto da MP de 25/09/2026",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Consultada; revalidar antes de publicar"
+ },
+ {
+  "page": "/fontes/",
+  "entity": "Google Search Central",
+  "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+  "note": null,
+  "anchor": "Políticas de spam",
+  "supports": "Políticas de spam e qualidade do Google",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Revalidar"
+ },
+ {
+  "page": "/fontes/",
+  "entity": "Google Search Central",
+  "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+  "note": null,
+  "anchor": "Dados estruturados suportados",
+  "supports": "Elegibilidade e schema real",
+  "checked": "28/12/2026 (consulta)",
+  "verification": "Revalidar"
+ }
+]

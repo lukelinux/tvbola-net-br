@@ -1,0 +1,38 @@
+---
+import { getEntry, getCollection } from 'astro:content';
+import { routes } from '../utils/routes';
+import TeamPage from '../components/templates/TeamPage.astro';
+import CompetitionPage from '../components/templates/CompetitionPage.astro';
+import ChannelPage from '../components/templates/ChannelPage.astro';
+import HubPage from '../components/templates/HubPage.astro';
+import AgendaPage from '../components/templates/AgendaPage.astro';
+import GenericPage from '../components/templates/GenericPage.astro';
+import SearchPage from '../components/templates/SearchPage.astro';
+import type { PageContent, RouteDef } from '../types';
+
+/** Gera exatamente as 168 rotas internas aprovadas (a home fica em index.astro). */
+export async function getStaticPaths() {
+  // ALLOW_MISSING_CONTENT=true somente para desenvolvimento incremental; o build padrão exige as 169 rotas.
+  const have = new Set((await getCollection('pages')).map((e) => e.id));
+  const allowMissing = import.meta.env.ALLOW_MISSING_CONTENT === 'true';
+  return routes
+    .filter((r) => r.path !== '/' && (!allowMissing || have.has(r.path)))
+    .map((r) => ({ params: { slug: r.path.replace(/^\/|\/$/g, '') }, props: { route: r } }));
+}
+
+interface Props { route: RouteDef }
+const { route } = Astro.props;
+const entry = await getEntry('pages', route.path);
+if (!entry) throw new Error(`Conteúdo editorial ausente para ${route.path} (src/content/pages)`);
+const content = entry.data as PageContent;
+
+const Template =
+  route.template === 'team' ? TeamPage
+  : route.template === 'competition' ? CompetitionPage
+  : route.template === 'channel' ? ChannelPage
+  : route.template === 'hub' ? HubPage
+  : route.template === 'agenda' ? AgendaPage
+  : route.template === 'search' ? SearchPage
+  : GenericPage;
+---
+<Template route={route} content={content} />

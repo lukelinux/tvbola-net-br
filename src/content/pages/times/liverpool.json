@@ -1,0 +1,93 @@
+{
+  "path": "/times/liverpool/",
+  "lead": "Quando o próximo jogo do Liverpool tiver data e horário oficiais, a ficha acima mostra tudo em horário de Brasília, com o canal no Brasil se a transmissão estiver anunciada. Para checar agora, consulte o [site oficial do Liverpool FC](https://www.liverpoolfc.com/) e a tabela da [Premier League](https://www.premierleague.com/).",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Liverpool Football Club"
+    },
+    {
+      "label": "Cidade",
+      "value": "Liverpool, Inglaterra"
+    },
+    {
+      "label": "Fundação",
+      "value": "1892"
+    },
+    {
+      "label": "Apelido",
+      "value": "Reds"
+    },
+    {
+      "label": "Liga nacional",
+      "value": "Premier League"
+    },
+    {
+      "label": "Clássico da cidade",
+      "value": "Merseyside derby (Everton)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Liverpool?",
+      "body": "Os Reds aparecem na ficha acima com jogo confirmado por fonte oficial. Na Inglaterra, os horários são definidos rodada a rodada, então a partida pode entrar na ficha só algumas semanas antes.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Um detalhe do futebol inglês que confunde o torcedor brasileiro: a tabela da Premier League sai com datas-base, mas os jogos são remanejados para outros dias e horários conforme a televisão britânica e as copas. A data definitiva às vezes só aparece algumas semanas antes.\n\nO TVBola mostra o horário de Brasília (America/Sao_Paulo). Como o Reino Unido muda o relógio no horário de verão e o Brasil não, a diferença entre Liverpool e Brasília não é a mesma o ano todo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Liverpool ao vivo?",
+      "body": "O painel acima mostra canal, tipo de acesso e fonte do próximo jogo do Liverpool depois da confirmação oficial.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "| Pergunta | Onde responder |\n|---|---|\n| Quem transmite essa competição no Brasil? | Comunicados do organizador e da emissora |\n| O jogo está na grade? | Programação oficial do canal ou do app |\n| É aberto, pago ou streaming? | Página oficial do serviço |\n\nLiga inglesa, copas e torneios da UEFA podem ter donos diferentes no Brasil. Veja também [canais de futebol](/canais/). Sinais não autorizados são ilegais e arriscados."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Liverpool",
+      "body": "O Liverpool disputa tradicionalmente a [Premier League](/campeonatos/premier-league/) e as copas inglesas da FA. Competições europeias, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da classificação da temporada anterior; confirme no site da [UEFA](https://www.uefa.com/).\n\nO clube costuma mandar jogos em Anfield, no norte da cidade.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Liverpool",
+      "body": "O Merseyside derby, contra o [Everton](/times/everton/), é o clássico de Liverpool: os dois estádios históricos ficam a poucos quilômetros um do outro. A outra grande rivalidade é com o [Manchester United](/times/manchester-united/), duelo entre as duas cidades mais vitoriosas do noroeste da Inglaterra.\n\nNo dia, confira a lista de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Liverpool hoje?",
+      "a": "Confira a ficha do próximo jogo no início desta página. Se houver partida confirmada hoje, ela aparecerá com horário de Brasília. Se não, verifique o calendário oficial do Liverpool, já que mudanças de data são frequentes no futebol inglês."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Liverpool?",
+      "a": "Os direitos variam por competição e por temporada no Brasil. Quando a transmissão for confirmada pela emissora ou pelo organizador, ela aparece no painel de transmissões com a fonte."
+    },
+    {
+      "q": "Como acompanhar Liverpool quando não há transmissão confirmada?",
+      "a": "Use o site e o aplicativo oficiais do Liverpool, a central de jogos da Premier League e o site da UEFA em partidas europeias. Lá estão placar, escalações e resumos autorizados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Liverpool FC",
+      "url": "https://www.liverpoolfc.com/",
+      "supports": "identidade do clube e calendário"
+    },
+    {
+      "label": "Premier League",
+      "url": "https://www.premierleague.com/",
+      "supports": "calendário do campeonato inglês"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias"
+    }
+  ]
+}

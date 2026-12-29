@@ -1,0 +1,44 @@
+{
+  "path": "/sobre/",
+  "lead": "O TVBola é um guia independente de futebol no Brasil. Organizamos a agenda de jogos confirmados, páginas de times e campeonatos e orientações sobre onde assistir por meios oficiais. Este é um projeto novo, sem relação com sites que usaram este domínio anteriormente.",
+  "facts": [],
+  "sections": [
+    {
+      "heading": "O que é o TVBola?",
+      "body": "O TVBola ajuda o torcedor a responder três perguntas: quando o time joga, em que horário de Brasília e qual fonte oficial confirma a transmissão. O conteúdo é produzido a partir de fontes públicas e oficiais, com critérios descritos na [Política editorial](/politica-editorial/).",
+      "subsections": [
+        {
+          "heading": "Responsabilidades, evidência e atualização",
+          "body": "Cada partida exibida registra a fonte consultada e o horário da última verificação. Seguimos uma ordem de prioridade: organizador da competição, depois clube ou federação, depois a grade oficial da emissora com direitos. Os critérios completos estão em [Fontes e metodologia](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "O que cobrimos e o que não oferecemos?",
+      "body": "**Cobrimos:**\n\n- agenda de jogos com status (confirmado, adiado, cancelado ou pendente);\n- páginas de clubes brasileiros e internacionais;\n- páginas de campeonatos e de canais, com tipo de acesso.\n\n**Não oferecemos:**\n\n- transmissão de jogos ou links para sinais não autorizados;\n- publicidade de apostas ou links de afiliados;\n- venda de assinaturas ou ingressos."
+    },
+    {
+      "heading": "Quem responde pelo conteúdo?",
+      "body": "O conteúdo é apurado e revisado pela equipe do TVBola, a partir das fontes oficiais de cada informação. Cada partida mostra a fonte consultada e o horário da última verificação, para que você confira o dado na origem. Não publicamos biografias ou credenciais que não possam ser verificadas."
+    },
+    {
+      "heading": "Como entrar em contato?",
+      "body": "Correções e dúvidas editoriais ficam na página [Contato e correções](/contato/). O site não tem formulário nem coleta dados pessoais; os detalhes estão na [Política de privacidade](/privacidade/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "O TVBola transmite partidas?",
+      "a": "Não. Informamos a agenda confirmada e indicamos a fonte oficial (organizador, clube ou emissora com direitos) para que você assista por um meio autorizado."
+    },
+    {
+      "q": "Como são verificadas as informações?",
+      "a": "Consultamos primeiro o organizador da competição, depois o clube ou a federação e, para transmissão, a grade oficial da emissora com direitos. Cada jogo exibe a fonte e o horário da última verificação; sem confirmação oficial, o status fica como pendente."
+    },
+    {
+      "q": "Como pedir correção?",
+      "a": "Envie o endereço da página, o dado que está errado e a fonte oficial que mostra a informação correta. Veja como fazer o envio na página de contato."
+    }
+  ],
+  "sources": []
+}

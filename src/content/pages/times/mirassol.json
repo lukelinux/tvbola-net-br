@@ -1,0 +1,84 @@
+{
+  "path": "/times/mirassol/",
+  "lead": "A ficha do próximo jogo, logo abaixo, mostra a partida do Mirassol quando ela estiver confirmada por fonte oficial: data, horário de Brasília, adversário, competição e mando. Para conferir datas antes disso, use os canais oficiais do clube, a tabela da Federação Paulista de Futebol e a da CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Mirassol Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Mirassol (SP), região de São José do Rio Preto"
+    },
+    {
+      "label": "Fundação",
+      "value": "1925"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Leão, Leão da Alta Araraquarense"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Paulista de Futebol (FPF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Mirassol?",
+      "body": "O Mirassol é um clube do noroeste paulista, e sua agenda segue o fuso de Brasília. A ficha exibe a partida assim que ela é publicada pelo organizador.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Uma ficha preenchida responde quatro perguntas de uma vez: quando é o jogo (data e horário de Brasília), contra quem, por qual competição e onde. O mando indica se o Leão joga em Mirassol ou fora; em jogos fora de casa, a viagem para outras regiões do país não altera o horário exibido, que continua em Brasília.\n\nSe a ficha estiver vazia, isso pode significar intervalo entre competições ou tabela ainda não detalhada. Para outras partidas do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Mirassol ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando houver anúncio oficial para a partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "O canal de um jogo do Mirassol depende da competição: o estadual tem seus próprios contratos, e o Brasileiro tem acordos negociados série a série. Em séries inferiores, a exibição costuma ser mais fragmentada, com parte dos jogos em plataformas de streaming ou sem transmissão. Para conferir:\n\n1. procure o anúncio no site ou nas redes oficiais do clube;\n2. confirme na grade oficial da emissora ou plataforma citada;\n3. verifique se o acesso é aberto ou exige assinatura.\n\nVeja também o guia de [onde assistir futebol](/onde-assistir/). Transmissões piratas são ilegais e arriscadas."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Mirassol",
+      "body": "O ano do Mirassol costuma começar pelo [Campeonato Paulista](/campeonatos/paulistao/), organizado pela FPF, e seguir com o Campeonato Brasileiro na série definida pela edição anterior. O clube já disputou diferentes divisões nacionais, então não trate a série como fixa: confira a edição vigente nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) ou na tabela da CBF.\n\nA participação na [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de classificação de cada ano, como desempenho no estadual ou ranking.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Mirassol",
+      "body": "O Mirassol não tem um clássico de alcance nacional, mas os duelos regionais têm peso para a torcida do interior. Na mesma região está o [Novorizontino](/times/novorizontino/), de Novo Horizonte, e o [Red Bull Bragantino](/times/bragantino/) é outro clube do interior paulista com presença recente nas competições nacionais.\n\nAs cores do clube são o amarelo e o verde. O Mirassol costuma mandar jogos no Estádio José Maria de Campos Maia, o Maião, mas confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Mirassol hoje?",
+      "a": "Consulte a ficha do próximo jogo nesta página. Uma partida com a data de hoje significa jogo confirmado por fonte oficial. Se não houver jogo listado, os canais oficiais do clube informam eventuais alterações."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Mirassol?",
+      "a": "O canal é informado depois do anúncio oficial do detentor dos direitos ou do clube. Nesse momento, o painel de transmissões confirmadas exibe o nome do canal e a fonte. Os contratos variam por competição e série."
+    },
+    {
+      "q": "Como acompanhar Mirassol quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Mirassol para escalação e atualizações, confira data e local na tabela da FPF ou da CBF e procure narrações em emissoras de rádio com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    },
+    {
+      "label": "Federação Paulista de Futebol (FPF)",
+      "url": "https://www.futebolpaulista.com.br/",
+      "supports": "tabela oficial do Campeonato Paulista e demais competições estaduais de São Paulo"
+    }
+  ]
+}

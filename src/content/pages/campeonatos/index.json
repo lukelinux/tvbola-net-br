@@ -1,0 +1,90 @@
+{
+  "path": "/campeonatos/",
+  "lead": "O TVBola organiza os campeonatos em cinco grupos: competições nacionais do Brasil, estaduais, torneios sul-americanos, ligas e copas europeias e competições globais e de seleções. Cada página reúne a agenda confirmada em horário de Brasília, o painel de transmissões comprovadas e o caminho para conferir tabela e regulamento da edição vigente no site oficial do organizador.",
+  "facts": [
+    {
+      "label": "Competições no guia",
+      "value": "33 páginas de campeonatos e seleção"
+    },
+    {
+      "label": "Horário exibido",
+      "value": "Brasília (America/Sao_Paulo)"
+    },
+    {
+      "label": "Fontes primárias",
+      "value": "CBF, federações estaduais, CONMEBOL, UEFA, FIFA e ligas oficiais"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Sempre conferida no regulamento oficial de cada competição"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais campeonatos estão no TVBola?",
+      "body": "O guia cobre os torneios que o público brasileiro mais acompanha, divididos por abrangência:\n\n- **Brasil (nacionais):** as quatro séries do Brasileirão, a Copa do Brasil, o Brasileirão Feminino e torneios regionais e de base.\n- **Estaduais:** oito campeonatos organizados pelas federações de cada estado.\n- **América do Sul:** torneios de clubes e de seleções da CONMEBOL.\n- **Europa:** as copas de clubes da UEFA e sete ligas nacionais.\n- **Global e seleções:** competições da FIFA, a MLS e a agenda da Seleção Brasileira.\n\nEm cada página, você vê onde está a informação oficial e o que já foi confirmado.",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "Em cada página de campeonato, a agenda só exibe partidas com data e horário publicados pelo organizador, convertidos para Brasília, com rodada ou fase e fonte. Quando não houver jogo validado, a página diz isso em vez de estimar datas. Para ver tudo o que acontece no dia, use os [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Competições brasileiras e estaduais",
+      "body": "**Nacionais (CBF):** [Brasileirão Série A](/campeonatos/brasileirao-serie-a/), [Brasileirão Série B](/campeonatos/brasileirao-serie-b/), [Brasileirão Série C](/campeonatos/brasileirao-serie-c/), [Brasileirão Série D](/campeonatos/brasileirao-serie-d/), [Copa do Brasil](/campeonatos/copa-do-brasil/) e [Brasileirão Feminino](/campeonatos/brasileirao-feminino/).\n\n**Regional e base:** [Copa do Nordeste](/campeonatos/copa-do-nordeste/), com clubes dos nove estados nordestinos, e [Copa São Paulo de Futebol Júnior](/campeonatos/copinha/), a Copinha, organizada pela Federação Paulista de Futebol.\n\n**Estaduais:** [Campeonato Paulista](/campeonatos/paulistao/) (FPF), [Campeonato Carioca](/campeonatos/carioca/) (FERJ), [Campeonato Mineiro](/campeonatos/mineiro/) (FMF), [Campeonato Gaúcho](/campeonatos/gaucho/) (FGF), [Campeonato Baiano](/campeonatos/baiano/) (FBF), [Campeonato Cearense](/campeonatos/cearense/) (FCF), [Campeonato Pernambucano](/campeonatos/pernambucano/) e [Campeonato Paranaense](/campeonatos/paranaense/), cada um organizado pela federação do seu estado.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Direitos de transmissão mudam por edição, fase e plano, e nos estaduais um jogo pode passar na TV aberta só em parte do estado. Por isso o TVBola só mostra um canal depois de confirmá-lo. O guia de [canais de futebol](/canais/) explica os tipos de acesso, e o de [onde assistir futebol](/onde-assistir/) mostra como checar a grade oficial. Sinais não oficiais e IPTV pirata são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Torneios internacionais e seleções",
+      "body": "**América do Sul (CONMEBOL):** [Copa Libertadores](/campeonatos/libertadores/), [Copa Sul-Americana](/campeonatos/sul-americana/) e [Copa América](/campeonatos/copa-america/).\n\n**Europa (copas da UEFA):** [UEFA Champions League](/campeonatos/champions-league/) e [UEFA Europa League](/campeonatos/europa-league/).\n\n**Europa (ligas nacionais):** [Premier League](/campeonatos/premier-league/), [La Liga](/campeonatos/la-liga/), [Bundesliga](/campeonatos/bundesliga/), [Serie A Italiana](/campeonatos/serie-a-italiana/), [Ligue 1](/campeonatos/ligue-1/), [Liga Portugal](/campeonatos/liga-portugal/) e [Eredivisie](/campeonatos/eredivisie/).\n\n**América do Norte:** [Major League Soccer](/campeonatos/mls/).\n\n**Global e seleções (FIFA):** [Copa do Mundo FIFA](/campeonatos/copa-do-mundo/), [Eliminatórias da Copa do Mundo](/campeonatos/eliminatorias/), [Mundial de Clubes FIFA](/campeonatos/mundial-de-clubes/) e a agenda da [Seleção Brasileira](/campeonatos/selecao-brasileira/).\n\nEm torneios no exterior, o horário é convertido para Brasília a partir do horário local oficial, porque a diferença muda com o horário de verão de outros países.",
+      "subsections": []
+    },
+    {
+      "heading": "Como consultar jogos e canais por campeonato?",
+      "body": "1. Abra a página do campeonato e veja a agenda confirmada no topo.\n2. Confira, no painel de transmissões, se já há canal comprovado para a partida.\n3. Consulte tabela e regulamento no site oficial do organizador: CBF, federação estadual, CONMEBOL, UEFA, FIFA ou a liga.\n4. Perto do jogo, confirme de novo: horários e locais podem mudar.\n\nPara seguir um clube em todas as competições, use a lista de [times de futebol](/times/). Os critérios de checagem estão em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Como diferenciar as divisões?",
+      "a": "No Brasil, a Série A é a elite nacional, seguida das Séries B, C e D, com acesso e rebaixamento entre elas definidos no regulamento de cada edição. Os estaduais têm divisões próprias, como a Série A1 em São Paulo ou o Módulo I em Minas. Nas ligas europeias, a primeira divisão também se liga à segunda por acesso e rebaixamento."
+    },
+    {
+      "q": "Onde acompanhar competições femininas?",
+      "a": "A página do Brasileirão Feminino reúne a agenda confirmada da competição organizada pela CBF, dividida em séries. Tabela e regulamento ficam no site oficial da CBF. A cobertura costuma variar entre TV, streaming e canais oficiais, então o canal de cada jogo só aparece aqui depois de confirmado."
+    },
+    {
+      "q": "Como conferir a programação de um torneio?",
+      "a": "Abra a página do campeonato no TVBola para ver os jogos já confirmados em horário de Brasília. Depois, confira o calendário e o regulamento no site do organizador e a grade oficial da emissora. Se a agenda estiver vazia, ainda não há partida validada para a edição vigente."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "competições nacionais e Seleção Brasileira"
+    },
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "torneios sul-americanos de clubes e seleções"
+    },
+    {
+      "label": "Site oficial da UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "competições europeias de clubes"
+    },
+    {
+      "label": "Site oficial da FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "Copa do Mundo, Mundial de Clubes e eliminatórias"
+    }
+  ]
+}

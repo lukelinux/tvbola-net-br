@@ -1,0 +1,12 @@
+---
+import EditorialFigure from './EditorialFigure.astro';
+import { sectionImages } from '../utils/editorial';
+
+interface Props { path: string; heading: string }
+const imgs = sectionImages(Astro.props.path, Astro.props.heading);
+---
+{imgs.length > 0 && (
+  <div class="tvb-section-band">
+    {imgs.map((im) => <EditorialFigure image={im} variant="section" sizes="(min-width: 800px) 420px, 100vw" />)}
+  </div>
+)}

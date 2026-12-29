@@ -1,0 +1,110 @@
+{
+  "path": "/apostas/aplicativos/",
+  "lead": "Pelo texto da MP 1.394/2026, consultado em 29/12/2026, as antigas plataformas deveriam tirar do ar sites e aplicativos de apostas de quota fixa, e lojas de aplicativos e sistemas operacionais passaram a ter o dever de bloquear esses produtos. Hoje, um app de apostas recebido por mensagem, sobretudo em arquivo APK, é um risco de segurança. Não instale e não informe dados.",
+  "facts": [
+    {
+      "label": "Prazo para tirar apps do ar (texto da MP)",
+      "value": "Dez dias após a publicação"
+    },
+    {
+      "label": "Indisponibilidade informada pela Fazenda",
+      "value": "A partir de 06/10/2026"
+    },
+    {
+      "label": "Lojas de aplicativos",
+      "value": "Dever de bloqueio previsto no texto da MP"
+    },
+    {
+      "label": "Sanções às plataformas digitais",
+      "value": "Aplicadas pelo Ministério da Justiça"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "O que mudou para aplicativos de apostas?",
+      "body": "Segundo o texto publicado da MP 1.394/2026:\n\n- as operadoras deveriam tornar indisponíveis seus sites e aplicativos dez dias após a publicação;\n- lojas de aplicativos e sistemas operacionais devem impedir a oferta de produtos proibidos;\n- provedores de aplicações de internet devem impedir a circulação de conteúdo vedado e removê-lo quando notificados;\n- o descumprimento pode gerar sanções aplicadas pelo [Ministério da Justiça e Segurança Pública](https://www.gov.br/mj/pt-br).\n\nO [Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/) informou que sites e aplicativos deveriam ficar indisponíveis a partir de 6 de outubro de 2026.",
+      "subsections": [
+        {
+          "heading": "Fonte normativa e data de consulta",
+          "body": "Fontes consultadas em 29/12/2026: [texto da MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm), [tramitação no Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871), [SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa) e [comunicado do Ministério da Fazenda](https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/). Orientações gerais de segurança digital: [Cartilha de Segurança para Internet do CERT.br](https://cartilha.cert.br/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como identificar app ou atualização suspeita?",
+      "body": "Desconfie quando:\n\n- o aplicativo chega por link ou arquivo em mensagem, e não pela loja oficial do celular;\n- a mensagem fala em \"nova versão\", \"atualização obrigatória\" ou \"app para receber restituição\";\n- o celular pede para permitir \"instalação de fontes desconhecidas\";\n- o app pede acesso a SMS, contatos, acessibilidade ou sobreposição de tela sem motivo claro;\n- o nome ou o ícone imitam uma marca conhecida, um banco ou um órgão público;\n- o app pede senha do banco, código de verificação ou foto de documento.",
+      "subsections": [
+        {
+          "heading": "Diferença entre informação histórica e vigente",
+          "body": "Antes de 25/09/2026, plataformas autorizadas mantinham aplicativos próprios e enviavam atualizações. Esse cenário é histórico. Pelo texto da MP, esses aplicativos deveriam sair do ar. Um app antigo que ainda está no seu celular não recebe atualizações legítimas da operadora para continuar funcionando com apostas, e qualquer \"atualização\" recebida por mensagem deve ser tratada como suspeita. A situação das antigas autorizações está em [bets autorizadas Brasil](/apostas/bets-autorizadas/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como proteger dados e permissões?",
+      "body": "Medidas práticas:\n\n1. Desinstale aplicativos de apostas que não usa mais. Antes, anote ou salve comprovantes de saldo, se ainda acessíveis.\n2. Revise permissões nas configurações do celular e retire acessos a SMS, contatos e acessibilidade de apps que não precisam deles.\n3. Mantenha bloqueada a instalação de apps de fontes desconhecidas.\n4. Atualize o sistema operacional pela configuração oficial do aparelho.\n5. Ative a verificação em duas etapas no e-mail e no aplicativo de mensagens.\n6. Troque senhas que tenham sido usadas em antigas plataformas, sobretudo se repetidas em outros serviços.\n\nSe o seu banco ou cartão estiverem envolvidos, veja [Pix em casas de apostas legislação](/apostas/pagamentos-e-pix/).",
+      "subsections": []
+    },
+    {
+      "heading": "Onde consultar orientações oficiais?",
+      "body": "| Tema | Onde consultar |\n|---|---|\n| Regras da proibição | [MP 1.394/2026 no Planalto](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm) e [Congresso Nacional](https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871) |\n| Avisos sobre apostas | [SPA/MF](https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa) |\n| Segurança digital | [Cartilha do CERT.br](https://cartilha.cert.br/) |\n| Dados pessoais | [ANPD](https://www.gov.br/anpd/pt-br) |\n| Reclamação contra empresa | [Consumidor.gov.br](https://www.consumidor.gov.br/) ou Procon |\n\nPara reconhecer abordagens fraudulentas, veja [golpe casa de apostas](/apostas/fraudes-e-golpes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Um APK recebido por mensagem é confiável?",
+      "a": "Não. Arquivos APK enviados por mensagem não passam pela verificação das lojas oficiais e podem conter programas que leem SMS, capturam senhas ou controlam o aparelho. Além disso, pelo texto da MP 1.394/2026, os aplicativos de apostas de quota fixa deveriam sair do ar. Apague o arquivo e não o instale."
+    },
+    {
+      "q": "Uma loja oficial garante autorização regulatória?",
+      "a": "Não. Estar numa loja oficial reduz alguns riscos de segurança, mas não comprova permissão legal. Pelo texto da MP 1.394/2026, as autorizações foram extintas e as lojas devem bloquear produtos proibidos. Se um app de apostas de quota fixa aparecer em uma loja, isso não o torna permitido no Brasil."
+    },
+    {
+      "q": "Como agir se houver suspeita de fraude?",
+      "a": "Desconecte o aparelho da internet, desinstale o app suspeito, troque senhas a partir de outro dispositivo e ative a verificação em duas etapas. Avise o seu banco por canal oficial, peça a contestação de transações e registre boletim de ocorrência na Polícia Civil."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Planalto: texto da Medida Provisória nº 1.394, de 25/09/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm",
+      "supports": "texto publicado da MP (proibição, alcance, extinção de autorizações, devolução de valores, publicidade, revogações); consulta em 29/12/2026"
+    },
+    {
+      "label": "Congresso Nacional: tramitação da MPV 1.394/2026",
+      "url": "https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871",
+      "supports": "situação da tramitação, comissão mista, emendas, prorrogação e prazo de deliberação; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: Secretaria de Prêmios e Apostas (SPA/MF), página de apostas de quota fixa",
+      "url": "https://www.gov.br/fazenda/pt-br/composicao/orgaos/secretaria-de-premios-e-apostas/apostas-de-quota-fixa",
+      "supports": "aviso oficial sobre a MP 1.394/2026 e histórico do regime de autorização; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Fazenda: notícia sobre o prazo de retirada voluntária de recursos (05/10/2026)",
+      "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/outubro/bets-prazo-para-retirada-voluntaria-de-recursos-termina-nesta-segunda-feira-5-10/",
+      "supports": "cronograma oficial de retirada e devolução de saldos e papel da Caixa; consulta em 29/12/2026"
+    },
+    {
+      "label": "Ministério da Justiça e Segurança Pública",
+      "url": "https://www.gov.br/mj/pt-br",
+      "supports": "fiscalização de publicidade e defesa do consumidor (Senacon)"
+    },
+    {
+      "label": "Cartilha de Segurança para Internet (CERT.br/NIC.br)",
+      "url": "https://cartilha.cert.br/",
+      "supports": "boas práticas de segurança digital, golpes e aplicativos"
+    },
+    {
+      "label": "Autoridade Nacional de Proteção de Dados (ANPD)",
+      "url": "https://www.gov.br/anpd/pt-br",
+      "supports": "direitos do titular de dados pessoais (LGPD)"
+    },
+    {
+      "label": "Consumidor.gov.br (Senacon/Ministério da Justiça)",
+      "url": "https://www.consumidor.gov.br/",
+      "supports": "canal público de reclamação de consumidores"
+    }
+  ]
+}

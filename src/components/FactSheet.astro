@@ -1,0 +1,13 @@
+---
+interface Props { facts: { label: string; value: string }[]; title?: string; image?: { src: string; alt: string; width: number; height: number } | null }
+const { facts, title = 'Ficha', image = null } = Astro.props;
+---
+{facts.length > 0 && (
+  <div class="aside-box">
+    {image && <img class="fact-crest" src={image.src} width="112" height="112" alt={image.alt} fetchpriority="high" decoding="async" />}
+    <p class="panel-title">{title}</p>
+    <dl class="facts">
+      {facts.map((f) => <><dt>{f.label}</dt><dd>{f.value}</dd></>)}
+    </dl>
+  </div>
+)}

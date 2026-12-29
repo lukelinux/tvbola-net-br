@@ -1,0 +1,73 @@
+{
+  "path": "/campeonatos/baiano/",
+  "lead": "Os jogos do Campeonato Baiano aparecem no TVBola quando estão confirmados na tabela oficial da Federação Bahiana de Futebol, em horário de Brasília. Se ainda não houver comprovação de transmissão, a partida fica como “transmissão ainda não confirmada”. O formato do Baianão muda de uma edição para outra, e o Ba-Vi costuma concentrar as atenções do torneio.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "Federação Bahiana de Futebol (FBF)"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Estadual (Bahia)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Ba-Vi (Bahia x Vitória)"
+    },
+    {
+      "label": "Edição vigente",
+      "value": "Confirmar no regulamento oficial da FBF"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Campeonato Baiano?",
+      "body": "O Baianão costuma ocupar o primeiro trimestre, e a agenda acima mostra os jogos confirmados pela Federação Bahiana, com mandante, visitante, cidade e horário de Brasília. Como Bahia e Vitória também jogam a Copa do Nordeste, rodadas do estadual podem ser deslocadas para o fim de semana ou para o meio da semana. Os demais jogos do dia estão em [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FBF publica a tabela e define horários e estádios por rodada. O Ba-Vi depende de definição de mando (Arena Fonte Nova ou Barradão, conforme a edição) e de planejamento de segurança. Jogos no interior podem ser transferidos por condições de estádio. Só marcamos a data como confirmada após a publicação oficial; método em [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Campeonato Baiano no Brasil?",
+      "body": "O painel acima permanece vazio até que um canal seja comprovado. No estadual baiano, a exibição costuma envolver emissora pública estadual, TV aberta regional e canais oficiais na internet. Para entender esses meios, veja [TVE Bahia](/canais/tve-bahia/) e [YouTube oficial](/canais/youtube-oficial/), páginas de referência que não confirmam direitos sobre a edição atual.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Baianos fora do estado devem checar se a emissora pública ou a afiliada local tem sinal na sua região, por antena, TV por assinatura ou aplicativo. Em canais oficiais na internet, veja se o jogo está disponível sem bloqueio regional. Sinais piratas são ilegais e inseguros; mais orientações em [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Campeonato Baiano?",
+      "body": "O Campeonato Baiano é organizado pela Federação Bahiana de Futebol (FBF), com “h”, como no nome oficial. Nas edições recentes, a competição teve uma primeira fase de classificação e uma etapa decisiva em mata-mata, com semifinais e final, além de rebaixamento para a segunda divisão estadual.\n\nO Ba-Vi, entre Bahia e Vitória, é o clássico mais tradicional do estado e costuma decidir boa parte do interesse da temporada. Clubes do interior completam a disputa e brigam por vagas em competições nacionais. Participantes, fórmula e datas devem ser conferidos no regulamento oficial da edição.\n\n| Item | O que saber |\n|---|---|\n| Organizador | Federação Bahiana de Futebol (FBF) |\n| Clássico | Ba-Vi (Bahia x Vitória) |\n| Formato de referência | Primeira fase + mata-mata (edições recentes) |\n| Período | Tradicionalmente no primeiro semestre |\n| Edição vigente | Confirmar no regulamento oficial da FBF |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Campeonato Baiano",
+      "body": "O painel acima mostra a tabela da primeira fase e o chaveamento decisivo. No Baiano, vale olhar duas coisas na classificação: a linha que leva às semifinais e a vaga para competições nacionais, que o regulamento pode atribuir por posição. Confira essas regras na FBF antes de tirar conclusões.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Campeonato Baiano?",
+      "a": "Ainda não há canal confirmado. O Baiano costuma ter exibição por emissora pública estadual, TV aberta regional e internet, com arranjo que muda por edição. Confira o anúncio da FBF e a grade das emissoras baianas; quando houver confirmação, ela aparece no painel desta página."
+    },
+    {
+      "q": "Como consultar a tabela atual de Campeonato Baiano?",
+      "a": "A tabela e o regulamento estão no site oficial da Federação Bahiana de Futebol. Na classificação, observe a linha que leva às semifinais e as posições que podem dar vaga em competições nacionais. Para seguir Bahia, Vitória ou clubes do interior, use a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Campeonato Baiano está em Brasília?",
+      "a": "Sim. O TVBola usa o horário de Brasília, e a Bahia segue o mesmo fuso, então o horário exibido coincide com o do estádio. Mudanças de data são comuns por causa do calendário regional; confira a tabela oficial da FBF."
+    }
+  ],
+  "sources": []
+}

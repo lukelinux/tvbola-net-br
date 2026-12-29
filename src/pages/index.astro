@@ -1,0 +1,129 @@
+---
+import { getEntry } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import FixtureList from '../components/FixtureList.astro';
+import MatchCarousel from '../components/MatchCarousel.astro';
+import SectionImages from '../components/SectionImages.astro';
+import { pageImage } from '../utils/editorial';
+import TeamCard from '../components/TeamCard.astro';
+import CompetitionCard from '../components/CompetitionCard.astro';
+import ChannelCard from '../components/ChannelCard.astro';
+import SearchBox from '../components/SearchBox.astro';
+import FAQ from '../components/FAQ.astro';
+import SourceList from '../components/SourceList.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
+import { getRoute, byTemplate, teamRoute, competitionRoute, channelRoute } from '../utils/routes';
+import { upcoming, BUILD_TIME, brtDateKey, formatDateLong } from '../utils/fixtures';
+import { md } from '../utils/markdown';
+import { headingId } from '../utils/text';
+import { SITE } from '../data/site';
+import { graph, organization, website, webPage } from '../utils/schema';
+import type { PageContent, RouteDef } from '../types';
+
+const route = getRoute('/');
+const entry = await getEntry('pages', '/');
+if (!entry) throw new Error('Conteúdo da home ausente');
+const content = entry.data as PageContent;
+const [sToday, sWatch, sTeams, sComps] = content.sections;
+
+const today = brtDateKey(BUILD_TIME);
+const all = upcoming();
+const todays = all.filter((f) => brtDateKey(f.kickoff) === today);
+const nextDays = all.filter((f) => brtDateKey(f.kickoff) !== today).slice(0, 6);
+
+const pick = (fn: (s: string) => RouteDef | undefined, slugs: string[]) => slugs.map(fn).filter(Boolean) as RouteDef[];
+const popular = pick(teamRoute, ['flamengo', 'corinthians', 'palmeiras', 'sao-paulo', 'vasco', 'gremio', 'atletico-mg', 'santos']);
+const brTeams = byTemplate('team').filter((t) => t.silo.startsWith('Brasil') && !popular.includes(t)).slice(0, 12);
+const intlTeams = byTemplate('team').filter((t) => !t.silo.startsWith('Brasil')).slice(0, 12);
+const comps = pick(competitionRoute, ['brasileirao-serie-a', 'copa-do-brasil', 'libertadores', 'brasileirao-serie-b', 'paulistao', 'carioca', 'champions-league', 'premier-league', 'copa-do-mundo', 'selecao-brasileira']);
+const channels = pick(channelRoute, ['globo', 'sportv', 'premiere', 'globoplay', 'cazetv', 'record', 'espn', 'tnt-sports', 'prime-video', 'band']);
+const guides = ['/onde-assistir/', '/fontes/', '/politica-editorial/', '/sobre/'].map(getRoute);
+const jsonLd = graph([organization(), website(), webPage(route, { dateModified: SITE.contentPreparedAt })]);
+const H = (s: { heading: string }) => headingId(s.heading);
+const hero = pageImage('/');
+---
+<BaseLayout route={route} jsonLd={jsonLd}>
+  <section class="hero" aria-labelledby="titulo">
+    {hero && <img class="tvb-hero-bg" src={hero.src} srcset={`${hero.small} ${hero.small_width}w, ${hero.src} ${hero.width}w`} sizes="100vw" width={hero.width} height={hero.height} alt={hero.alt} fetchpriority="high" loading="eager" decoding="async" />}
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="titulo">{route.h1}</h1>
+        <div class="lead" set:html={md(content.lead)} />
+        <div class="cta-row">
+          {route.cta && <a class="btn btn-primary" href={route.cta.href}>{route.cta.label}</a>}
+          <a class="btn btn-ghost" href="/onde-assistir/">Como assistir legalmente</a>
+        </div>
+      </div>
+      <div class="panel">
+        <MatchCarousel
+          fixtures={(todays.length ? todays : all).slice(0, 10)}
+          title={todays.length ? `Hoje · ${formatDateLong(BUILD_TIME)}` : 'Próximos jogos'}
+          emptyTitle="Nenhuma partida publicada para hoje"
+        />
+        <p class="mc-more"><a href="/jogos-hoje/">Ver a agenda completa →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="home-section" aria-labelledby={H(sToday)}>
+      <h2 id={H(sToday)}>{sToday.heading}</h2>
+      <SectionImages path="/" heading={sToday.heading} />
+      <Fragment set:html={md(sToday.body)} />
+      {nextDays.length > 0 && <div class="panel"><p class="panel-title">Próximos dias</p><FixtureList fixtures={nextDays} emptyTitle="" groupByDate /></div>}
+      {sToday.subsections.map((s) => <><h3 id={H(s)}>{s.heading}</h3><Fragment set:html={md(s.body)} /></>)}
+    </section>
+
+    <section class="home-section" aria-labelledby={H(sWatch)}>
+      <h2 id={H(sWatch)}>{sWatch.heading}</h2>
+      <SectionImages path="/" heading={sWatch.heading} />
+      <div class="access-grid">
+        <a class="card access-card" href="/canais/"><h3>TV aberta</h3><p>Sinal gratuito por antena; a exibição varia por região e evento.</p></a>
+        <a class="card access-card" href="/canais/"><h3>TV por assinatura</h3><p>Canais esportivos em pacotes de operadoras; exige plano.</p></a>
+        <a class="card access-card" href="/onde-assistir/"><h3>Streaming e digital</h3><p>Apps e canais oficiais; confira plano, login e território.</p></a>
+      </div>
+      <Fragment set:html={md(sWatch.body)} />
+      {sWatch.subsections.map((s) => <><h3 id={H(s)}>{s.heading}</h3><Fragment set:html={md(s.body)} /></>)}
+    </section>
+
+    <section class="home-section" aria-labelledby={H(sTeams)}>
+      <div class="section-head"><h2 id={H(sTeams)}>{sTeams.heading}</h2>
+      <a href="/times/">Todos os times →</a></div>
+      <SectionImages path="/" heading={sTeams.heading} />
+      <p class="group-title">Times populares</p>
+      <div class="grid grid-tight">{popular.map((r) => <TeamCard route={r} />)}</div>
+      <p class="group-title">Clubes brasileiros</p>
+      <div class="grid grid-tight">{brTeams.map((r) => <TeamCard route={r} />)}</div>
+      <p class="group-title">Clubes internacionais</p>
+      <div class="grid grid-tight">{intlTeams.map((r) => <TeamCard route={r} />)}</div>
+      <Fragment set:html={md(sTeams.body)} />
+      {sTeams.subsections.map((s) => <><h3 id={H(s)}>{s.heading}</h3><Fragment set:html={md(s.body)} /></>)}
+    </section>
+
+    <section class="home-section" aria-labelledby={H(sComps)}>
+      <h2 id={H(sComps)}>{sComps.heading}</h2>
+      <SectionImages path="/" heading={sComps.heading} />
+      <div class="section-head"><p class="group-title">Campeonatos em destaque</p><a href="/campeonatos/">Todos os campeonatos →</a></div>
+      <div class="grid">{comps.map((r) => <CompetitionCard route={r} />)}</div>
+      <div class="section-head"><p class="group-title">Canais e plataformas</p><a href="/canais/">Diretório de canais →</a></div>
+      <div class="grid">{channels.map((r) => <ChannelCard route={r} />)}</div>
+      <Fragment set:html={md(sComps.body)} />
+      {sComps.subsections.map((s) => <><h3 id={H(s)}>{s.heading}</h3><Fragment set:html={md(s.body)} /></>)}
+    </section>
+
+    <section class="home-section" aria-label="Buscar no TVBola">
+      <p class="group-title">Buscar time, campeonato ou canal</p>
+      <SearchBox />
+    </section>
+
+    <div class="home-section prose">
+      <FAQ items={content.faqs} />
+      <nav aria-label="Guias e metodologia">
+        <p class="group-title">Guias e metodologia</p>
+        <ul class="chip-list">{guides.map((g) => <li><a href={g.path}>{g.h1}</a></li>)}</ul>
+      </nav>
+      <SourceList path="/" sources={content.sources} />
+    </div>
+    <RelatedLinks path="/" />
+  </div>
+</BaseLayout>

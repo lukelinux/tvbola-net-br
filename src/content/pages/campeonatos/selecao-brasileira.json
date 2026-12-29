@@ -1,0 +1,89 @@
+{
+  "path": "/campeonatos/selecao-brasileira/",
+  "lead": "O TVBola mostra os próximos jogos da Seleção Brasileira quando a CBF confirma data, local e horário, sempre em horário de Brasília. A Seleção joga principalmente nas datas FIFA, então pode haver semanas ou meses sem partida. Sem canal comprovado para o jogo, a indicação é “transmissão ainda não confirmada”.",
+  "facts": [
+    {
+      "label": "Entidade responsável",
+      "value": "Confederação Brasileira de Futebol (CBF)"
+    },
+    {
+      "label": "Filiação",
+      "value": "CONMEBOL e FIFA"
+    },
+    {
+      "label": "Competições oficiais",
+      "value": "Eliminatórias, Copa do Mundo e Copa América"
+    },
+    {
+      "label": "Calendário",
+      "value": "Datas FIFA e torneios (confirmar na CBF)"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Seleção Brasileira?",
+      "body": "A Seleção principal entra em campo nas datas FIFA, em geral em março, junho, setembro, outubro e novembro, com dois jogos por janela, além de torneios. A agenda acima mostra adversário, competição, cidade e horário de Brasília. Entre janelas, é normal não haver jogo. Para os jogos de clubes do dia, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "Os jogos da Seleção são confirmados em etapas: primeiro a data FIFA ou o torneio, depois adversário, local e horário. Em eliminatórias e torneios, a tabela vem da confederação organizadora; em amistosos, do anúncio da CBF, que também divulga a convocação dias antes. O TVBola só marca uma partida após a confirmação oficial; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Seleção Brasileira no Brasil?",
+      "body": "O painel acima mostra apenas canal comprovado. Os direitos dos jogos da Seleção dependem da competição: eliminatórias, Copa do Mundo, Copa América e amistosos podem ter detentores diferentes, negociados por ciclo ou por evento. Para entender os meios mais citados, veja [TV Globo](/canais/globo/) e [SporTV](/canais/sportv/), lembrando que essas páginas não comprovam direitos do próximo jogo.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Amistosos no exterior podem ter horário de madrugada ou de manhã no Brasil e exibição negociada à parte. Verifique, para cada jogo, se ele está na TV aberta, se há opção paga ou digital e se o aplicativo funciona fora do país. Não use sinais piratas, que são ilegais; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Seleção Brasileira?",
+      "body": "A Seleção Brasileira não é uma competição, mas um time com calendário próprio, administrado pela CBF. A seleção masculina principal disputa as Eliminatórias da Copa do Mundo, organizadas na América do Sul pela CONMEBOL; a Copa do Mundo FIFA, quando classificada; a Copa América, quando há edição; e amistosos marcados nas datas FIFA.\n\nCada janela começa com a convocação divulgada pela CBF, que define os jogadores chamados pela comissão técnica. A CBF também administra a seleção feminina e as seleções de base, com calendários próprios. Para saber o que vale em cada jogo (eliminatória, torneio ou amistoso), confira o item da agenda e o comunicado oficial.\n\n| Item | O que saber |\n|---|---|\n| Responsável | CBF |\n| Compromissos oficiais | Eliminatórias, Copa do Mundo, Copa América |\n| Amistosos | Marcados pela CBF, em geral nas datas FIFA |\n| Convocação | Divulgada pela CBF antes de cada janela |\n| Calendário vigente | Confirmar na CBF e na FIFA |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Seleção Brasileira",
+      "body": "A Seleção não tem uma tabela própria: a posição dela aparece na competição que estiver disputando. Nas eliminatórias sul-americanas, é a classificação do grupo único; em Copa do Mundo ou Copa América, a tabela do grupo e o chaveamento. O painel acima mostra a competição em andamento, com data de atualização.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Seleção Brasileira?",
+      "a": "Não há canal confirmado para o próximo jogo. A exibição da Seleção varia conforme a competição: um amistoso pode ter detentor diferente de uma eliminatória ou da Copa do Mundo. Confira o anúncio oficial e a grade da emissora na semana do jogo; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Seleção Brasileira?",
+      "a": "A posição da Seleção aparece na competição em disputa: nas eliminatórias sul-americanas, consulte o [site oficial da CONMEBOL](https://www.conmebol.com/); em Copa do Mundo, o [site oficial da FIFA](https://www.fifa.com/). Convocações e amistosos são publicados pela [CBF](https://www.cbf.com.br/). Para outros torneios, veja [campeonatos de futebol](/campeonatos/)."
+    },
+    {
+      "q": "O horário dos jogos de Seleção Brasileira está em Brasília?",
+      "a": "Sim. O TVBola mostra os jogos da Seleção em horário de Brasília. Em partidas no Brasil, o horário local pode ser diferente se a cidade tiver outro fuso; em jogos no exterior, convertemos a partir do horário local oficial, já que a diferença muda conforme o país e a época do ano."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas, regulamentos e detalhamento das competições nacionais"
+    },
+    {
+      "label": "Site oficial da FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "calendário, regulamentos e tabelas das competições da FIFA"
+    },
+    {
+      "label": "Site oficial da CONMEBOL",
+      "url": "https://www.conmebol.com/",
+      "supports": "calendário, regulamentos e tabelas dos torneios sul-americanos"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "path": "/times/abc/",
+  "lead": "A ficha abaixo mostra o próximo jogo do ABC quando houver partida confirmada por fonte oficial, com data, horário de Brasília, adversário, competição e mando. Se ela indicar que não há jogo confirmado, partida e canal ainda não foram anunciados. O calendário oficial do Mais Querido está nos canais do clube, na Federação Norte-rio-grandense de Futebol (FNF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "ABC Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Natal (RN)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1915"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Mais Querido, Alvinegro potiguar"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Norte-rio-grandense de Futebol (FNF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Clássico-Rei, contra o América-RN"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de ABC?",
+      "body": "Enquanto não houver partida publicada pelo organizador, a ficha do topo exibe o aviso de jogo não confirmado. Para acompanhar a divulgação, consulte a tabela da FNF ou da CBF.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando a partida estiver confirmada, a ficha mostra data e horário de Brasília (Natal segue o mesmo fuso), adversário, competição e mando, além da fonte.\n\nEm competições nacionais de acesso, as tabelas detalhadas podem sair mais perto da data, e mudanças de dia e horário são frequentes. Confira a ficha e a tabela oficial perto do jogo. A página de [jogos de hoje](/jogos-hoje/) mostra os demais jogos da data."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir ABC ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, só exibe um canal quando há confirmação oficial para aquela partida. Painel vazio indica que ela ainda não saiu.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para clubes potiguares, a transmissão varia muito conforme a competição. O estadual e os torneios regionais do Nordeste têm contratos próprios, e nas séries nacionais inferiores a exibição costuma ser fragmentada, com emissoras regionais, streaming, canal pago ou jogos sem transmissão.\n\nVerifique três coisas: quem anunciou a transmissão (clube, federação ou detentor dos direitos), em que grade oficial ela aparece e como se acessa. O guia de [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/) ajudam. IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de ABC",
+      "body": "O calendário costuma começar com o Campeonato Potiguar, organizado pela FNF, e pode incluir torneios regionais do Nordeste. Depois vem o Campeonato Brasileiro, na série definida pela edição anterior: confira a edição vigente na tabela da CBF e nas páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) quando o clube estiver nessas séries.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de vaga de cada ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar ABC",
+      "body": "O Clássico-Rei, contra o [América-RN](/times/america-rn/), é a grande rivalidade do futebol potiguar e acontece com frequência no estadual. Em competições nacionais, só quando os dois clubes estão na mesma série.\n\nO ABC usa as cores preto e branco, daí o apelido Alvinegro potiguar. O clube costuma mandar jogos no Estádio Maria Lamas Farache, o Frasqueirão, em Natal; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de ABC hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Partida com a data de hoje significa jogo confirmado por fonte oficial. Se a ficha indicar que não há jogo confirmado, não há partida do ABC anunciada para hoje; os canais oficiais do clube trazem atualizações."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de ABC?",
+      "a": "Só após o anúncio oficial do clube ou do detentor dos direitos. Nesse momento, o painel de transmissões confirmadas mostra o canal e a fonte. Em séries inferiores, pode não haver transmissão."
+    },
+    {
+      "q": "Como acompanhar ABC quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do ABC para escalação e atualizações, confirme data e local na tabela da FNF ou da CBF e procure narração em rádios de Natal com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

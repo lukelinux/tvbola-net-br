@@ -1,0 +1,2835 @@
+[
+  {
+    "id": "pdb-29-12-2026-hull-city-leeds-united",
+    "slug": "hull-city-x-leeds-united-29-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "Hull City",
+    "away": "Leeds United",
+    "homeLogo": "/images/escudos/pdb/96.webp",
+    "awayLogo": "/images/escudos/pdb/34.webp",
+    "kickoff": "2026-12-29T16:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "MKM Stadium, Hull",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Hull City x Leeds United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/hull-city-leeds-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Hull City x Leeds United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/hull-city-leeds-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Hull City",
+        "position": 9,
+        "points": 25,
+        "played": 17,
+        "won": 6,
+        "drawn": 7,
+        "lost": 4
+      },
+      {
+        "team": "Leeds United",
+        "position": 6,
+        "points": 27,
+        "played": 17,
+        "won": 7,
+        "drawn": 6,
+        "lost": 4
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Hull City",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 19,
+            "name": "Tzolakis",
+            "position": "GOL"
+          },
+          {
+            "number": 22,
+            "name": "Herrington",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Semi Ajayi",
+            "position": "DEF"
+          },
+          {
+            "number": 15,
+            "name": "John Egan",
+            "position": "DEF"
+          },
+          {
+            "number": 17,
+            "name": "Paddy McNair",
+            "position": "DEF"
+          },
+          {
+            "number": 25,
+            "name": "Matt Crooks",
+            "position": "MEI"
+          },
+          {
+            "number": 36,
+            "name": "Mouzakitis",
+            "position": "MEI"
+          },
+          {
+            "number": 27,
+            "name": "Regan Slater",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Belloumi",
+            "position": "MEI"
+          },
+          {
+            "number": 28,
+            "name": "Ilyas Ansah",
+            "position": "ATA"
+          },
+          {
+            "number": 7,
+            "name": "Sorba Thomas",
+            "position": "MEI"
+          }
+        ]
+      },
+      {
+        "team": "Leeds United",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Trafford",
+            "position": "GOL"
+          },
+          {
+            "number": 24,
+            "name": "James Justin",
+            "position": "DEF"
+          },
+          {
+            "number": 30,
+            "name": "Nico Elvedi",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Muharemović",
+            "position": "DEF"
+          },
+          {
+            "number": 2,
+            "name": "Jayden Bogle",
+            "position": "MEI"
+          },
+          {
+            "number": 4,
+            "name": "Ethan Ampadu",
+            "position": "MEI"
+          },
+          {
+            "number": 22,
+            "name": "Ao Tanaka",
+            "position": "MEI"
+          },
+          {
+            "number": 26,
+            "name": "Melvin Bard",
+            "position": "DEF"
+          },
+          {
+            "number": 8,
+            "name": "Longstaff",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Harry Wilson",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Calvert-Lewin",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Hull City x Leeds United",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/hull-city-leeds-united"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-29-12-2026-tottenham-hotspur-brighton-hove-albion",
+    "slug": "tottenham-x-brighton-hove-albion-29-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "tottenham",
+    "away": "Brighton & Hove Albion",
+    "awayLogo": "/images/escudos/pdb/30.webp",
+    "kickoff": "2026-12-29T16:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Tottenham Hotspur Stadium, London",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Tottenham Hotspur x Brighton & Hove Albion",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/tottenham-hotspur-brighton-hove-albion"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Tottenham Hotspur x Brighton & Hove Albion",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/tottenham-hotspur-brighton-hove-albion"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Tottenham Hotspur",
+        "position": 11,
+        "points": 23,
+        "played": 17,
+        "won": 6,
+        "drawn": 5,
+        "lost": 6
+      },
+      {
+        "team": "Brighton & Hove Albion",
+        "position": 3,
+        "points": 33,
+        "played": 17,
+        "won": 10,
+        "drawn": 3,
+        "lost": 4
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Tottenham Hotspur",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 31,
+            "name": "Kinský",
+            "position": "GOL"
+          },
+          {
+            "number": 23,
+            "name": "Pedro Porro",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Hecke",
+            "position": "DEF"
+          },
+          {
+            "number": 37,
+            "name": "Ven",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Robertson",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Sandro Tonali",
+            "position": "MEI"
+          },
+          {
+            "number": 18,
+            "name": "Fernandes",
+            "position": "MEI"
+          },
+          {
+            "number": 20,
+            "name": "Kudus",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Maddison",
+            "position": "MEI"
+          },
+          {
+            "number": 68,
+            "name": "Williams-Barnett",
+            "position": "MEI"
+          },
+          {
+            "number": 19,
+            "name": "Solanke",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Brighton & Hove Albion",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Verbruggen",
+            "position": "GOL"
+          },
+          {
+            "number": 24,
+            "name": "Kadıoğlu",
+            "position": "DEF"
+          },
+          {
+            "number": 44,
+            "name": "Luka Vušković",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Struijk",
+            "position": "DEF"
+          },
+          {
+            "number": 21,
+            "name": "Boscagli",
+            "position": "DEF"
+          },
+          {
+            "number": 13,
+            "name": "Pascal Groß",
+            "position": "MEI"
+          },
+          {
+            "number": 14,
+            "name": "Chema Andrés",
+            "position": "MEI"
+          },
+          {
+            "number": 25,
+            "name": "Diego Gómez",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Hinshelwood",
+            "position": "MEI"
+          },
+          {
+            "number": 29,
+            "name": "Cuyper",
+            "position": "DEF"
+          },
+          {
+            "number": 19,
+            "name": "Kostoulas",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Tottenham Hotspur x Brighton & Hove Albion",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/tottenham-hotspur-brighton-hove-albion"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-29-12-2026-everton-manchester-city",
+    "slug": "everton-x-manchester-city-29-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "everton",
+    "away": "manchester-city",
+    "kickoff": "2026-12-29T17:15:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Hill Dickinson Stadium, Liverpool",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Everton x Manchester City",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/everton-manchester-city"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Everton x Manchester City",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/everton-manchester-city"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Everton",
+        "position": 14,
+        "points": 18,
+        "played": 17,
+        "won": 4,
+        "drawn": 6,
+        "lost": 7
+      },
+      {
+        "team": "Manchester City",
+        "position": 2,
+        "points": 34,
+        "played": 17,
+        "won": 10,
+        "drawn": 4,
+        "lost": 3
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Everton",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Pickford",
+            "position": "GOL"
+          },
+          {
+            "number": 34,
+            "name": "Merlin Röhl",
+            "position": "MEI"
+          },
+          {
+            "number": 6,
+            "name": "Tarkowski",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Branthwaite",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Mykolenko",
+            "position": "DEF"
+          },
+          {
+            "number": 30,
+            "name": "Hackney",
+            "position": "MEI"
+          },
+          {
+            "number": 37,
+            "name": "James Garner",
+            "position": "MEI"
+          },
+          {
+            "number": 20,
+            "name": "Tyler Dibling",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Dewsbury-Hall",
+            "position": "MEI"
+          },
+          {
+            "number": 19,
+            "name": "George",
+            "position": "ATA"
+          },
+          {
+            "number": 11,
+            "name": "Thierno Barry",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Manchester City",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 28,
+            "name": "Rulli",
+            "position": "GOL"
+          },
+          {
+            "number": 45,
+            "name": "Khusanov",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Rúben Dias",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Marc Guéhi",
+            "position": "DEF"
+          },
+          {
+            "number": 24,
+            "name": "Gvardiol",
+            "position": "DEF"
+          },
+          {
+            "number": 32,
+            "name": "Bouaddi",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Fernández",
+            "position": "MEI"
+          },
+          {
+            "number": 5,
+            "name": "Anderson",
+            "position": "MEI"
+          },
+          {
+            "number": 42,
+            "name": "Semenyo",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Haaland",
+            "position": "ATA"
+          },
+          {
+            "number": 11,
+            "name": "Jérémy Doku",
+            "position": "MEI"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Everton x Manchester City",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/29-12-2026/everton-manchester-city"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-30-12-2026-manchester-united-sunderland",
+    "slug": "manchester-united-x-sunderland-30-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "manchester-united",
+    "away": "Sunderland",
+    "awayLogo": "/images/escudos/pdb/41.webp",
+    "kickoff": "2026-12-30T16:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Old Trafford, Manchester",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Manchester United x Sunderland",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/manchester-united-sunderland"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Manchester United x Sunderland",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/manchester-united-sunderland"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Manchester United",
+        "position": 17,
+        "points": 14,
+        "played": 17,
+        "won": 3,
+        "drawn": 5,
+        "lost": 9
+      },
+      {
+        "team": "Sunderland",
+        "position": 15,
+        "points": 17,
+        "played": 17,
+        "won": 4,
+        "drawn": 5,
+        "lost": 8
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Manchester United",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Senne Lammens",
+            "position": "GOL"
+          },
+          {
+            "number": 3,
+            "name": "Mazraoui",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Harry Maguire",
+            "position": "DEF"
+          },
+          {
+            "number": 23,
+            "name": "Luke Shaw",
+            "position": "DEF"
+          },
+          {
+            "number": 2,
+            "name": "Diogo Dalot",
+            "position": "DEF"
+          },
+          {
+            "number": 18,
+            "name": "Tielemans",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Andrey Santos",
+            "position": "MEI"
+          },
+          {
+            "number": 19,
+            "name": "Bryan Mbeumo",
+            "position": "ATA"
+          },
+          {
+            "number": 8,
+            "name": "Fernandes",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Mason Mount",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Rashford",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Sunderland",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 22,
+            "name": "Robin Roefs",
+            "position": "GOL"
+          },
+          {
+            "number": 20,
+            "name": "Nordi Mukiele",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Kevin Danso",
+            "position": "DEF"
+          },
+          {
+            "number": 13,
+            "name": "Luke O'Nien",
+            "position": "DEF"
+          },
+          {
+            "number": 32,
+            "name": "Trai Hume",
+            "position": "DEF"
+          },
+          {
+            "number": 19,
+            "name": "Habib Diarra",
+            "position": "MEI"
+          },
+          {
+            "number": 29,
+            "name": "Jules Ahoka",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Mandava",
+            "position": "DEF"
+          },
+          {
+            "number": 27,
+            "name": "Noah Sadiki",
+            "position": "MEI"
+          },
+          {
+            "number": 39,
+            "name": "Malick Fofana",
+            "position": "MEI"
+          },
+          {
+            "number": 18,
+            "name": "Wilson Isidor",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Manchester United x Sunderland",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/manchester-united-sunderland"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-30-12-2026-fulham-arsenal",
+    "slug": "fulham-x-arsenal-30-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "Fulham",
+    "away": "arsenal",
+    "homeLogo": "/images/escudos/pdb/43.webp",
+    "kickoff": "2026-12-30T16:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Craven Cottage, London",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Fulham x Arsenal",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/fulham-arsenal"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Fulham x Arsenal",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/fulham-arsenal"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Fulham",
+        "position": 18,
+        "points": 13,
+        "played": 17,
+        "won": 2,
+        "drawn": 7,
+        "lost": 8
+      },
+      {
+        "team": "Arsenal",
+        "position": 1,
+        "points": 38,
+        "played": 17,
+        "won": 11,
+        "drawn": 5,
+        "lost": 1
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Fulham",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 1,
+            "name": "Bernd Leno",
+            "position": "GOL"
+          },
+          {
+            "number": 2,
+            "name": "Kenny Tete",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "Affengruber",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Calvin Bassey",
+            "position": "DEF"
+          },
+          {
+            "number": 33,
+            "name": "Robinson",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Sander Berge",
+            "position": "MEI"
+          },
+          {
+            "number": 6,
+            "name": "Harrison Reed",
+            "position": "MEI"
+          },
+          {
+            "number": 19,
+            "name": "Shea Charles",
+            "position": "MEI"
+          },
+          {
+            "number": 35,
+            "name": "Macauley Zepa",
+            "position": "ATA"
+          },
+          {
+            "number": 9,
+            "name": "Rodrigo Muniz",
+            "position": "ATA"
+          },
+          {
+            "number": 17,
+            "name": "Alex Iwobi",
+            "position": "MEI"
+          }
+        ]
+      },
+      {
+        "team": "Arsenal",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "David Raya",
+            "position": "GOL"
+          },
+          {
+            "number": 12,
+            "name": "Timber",
+            "position": "DEF"
+          },
+          {
+            "number": 2,
+            "name": "Saliba",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Magalhães",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Hincapié",
+            "position": "DEF"
+          },
+          {
+            "number": 41,
+            "name": "Declan Rice",
+            "position": "MEI"
+          },
+          {
+            "number": 39,
+            "name": "Guimarães",
+            "position": "MEI"
+          },
+          {
+            "number": 20,
+            "name": "Noni Madueke",
+            "position": "ATA"
+          },
+          {
+            "number": 8,
+            "name": "Ødegaard",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Tzolis",
+            "position": "MEI"
+          },
+          {
+            "number": 29,
+            "name": "Kai Havertz",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Fulham x Arsenal",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/fulham-arsenal"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-30-12-2026-aston-villa-liverpool-fc",
+    "slug": "aston-villa-x-liverpool-30-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "aston-villa",
+    "away": "liverpool",
+    "kickoff": "2026-12-30T17:15:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Villa Park, Birmingham",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Aston Villa x Liverpool FC",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/aston-villa-liverpool-fc"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Aston Villa x Liverpool FC",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/aston-villa-liverpool-fc"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Aston Villa",
+        "position": 5,
+        "points": 28,
+        "played": 17,
+        "won": 7,
+        "drawn": 7,
+        "lost": 3
+      },
+      {
+        "team": "Liverpool FC",
+        "position": 4,
+        "points": 30,
+        "played": 17,
+        "won": 8,
+        "drawn": 6,
+        "lost": 3
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Aston Villa",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Zion Suzuki",
+            "position": "GOL"
+          },
+          {
+            "number": 2,
+            "name": "Matty Cash",
+            "position": "DEF"
+          },
+          {
+            "number": 14,
+            "name": "Pau Torres",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Harwood-Bellis",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "Ian Maatsen",
+            "position": "DEF"
+          },
+          {
+            "number": 8,
+            "name": "Kamara",
+            "position": "MEI"
+          },
+          {
+            "number": 6,
+            "name": "Ross Barkley",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "John McGinn",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Buendía",
+            "position": "MEI"
+          },
+          {
+            "number": 44,
+            "name": "Manzambi",
+            "position": "MEI"
+          },
+          {
+            "number": 11,
+            "name": "Jackson",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Liverpool FC",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Alisson",
+            "position": "GOL"
+          },
+          {
+            "number": 2,
+            "name": "Joe Gomez",
+            "position": "DEF"
+          },
+          {
+            "number": 33,
+            "name": "Ronald Araújo",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Jacquet",
+            "position": "DEF"
+          },
+          {
+            "number": 21,
+            "name": "Tsimikas",
+            "position": "DEF"
+          },
+          {
+            "number": 42,
+            "name": "Trey Nyoni",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Allister",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Szoboszlai",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Florian Wirtz",
+            "position": "MEI"
+          },
+          {
+            "number": 73,
+            "name": "Rio Ngumoha",
+            "position": "ATA"
+          },
+          {
+            "number": 9,
+            "name": "Isak",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Aston Villa x Liverpool FC",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/aston-villa-liverpool-fc"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-30-12-2026-ipswich-town-chelsea",
+    "slug": "ipswich-town-x-chelsea-30-12-2026",
+    "competition": "premier-league",
+    "season": "2026",
+    "round": "18ª rodada",
+    "home": "Ipswich Town",
+    "away": "chelsea",
+    "homeLogo": "/images/escudos/pdb/32.webp",
+    "kickoff": "2026-12-30T17:15:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Portman Road Stadium, Ipswich",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Ipswich Town x Chelsea",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/ipswich-town-chelsea"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Ipswich Town x Chelsea",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/ipswich-town-chelsea"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Ipswich Town",
+        "position": 20,
+        "points": 13,
+        "played": 17,
+        "won": 3,
+        "drawn": 4,
+        "lost": 10
+      },
+      {
+        "team": "Chelsea",
+        "position": 8,
+        "points": 26,
+        "played": 17,
+        "won": 8,
+        "drawn": 2,
+        "lost": 7
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Ipswich Town",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 28,
+            "name": "Walton",
+            "position": "GOL"
+          },
+          {
+            "number": 42,
+            "name": "Ouattara",
+            "position": "MEI"
+          },
+          {
+            "number": 6,
+            "name": "Issa Diop",
+            "position": "DEF"
+          },
+          {
+            "number": 26,
+            "name": "Dara O'Shea",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Leif Davis",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Azor Matusiwa",
+            "position": "MEI"
+          },
+          {
+            "number": 23,
+            "name": "Saša Lukić",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Issahaku",
+            "position": "MEI"
+          },
+          {
+            "number": 12,
+            "name": "Luís",
+            "position": "MEI"
+          },
+          {
+            "number": 47,
+            "name": "Jack Clarke",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Zian Flemming",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Chelsea",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Martínez",
+            "position": "GOL"
+          },
+          {
+            "number": 27,
+            "name": "Malo Gusto",
+            "position": "DEF"
+          },
+          {
+            "number": 34,
+            "name": "Acheampong",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Levi Colwill",
+            "position": "DEF"
+          },
+          {
+            "number": 29,
+            "name": "Pep Chavarría",
+            "position": "DEF"
+          },
+          {
+            "number": 14,
+            "name": "Henderson",
+            "position": "MEI"
+          },
+          {
+            "number": 25,
+            "name": "Caicedo",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Cole Palmer",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Morgan Rogers",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Pedro Neto",
+            "position": "MEI"
+          },
+          {
+            "number": 18,
+            "name": "Danny Welbeck",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Ipswich Town x Chelsea",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/30-12-2026/ipswich-town-chelsea"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-brighton-hove-albion-manchester-united",
+    "slug": "brighton-hove-albion-x-manchester-united-02-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "Brighton & Hove Albion",
+    "away": "manchester-united",
+    "homeLogo": "/images/escudos/pdb/30.webp",
+    "kickoff": "2027-01-02T09:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "American Express Stadium, Falmer",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Brighton & Hove Albion x Manchester United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/brighton-hove-albion-manchester-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Brighton & Hove Albion x Manchester United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/brighton-hove-albion-manchester-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Brighton & Hove Albion",
+        "position": 3,
+        "points": 33,
+        "played": 17,
+        "won": 10,
+        "drawn": 3,
+        "lost": 4
+      },
+      {
+        "team": "Manchester United",
+        "position": 17,
+        "points": 14,
+        "played": 17,
+        "won": 3,
+        "drawn": 5,
+        "lost": 9
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Brighton & Hove Albion x Manchester United",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/brighton-hove-albion-manchester-united"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-liverpool-fc-coventry-city",
+    "slug": "liverpool-x-coventry-city-02-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "liverpool",
+    "away": "Coventry City",
+    "awayLogo": "/images/escudos/pdb/11.webp",
+    "kickoff": "2027-01-02T12:00:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Anfield, Liverpool",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Liverpool FC x Coventry City",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/liverpool-fc-coventry-city"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Liverpool FC x Coventry City",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/liverpool-fc-coventry-city"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Liverpool FC",
+        "position": 4,
+        "points": 30,
+        "played": 17,
+        "won": 8,
+        "drawn": 6,
+        "lost": 3
+      },
+      {
+        "team": "Coventry City",
+        "position": 16,
+        "points": 16,
+        "played": 17,
+        "won": 5,
+        "drawn": 1,
+        "lost": 11
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Liverpool FC x Coventry City",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/liverpool-fc-coventry-city"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-arsenal-ipswich-town",
+    "slug": "arsenal-x-ipswich-town-02-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "arsenal",
+    "away": "Ipswich Town",
+    "awayLogo": "/images/escudos/pdb/32.webp",
+    "kickoff": "2027-01-02T12:00:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Emirates Stadium, London",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Arsenal x Ipswich Town",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/arsenal-ipswich-town"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Arsenal x Ipswich Town",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/arsenal-ipswich-town"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Arsenal",
+        "position": 1,
+        "points": 38,
+        "played": 17,
+        "won": 11,
+        "drawn": 5,
+        "lost": 1
+      },
+      {
+        "team": "Ipswich Town",
+        "position": 20,
+        "points": 13,
+        "played": 17,
+        "won": 3,
+        "drawn": 4,
+        "lost": 10
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Arsenal x Ipswich Town",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/arsenal-ipswich-town"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-bournemouth-aston-villa",
+    "slug": "bournemouth-x-aston-villa-02-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "Bournemouth",
+    "away": "aston-villa",
+    "homeLogo": "/images/escudos/pdb/60.webp",
+    "kickoff": "2027-01-02T14:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Vitality Stadium, Bournemouth",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Bournemouth x Aston Villa",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/bournemouth-aston-villa"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Bournemouth x Aston Villa",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/bournemouth-aston-villa"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Bournemouth",
+        "position": 12,
+        "points": 23,
+        "played": 17,
+        "won": 6,
+        "drawn": 5,
+        "lost": 6
+      },
+      {
+        "team": "Aston Villa",
+        "position": 5,
+        "points": 28,
+        "played": 17,
+        "won": 7,
+        "drawn": 7,
+        "lost": 3
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Bournemouth x Aston Villa",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/02-01-2027/bournemouth-aston-villa"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-monza-ac-milan",
+    "slug": "monza-x-milan-02-01-2027",
+    "competition": "serie-a-italiana",
+    "season": "2027",
+    "round": "17ª rodada",
+    "home": "Monza",
+    "away": "milan",
+    "homeLogo": "/images/escudos/pdb/2729.webp",
+    "kickoff": "2027-01-02T16:45:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Brianteo, Monza",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Monza x AC Milan",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/02-01-2027/monza-ac-milan"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Monza x AC Milan",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/02-01-2027/monza-ac-milan"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Monza",
+        "position": 12,
+        "points": 19,
+        "played": 16,
+        "won": 6,
+        "drawn": 1,
+        "lost": 9
+      },
+      {
+        "team": "AC Milan",
+        "position": 3,
+        "points": 35,
+        "played": 16,
+        "won": 10,
+        "drawn": 5,
+        "lost": 1
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Monza",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 20,
+            "name": "Demba Thiam",
+            "position": "GOL"
+          },
+          {
+            "number": 60,
+            "name": "Eddy Kouadio",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Ziółkowski",
+            "position": "DEF"
+          },
+          {
+            "number": 44,
+            "name": "Carboni",
+            "position": "DEF"
+          },
+          {
+            "number": 27,
+            "name": "Idrissa Touré",
+            "position": "MEI"
+          },
+          {
+            "number": 32,
+            "name": "Pessina",
+            "position": "MEI"
+          },
+          {
+            "number": 21,
+            "name": "Colombo",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Mangas",
+            "position": "DEF"
+          },
+          {
+            "number": 46,
+            "name": "Jay Robinson",
+            "position": "ATA"
+          },
+          {
+            "number": 14,
+            "name": "Akinsanmiro",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Varela",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "AC Milan",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 16,
+            "name": "Mike Maignan",
+            "position": "GOL"
+          },
+          {
+            "number": 23,
+            "name": "Fikayo Tomori",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Winter",
+            "position": "DEF"
+          },
+          {
+            "number": 31,
+            "name": "Pavlović",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "Diego Moreira",
+            "position": "MEI"
+          },
+          {
+            "number": 14,
+            "name": "Luka Modrić",
+            "position": "MEI"
+          },
+          {
+            "number": 80,
+            "name": "Yunus Musah",
+            "position": "MEI"
+          },
+          {
+            "number": 33,
+            "name": "Bartesaghi",
+            "position": "MEI"
+          },
+          {
+            "number": 11,
+            "name": "Pulišić",
+            "position": "ATA"
+          },
+          {
+            "number": 70,
+            "name": "Cisse",
+            "position": "ATA"
+          },
+          {
+            "number": 9,
+            "name": "Gonçalo Ramos",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Monza x AC Milan",
+      "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/02-01-2027/monza-ac-milan"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-02-01-2027-espanyol-fc-barcelona",
+    "slug": "espanyol-x-barcelona-02-01-2027",
+    "competition": "la-liga",
+    "season": "2027",
+    "round": "18ª rodada",
+    "home": "Espanyol",
+    "away": "barcelona",
+    "homeLogo": "/images/escudos/pdb/2814.webp",
+    "kickoff": "2027-01-02T17:00:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "RCDE Stadium, Cornella",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Espanyol x FC Barcelona",
+          "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/02-01-2027/espanyol-fc-barcelona"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Espanyol x FC Barcelona",
+          "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/02-01-2027/espanyol-fc-barcelona"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Espanyol",
+        "position": 10,
+        "points": 21,
+        "played": 17,
+        "won": 5,
+        "drawn": 6,
+        "lost": 6
+      },
+      {
+        "team": "FC Barcelona",
+        "position": 1,
+        "points": 51,
+        "played": 18,
+        "won": 17,
+        "drawn": 0,
+        "lost": 1
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Espanyol",
+        "formation": "5-3-2",
+        "players": [
+          {
+            "number": 1,
+            "name": "Ángel Fortuño",
+            "position": "GOL"
+          },
+          {
+            "number": 23,
+            "name": "Hilali",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Riedel",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Vanja Drkušić",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Hartman",
+            "position": "DEF"
+          },
+          {
+            "number": 36,
+            "name": "Vargas",
+            "position": "MEI"
+          },
+          {
+            "number": 21,
+            "name": "Roger Hinojo",
+            "position": "DEF"
+          },
+          {
+            "number": 10,
+            "name": "Pol Lozano",
+            "position": "MEI"
+          },
+          {
+            "number": 28,
+            "name": "Hernández",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Fernández",
+            "position": "ATA"
+          },
+          {
+            "number": 15,
+            "name": "Zaragoza",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "FC Barcelona",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 1,
+            "name": "Joan García",
+            "position": "GOL"
+          },
+          {
+            "number": 23,
+            "name": "Jules Koundé",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Pau Cubarsí",
+            "position": "DEF"
+          },
+          {
+            "number": 24,
+            "name": "Eric García",
+            "position": "DEF"
+          },
+          {
+            "number": 2,
+            "name": "João Cancelo",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Rodri",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Fermín López",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Pedri",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Lamine Yamal",
+            "position": "MEI"
+          },
+          {
+            "number": 11,
+            "name": "Raphinha",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Gordon",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Espanyol x FC Barcelona",
+      "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/02-01-2027/espanyol-fc-barcelona"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-inter-sassuolo",
+    "slug": "inter-x-sassuolo-03-01-2027",
+    "competition": "serie-a-italiana",
+    "season": "2027",
+    "round": "17ª rodada",
+    "home": "Inter",
+    "away": "Sassuolo",
+    "homeLogo": "/images/escudos/pdb/2697.webp",
+    "awayLogo": "/images/escudos/pdb/2793.webp",
+    "kickoff": "2027-01-03T08:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "San Siro/Giuseppe Meazza, Milano",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Inter x Sassuolo",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/inter-sassuolo"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Inter x Sassuolo",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/inter-sassuolo"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Inter",
+        "position": 2,
+        "points": 37,
+        "played": 16,
+        "won": 11,
+        "drawn": 4,
+        "lost": 1
+      },
+      {
+        "team": "Sassuolo",
+        "position": 15,
+        "points": 15,
+        "played": 16,
+        "won": 4,
+        "drawn": 3,
+        "lost": 9
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Inter",
+        "formation": "3-5-2",
+        "players": [
+          {
+            "number": 1,
+            "name": "Martínez",
+            "position": "GOL"
+          },
+          {
+            "number": 31,
+            "name": "Yann Bisseck",
+            "position": "DEF"
+          },
+          {
+            "number": 25,
+            "name": "Manuel Akanji",
+            "position": "DEF"
+          },
+          {
+            "number": 95,
+            "name": "Bastoni",
+            "position": "DEF"
+          },
+          {
+            "number": 99,
+            "name": "Djed Spence",
+            "position": "DEF"
+          },
+          {
+            "number": 23,
+            "name": "Barella",
+            "position": "MEI"
+          },
+          {
+            "number": 20,
+            "name": "Çalhanoğlu",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Zieliński",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Andy Diouf",
+            "position": "MEI"
+          },
+          {
+            "number": 9,
+            "name": "Marcus Thuram",
+            "position": "ATA"
+          },
+          {
+            "number": 10,
+            "name": "Martínez",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Sassuolo",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 49,
+            "name": "Murić",
+            "position": "GOL"
+          },
+          {
+            "number": 20,
+            "name": "Brempt",
+            "position": "DEF"
+          },
+          {
+            "number": 21,
+            "name": "Jay Idzes",
+            "position": "DEF"
+          },
+          {
+            "number": 15,
+            "name": "Ćaleta-Car",
+            "position": "DEF"
+          },
+          {
+            "number": 33,
+            "name": "Obrador",
+            "position": "MEI"
+          },
+          {
+            "number": 55,
+            "name": "Sulemana",
+            "position": "MEI"
+          },
+          {
+            "number": 18,
+            "name": "Nemanja Matić",
+            "position": "MEI"
+          },
+          {
+            "number": 42,
+            "name": "Thorstvedt",
+            "position": "MEI"
+          },
+          {
+            "number": 7,
+            "name": "Volpato",
+            "position": "ATA"
+          },
+          {
+            "number": 94,
+            "name": "Esposito",
+            "position": "ATA"
+          },
+          {
+            "number": 45,
+            "name": "Laurienté",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Inter x Sassuolo",
+      "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/inter-sassuolo"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-chelsea-newcastle-united",
+    "slug": "chelsea-x-newcastle-03-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "chelsea",
+    "away": "newcastle",
+    "kickoff": "2027-01-03T11:00:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Stamford Bridge, London",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Chelsea x Newcastle United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/chelsea-newcastle-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Chelsea x Newcastle United",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/chelsea-newcastle-united"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Chelsea",
+        "position": 8,
+        "points": 26,
+        "played": 17,
+        "won": 8,
+        "drawn": 2,
+        "lost": 7
+      },
+      {
+        "team": "Newcastle United",
+        "position": 10,
+        "points": 25,
+        "played": 17,
+        "won": 7,
+        "drawn": 4,
+        "lost": 6
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Chelsea x Newcastle United",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/chelsea-newcastle-united"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-real-madrid-getafe",
+    "slug": "real-madrid-x-getafe-03-01-2027",
+    "competition": "la-liga",
+    "season": "2027",
+    "round": "18ª rodada",
+    "home": "real-madrid",
+    "away": "Getafe",
+    "awayLogo": "/images/escudos/pdb/2859.webp",
+    "kickoff": "2027-01-03T12:15:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Bernabéu, Madrid",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Real Madrid x Getafe",
+          "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/03-01-2027/real-madrid-getafe"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Real Madrid x Getafe",
+          "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/03-01-2027/real-madrid-getafe"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Real Madrid",
+        "position": 2,
+        "points": 43,
+        "played": 18,
+        "won": 14,
+        "drawn": 1,
+        "lost": 3
+      },
+      {
+        "team": "Getafe",
+        "position": 16,
+        "points": 16,
+        "played": 17,
+        "won": 4,
+        "drawn": 4,
+        "lost": 9
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Real Madrid",
+        "formation": "4-2-3-1",
+        "players": [
+          {
+            "number": 1,
+            "name": "Courtois",
+            "position": "GOL"
+          },
+          {
+            "number": 8,
+            "name": "Valverde",
+            "position": "MEI"
+          },
+          {
+            "number": 16,
+            "name": "Konaté",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "Rüdiger",
+            "position": "DEF"
+          },
+          {
+            "number": 17,
+            "name": "Cucurella",
+            "position": "DEF"
+          },
+          {
+            "number": 20,
+            "name": "Silva",
+            "position": "MEI"
+          },
+          {
+            "number": 14,
+            "name": "Tchouaméni",
+            "position": "MEI"
+          },
+          {
+            "number": 15,
+            "name": "Arda Güler",
+            "position": "MEI"
+          },
+          {
+            "number": 5,
+            "name": "Bellingham",
+            "position": "MEI"
+          },
+          {
+            "number": 25,
+            "name": "Yan Diomande",
+            "position": "ATA"
+          },
+          {
+            "number": 10,
+            "name": "Kylian Mbappé",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Getafe",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 13,
+            "name": "David Soria",
+            "position": "GOL"
+          },
+          {
+            "number": 2,
+            "name": "Djené",
+            "position": "DEF"
+          },
+          {
+            "number": 15,
+            "name": "Boselli",
+            "position": "DEF"
+          },
+          {
+            "number": 24,
+            "name": "Zaid Romero",
+            "position": "DEF"
+          },
+          {
+            "number": 14,
+            "name": "Dani Carvajal",
+            "position": "DEF"
+          },
+          {
+            "number": 28,
+            "name": "Alberto Risco",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Gudelj",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "Johan Mojica",
+            "position": "DEF"
+          },
+          {
+            "number": 21,
+            "name": "Andrés García",
+            "position": "DEF"
+          },
+          {
+            "number": 10,
+            "name": "Satriano",
+            "position": "ATA"
+          },
+          {
+            "number": 19,
+            "name": "Enes Ünal",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Real Madrid x Getafe",
+      "url": "https://www.papodebola.com.br/futebol/la-liga/jogo/03-01-2027/real-madrid-getafe"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-manchester-city-tottenham-hotspur",
+    "slug": "manchester-city-x-tottenham-03-01-2027",
+    "competition": "premier-league",
+    "season": "2027",
+    "round": "19ª rodada",
+    "home": "manchester-city",
+    "away": "tottenham",
+    "kickoff": "2027-01-03T13:30:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Etihad Stadium, Manchester",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Manchester City x Tottenham Hotspur",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/manchester-city-tottenham-hotspur"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Manchester City x Tottenham Hotspur",
+          "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/manchester-city-tottenham-hotspur"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Manchester City",
+        "position": 2,
+        "points": 34,
+        "played": 17,
+        "won": 10,
+        "drawn": 4,
+        "lost": 3
+      },
+      {
+        "team": "Tottenham Hotspur",
+        "position": 11,
+        "points": 23,
+        "played": 17,
+        "won": 6,
+        "drawn": 5,
+        "lost": 6
+      }
+    ],
+    "source": {
+      "label": "Papo de Bola: Manchester City x Tottenham Hotspur",
+      "url": "https://www.papodebola.com.br/futebol/premier-league/jogo/03-01-2027/manchester-city-tottenham-hotspur"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-bologna-juventus",
+    "slug": "bologna-x-juventus-03-01-2027",
+    "competition": "serie-a-italiana",
+    "season": "2027",
+    "round": "17ª rodada",
+    "home": "Bologna",
+    "away": "juventus",
+    "homeLogo": "/images/escudos/pdb/2685.webp",
+    "kickoff": "2027-01-03T16:45:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Renato Dall'Ara, Bologna",
+    "status": "confirmed",
+    "broadcasts": [
+      {
+        "channel": "espn",
+        "name": "ESPN",
+        "type": "TV por assinatura",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Bologna x Juventus",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/bologna-juventus"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      },
+      {
+        "channel": "disney-plus",
+        "name": "Disney+",
+        "type": "streaming",
+        "confirmed": false,
+        "scope": "emissora com direitos da competição",
+        "source": {
+          "label": "Papo de Bola: Bologna x Juventus",
+          "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/bologna-juventus"
+        },
+        "verifiedAt": "2026-12-29T17:35:01Z"
+      }
+    ],
+    "form": [
+      {
+        "team": "Bologna",
+        "position": 8,
+        "points": 25,
+        "played": 16,
+        "won": 7,
+        "drawn": 4,
+        "lost": 5
+      },
+      {
+        "team": "Juventus",
+        "position": 6,
+        "points": 27,
+        "played": 16,
+        "won": 8,
+        "drawn": 3,
+        "lost": 5
+      }
+    ],
+    "lineups": [
+      {
+        "team": "Bologna",
+        "formation": "3-4-3",
+        "players": [
+          {
+            "number": 1,
+            "name": "Skorupski",
+            "position": "GOL"
+          },
+          {
+            "number": 36,
+            "name": "Darmian",
+            "position": "DEF"
+          },
+          {
+            "number": 16,
+            "name": "Nicolò Casale",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Arthur Theate",
+            "position": "DEF"
+          },
+          {
+            "number": 20,
+            "name": "Nadir Zortea",
+            "position": "DEF"
+          },
+          {
+            "number": 4,
+            "name": "Pobega",
+            "position": "MEI"
+          },
+          {
+            "number": 6,
+            "name": "Nikola Moro",
+            "position": "MEI"
+          },
+          {
+            "number": 33,
+            "name": "Juan Miranda",
+            "position": "DEF"
+          },
+          {
+            "number": 10,
+            "name": "Bernardeschi",
+            "position": "ATA"
+          },
+          {
+            "number": 21,
+            "name": "Jens Odgaard",
+            "position": "MEI"
+          },
+          {
+            "number": 28,
+            "name": "Cambiaghi",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Juventus",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 25,
+            "name": "Vicario",
+            "position": "GOL"
+          },
+          {
+            "number": 15,
+            "name": "Pierre Kalulu",
+            "position": "DEF"
+          },
+          {
+            "number": 3,
+            "name": "Bremer",
+            "position": "DEF"
+          },
+          {
+            "number": 26,
+            "name": "Jhon Lucumí",
+            "position": "DEF"
+          },
+          {
+            "number": 2,
+            "name": "Zeki Çelik",
+            "position": "DEF"
+          },
+          {
+            "number": 22,
+            "name": "McKennie",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Koopmeiners",
+            "position": "MEI"
+          },
+          {
+            "number": 20,
+            "name": "Cambiaso",
+            "position": "MEI"
+          },
+          {
+            "number": 31,
+            "name": "González",
+            "position": "MEI"
+          },
+          {
+            "number": 27,
+            "name": "Woltemade",
+            "position": "ATA"
+          },
+          {
+            "number": 9,
+            "name": "Muani",
+            "position": "ATA"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: Bologna x Juventus",
+      "url": "https://www.papodebola.com.br/futebol/serie-a-italia/jogo/03-01-2027/bologna-juventus"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  },
+  {
+    "id": "pdb-03-01-2027-rc-lens-paris-saint-germain",
+    "slug": "rc-lens-x-psg-03-01-2027",
+    "competition": "ligue-1",
+    "season": "2027",
+    "round": "15ª rodada",
+    "home": "RC Lens",
+    "away": "psg",
+    "homeLogo": "/images/escudos/pdb/1648.webp",
+    "kickoff": "2027-01-03T16:45:00-03:00",
+    "timezone": "America/Sao_Paulo",
+    "venue": "Stade Bollaert-Delelis, Lens",
+    "status": "confirmed",
+    "broadcasts": [],
+    "form": [
+      {
+        "team": "RC Lens",
+        "position": 11,
+        "points": 20,
+        "played": 14,
+        "won": 6,
+        "drawn": 2,
+        "lost": 6
+      },
+      {
+        "team": "Paris Saint-Germain",
+        "position": 1,
+        "points": 35,
+        "played": 14,
+        "won": 11,
+        "drawn": 2,
+        "lost": 1
+      }
+    ],
+    "lineups": [
+      {
+        "team": "RC Lens",
+        "formation": "3-4-2-1",
+        "players": [
+          {
+            "number": 40,
+            "name": "Robin Risser",
+            "position": "GOL"
+          },
+          {
+            "number": 25,
+            "name": "Ganiou",
+            "position": "DEF"
+          },
+          {
+            "number": 6,
+            "name": "Samson Baidoo",
+            "position": "DEF"
+          },
+          {
+            "number": 20,
+            "name": "Todibo",
+            "position": "DEF"
+          },
+          {
+            "number": 23,
+            "name": "Abdulhamid",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Titraoui",
+            "position": "MEI"
+          },
+          {
+            "number": 21,
+            "name": "Haidara",
+            "position": "MEI"
+          },
+          {
+            "number": 14,
+            "name": "Matthieu Udol",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Thauvin",
+            "position": "ATA"
+          },
+          {
+            "number": 7,
+            "name": "Sotoca",
+            "position": "ATA"
+          },
+          {
+            "number": 19,
+            "name": "Abdallah Sima",
+            "position": "ATA"
+          }
+        ]
+      },
+      {
+        "team": "Paris Saint-Germain",
+        "formation": "4-3-3",
+        "players": [
+          {
+            "number": 39,
+            "name": "Safonov",
+            "position": "GOL"
+          },
+          {
+            "number": 2,
+            "name": "Achraf Hakimi",
+            "position": "DEF"
+          },
+          {
+            "number": 5,
+            "name": "Marquinhos",
+            "position": "DEF"
+          },
+          {
+            "number": 51,
+            "name": "Willian Pacho",
+            "position": "DEF"
+          },
+          {
+            "number": 25,
+            "name": "Nuno Mendes",
+            "position": "DEF"
+          },
+          {
+            "number": 87,
+            "name": "João Neves",
+            "position": "MEI"
+          },
+          {
+            "number": 17,
+            "name": "Vitinha",
+            "position": "MEI"
+          },
+          {
+            "number": 8,
+            "name": "Fabián Ruiz",
+            "position": "MEI"
+          },
+          {
+            "number": 10,
+            "name": "Dembélé",
+            "position": "ATA"
+          },
+          {
+            "number": 9,
+            "name": "Ferran Torres",
+            "position": "ATA"
+          },
+          {
+            "number": 24,
+            "name": "Senny Mayulu",
+            "position": "MEI"
+          }
+        ]
+      }
+    ],
+    "lineupStatus": "provável",
+    "source": {
+      "label": "Papo de Bola: RC Lens x Paris Saint-Germain",
+      "url": "https://www.papodebola.com.br/futebol/ligue-1/jogo/03-01-2027/rc-lens-paris-saint-germain"
+    },
+    "verifiedAt": "2026-12-29T17:35:01Z"
+  }
+]

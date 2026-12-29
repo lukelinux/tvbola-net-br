@@ -1,0 +1,89 @@
+{
+  "path": "/times/goias/",
+  "lead": "Por enquanto, o próximo jogo do Goiás não foi confirmado em fonte oficial, e a ficha desta página aparece sem data, horário e canal. Para saber quando o Esmeraldino joga, consulte o calendário do Goiás Esporte Clube e as tabelas da CBF e da Federação Goiana de Futebol. Com a confirmação, a partida aparece aqui em horário de Brasília.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Goiás Esporte Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Goiânia (GO)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1943"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Esmeraldino, Verdão goiano"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Goiana de Futebol"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Goiás?",
+      "body": "O clube leva o nome do estado, mas é de Goiânia. A ficha acima mostra o próximo jogo do Goiás somente quando ele é publicado pelo organizador da competição; nesta versão, exibe o aviso de que não há partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Com o jogo confirmado, a ficha traz data e horário de Brasília (fuso que Goiânia segue hoje), adversário, competição, rodada e mando. O Goiás costuma mandar jogos na Serrinha, seu estádio, e em partidas de maior público pode usar o Serra Dourada. Por isso o local é sempre confirmado em cada partida."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Goiás ao vivo?",
+      "body": "O painel de transmissões confirmadas, logo acima, mostra onde assistir o Goiás ao vivo apenas quando há confirmação oficial. Se estiver vazio, nenhum canal foi validado até agora.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Antes do jogo, faça três verificações:\n\n1. a partida aparece na grade oficial da emissora ou do aplicativo?\n2. o clube ou o organizador confirmou a transmissão?\n3. o seu acesso (aberto, TV paga, streaming ou pay-per-view) inclui a exibição?\n\nDireitos mudam por competição e edição; o estadual costuma ter acordos próprios. IPTV pirata é ilegal e inseguro. A página de [canais de futebol](/canais/) explica cada formato legal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Goiás",
+      "body": "O calendário esmeraldino costuma incluir o Campeonato Goiano, organizado pela Federação Goiana de Futebol, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/). A divisão nacional muda conforme a campanha anterior; confira nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da [Série B](/campeonatos/brasileirao-serie-b/). A página de [jogos de hoje](/jogos-hoje/) e o guia de [onde assistir futebol](/onde-assistir/) ajudam no acompanhamento diário.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Goiás",
+      "body": "Goiânia tem três clubes de projeção nacional, e o Goiás rivaliza com os dois. O duelo com o [Vila Nova](/times/vila-nova/) é o clássico mais tradicional da capital; o confronto com o [Atlético-GO](/times/atletico-go/) também mobiliza a cidade. O verde do uniforme deu origem aos apelidos Esmeraldino e Verdão goiano.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Goiás hoje?",
+      "a": "Se houver jogo confirmado, ele aparece na ficha do topo com horário de Brasília. Quando a ficha indicar que não há partida, consulte o site oficial do Goiás e a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Goiás?",
+      "a": "Depende do torneio e dos direitos daquela edição. O canal só aparece na ficha depois de constar na programação oficial da emissora ou em comunicado do clube ou organizador."
+    },
+    {
+      "q": "Como acompanhar Goiás quando não há transmissão confirmada?",
+      "a": "Acompanhe os canais oficiais do Goiás, as tabelas da CBF e da Federação Goiana e as rádios de Goiânia. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Goiás Esporte Clube",
+      "url": "https://www.goiasec.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Goiana de Futebol",
+      "url": "https://www.fgf.esp.br/",
+      "supports": "organização do Campeonato Goiano e tabelas estaduais"
+    }
+  ]
+}

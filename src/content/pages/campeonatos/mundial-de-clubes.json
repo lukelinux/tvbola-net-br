@@ -1,0 +1,79 @@
+{
+  "path": "/campeonatos/mundial-de-clubes/",
+  "lead": "O TVBola mostra os jogos do Mundial de Clubes FIFA quando a FIFA publica tabela, sedes e horários oficiais de uma edição, sempre convertidos para o horário de Brasília. Como o torneio ampliado não é anual, a lista pode ficar vazia por longos períodos. Sem canal comprovado, a indicação é “transmissão ainda não confirmada”.",
+  "facts": [
+    {
+      "label": "Organizador",
+      "value": "FIFA"
+    },
+    {
+      "label": "Abrangência",
+      "value": "Global, com clubes campeões e classificados das seis confederações"
+    },
+    {
+      "label": "Formato ampliado",
+      "value": "32 clubes, estreado na edição de 2025"
+    },
+    {
+      "label": "Próxima edição",
+      "value": "Confirmar sede, datas e participantes na FIFA"
+    },
+    {
+      "label": "Horário no TVBola",
+      "value": "Brasília (America/Sao_Paulo)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quais são os próximos jogos de Mundial de Clubes FIFA?",
+      "body": "No formato ampliado, o Mundial concentra os jogos em algumas semanas, com fase de grupos e mata-mata em sequência. Durante o torneio, a agenda acima mostra grupo ou fase, clubes, cidade-sede e horário convertido para Brasília. Fora do período, a lista fica vazia. Para os jogos de clubes nas ligas e copas, veja [jogos de hoje](/jogos-hoje/).",
+      "subsections": [
+        {
+          "heading": "Rodada, fase e data confirmada",
+          "body": "A FIFA define a sede, divulga os clubes classificados conforme os critérios do ciclo, realiza o sorteio dos grupos e publica a tabela com horários. O chaveamento do mata-mata já vem previsto no regulamento. Horários podem ser ajustados por calor ou logística. Conferimos tudo no site oficial da FIFA; veja [como verificamos as fontes](/fontes/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Mundial de Clubes FIFA no Brasil?",
+      "body": "O painel acima só mostra canal comprovado para o Brasil. No Mundial ampliado, a FIFA negociou os direitos de forma própria, inclusive com plataformas digitais globais, e o arranjo pode mudar a cada edição. Para entender esses meios, veja [DAZN](/canais/dazn/) e [FIFA+](/canais/fifa-plus/), páginas que não confirmam direitos de uma edição futura.",
+      "subsections": [
+        {
+          "heading": "Canais e restrições territoriais",
+          "body": "Verifique se a plataforma exige cadastro ou assinatura, se os jogos de clubes brasileiros também estão na TV aberta e se há diferença de oferta por país. Torneios com sede em outro continente podem ter jogos de madrugada no Brasil. Sinais piratas são ilegais; veja [onde assistir futebol](/onde-assistir/)."
+        }
+      ]
+    },
+    {
+      "heading": "Como funciona a edição atual de Mundial de Clubes FIFA?",
+      "body": "O Mundial de Clubes é organizado pela FIFA e reúne clubes das seis confederações. A entidade reformulou o torneio: a edição de 2025, nos Estados Unidos, estreou o formato com 32 clubes, fase de grupos e mata-mata, pensado para se repetir em intervalos de alguns anos. Os clubes se classificam por títulos continentais, como a Libertadores, e por ranking, conforme o regulamento.\n\nA FIFA também passou a organizar uma competição anual entre campeões continentais, a Copa Intercontinental. Como os nomes e formatos mudaram recentemente, confira no site da FIFA qual torneio está em disputa, quem participa e quando.\n\n| Item | O que saber |\n|---|---|\n| Organizador | FIFA |\n| Formato ampliado | 32 clubes, grupos + mata-mata (desde 2025) |\n| Classificação | Títulos continentais e ranking, conforme regulamento |\n| Torneio anual relacionado | Copa Intercontinental da FIFA |\n| Próxima edição | Confirmar na FIFA |",
+      "subsections": []
+    },
+    {
+      "heading": "Tabela, fases ou classificação de Mundial de Clubes FIFA",
+      "body": "Durante uma edição no formato ampliado, o painel acima mostra as tabelas dos grupos e o chaveamento do mata-mata, com data de atualização. Fora do torneio, ele aparece vazio. Para clubes brasileiros, o caminho até o Mundial passa pela Libertadores e pelo ranking definido pela FIFA para cada ciclo.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Qual canal transmite Mundial de Clubes FIFA?",
+      "a": "Não há canal confirmado para a próxima edição. A FIFA negocia os direitos do Mundial ampliado por edição, com espaço para plataformas digitais e acordos de TV em cada território. Acompanhe o anúncio oficial perto do torneio; com prova, o canal aparece no painel."
+    },
+    {
+      "q": "Como consultar a tabela atual de Mundial de Clubes FIFA?",
+      "a": "Durante uma edição, o [site oficial da FIFA](https://www.fifa.com/) publica grupos, resultados e chaveamento. Fora dela, o site informa critérios de classificação e próximas edições. Para acompanhar o caminho dos clubes brasileiros, veja a lista de [times de futebol](/times/)."
+    },
+    {
+      "q": "O horário dos jogos de Mundial de Clubes FIFA está em Brasília?",
+      "a": "Sim. O TVBola converte todos os jogos para o horário de Brasília. A diferença depende do país-sede e, quando ele tem vários fusos, da cidade de cada partida. Convertemos a partir do horário local oficial divulgado pela FIFA."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial da FIFA",
+      "url": "https://www.fifa.com/",
+      "supports": "calendário, regulamentos e tabelas das competições da FIFA"
+    }
+  ]
+}

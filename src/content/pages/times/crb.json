@@ -1,0 +1,83 @@
+{
+  "path": "/times/crb/",
+  "lead": "O próximo jogo do CRB aparece na ficha abaixo quando estiver confirmado por fonte oficial, com data, horário de Brasília, adversário, competição e mando. Se a ficha indicar que não há jogo confirmado, partida e canal do Galo da Pajuçara ainda não foram anunciados. O calendário oficial está nos canais do clube, na Federação Alagoana de Futebol (FAF) e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Clube de Regatas Brasil"
+    },
+    {
+      "label": "Cidade",
+      "value": "Maceió (AL)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1912"
+    },
+    {
+      "label": "Apelido",
+      "value": "Galo da Pajuçara"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Alagoana de Futebol (FAF)"
+    },
+    {
+      "label": "Clássico tradicional",
+      "value": "Clássico das Multidões, contra o CSA"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de CRB?",
+      "body": "A ficha do topo é a primeira resposta. Ela só mostra um jogo publicado na tabela oficial; sem isso, informa que não há partida confirmada.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Na ficha preenchida, aparecem data e horário de Brasília (Maceió segue o mesmo fuso), adversário, competição, mando e fonte.\n\nComo o CRB divide com o CSA o principal estádio da capital alagoana, datas e horários podem ser ajustados para evitar coincidência de jogos no mesmo local. A ficha só muda depois da publicação oficial. Para todas as partidas da data, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir CRB ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, mostra um canal apenas com confirmação oficial da partida. Vazio, indica que ela ainda não foi publicada.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "A exibição dos jogos do CRB depende da competição. O Alagoano e os torneios regionais do Nordeste têm contratos próprios; no Brasileiro, cada série tem seus acordos, e nas divisões inferiores a transmissão costuma ser regional e fragmentada.\n\nRoteiro de checagem:\n\n1. anúncio do CRB ou do detentor dos direitos;\n2. grade oficial da emissora ou plataforma, inclusive a programação regional de Alagoas;\n3. condições de acesso.\n\nVeja também [onde assistir futebol](/onde-assistir/) e [canais de futebol](/canais/). IPTV pirata é ilegal."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de CRB",
+      "body": "O calendário reúne o Campeonato Alagoano, organizado pela FAF, torneios regionais do Nordeste conforme a vaga e o Campeonato Brasileiro na série definida pela edição anterior. Confira a série vigente na tabela da CBF; as páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) servem de referência quando o clube estiver nelas.\n\nA [Copa do Brasil](/campeonatos/copa-do-brasil/) depende dos critérios de vaga de cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar CRB",
+      "body": "O Clássico das Multidões alagoano opõe o CRB ao [CSA](/times/csa/) e é o jogo mais esperado do estadual. O nome é o mesmo usado para o clássico entre Sport e Santa Cruz em Pernambuco, então vale atenção nas buscas.\n\nO nome Clube de Regatas Brasil lembra a origem ligada ao remo, e o apelido Galo da Pajuçara faz referência ao bairro de Maceió. As cores são o vermelho e o branco. O clube costuma mandar jogos no Estádio Rei Pelé, o Trapichão; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de CRB hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Partida com a data de hoje significa confirmação oficial. Se a ficha mostrar que não há jogo confirmado, não há partida do CRB anunciada para hoje; os canais oficiais do clube trazem alterações."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de CRB?",
+      "a": "Só depois do anúncio oficial do clube ou do detentor dos direitos. Então o painel de transmissões confirmadas mostra o canal e a fonte. Os direitos mudam por competição, série e região, então a emissora pode variar de um jogo para outro."
+    },
+    {
+      "q": "Como acompanhar CRB quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do CRB para escalação e atualizações, confirme data e local na tabela da FAF ou da CBF e procure narração em rádios de Maceió com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

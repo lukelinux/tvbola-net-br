@@ -1,0 +1,74 @@
+---
+/**
+ * Estrutura padrão das páginas internas: breadcrumbs, H1, resposta direta, CTA editorial, seções do brief (com módulos), FAQ, fontes e links relacionados.
+ */
+import BaseLayout from './BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import EditorialNotice from '../components/EditorialNotice.astro';
+import ContentSections from '../components/ContentSections.astro';
+import FAQ from '../components/FAQ.astro';
+import SourceList from '../components/SourceList.astro';
+import RelatedLinks from '../components/RelatedLinks.astro';
+import FactSheet from '../components/FactSheet.astro';
+import EditorialFigure from '../components/EditorialFigure.astro';
+import { pageImage } from '../utils/editorial';
+import { breadcrumbTrail } from '../utils/routes';
+import { md } from '../utils/markdown';
+import { headingId } from '../utils/text';
+import type { PageContent, RouteDef } from '../types';
+
+interface Props {
+  route: RouteDef;
+  content: PageContent;
+  jsonLd: unknown;
+  notice?: 'legal' | null;
+  factsTitle?: string;
+  factsImage?: { src: string; alt: string; width: number; height: number } | null;
+  dataVerifiedAt?: string | null;
+  showToc?: boolean;
+}
+const { route, content, jsonLd, notice = null, factsTitle, factsImage = null, showToc = true } = Astro.props;
+const toc = [...content.sections.map((s) => s.heading), ...(content.faqs.length ? ['Perguntas frequentes'] : [])];
+const slotNames = content.sections.map((_, i) => `m${i}`).filter((n) => Astro.slots.has(n));
+const modules = await Promise.all(slotNames.map(async (n) => [n, await Astro.slots.render(n)] as const));
+const moduleMap = Object.fromEntries(modules);
+const intro = pageImage(route.path);
+---
+<BaseLayout route={route} jsonLd={jsonLd}>
+  <div class="wrap page">
+    <Breadcrumbs items={breadcrumbTrail(route)} />
+    <div class="layout">
+      <article>
+        <header class={intro ? 'page-head tvb-intro' : 'page-head'}>
+          <div class="tvb-intro-copy">
+            <h1>{route.h1}</h1>
+            <div class="lead" set:html={md(content.lead)} />
+            {route.cta && route.cta.href !== route.path && (
+              <div class="cta-row"><a class="btn btn-primary" href={route.cta.href}>{route.cta.label}</a></div>
+            )}
+          </div>
+          {intro && <EditorialFigure image={intro} priority="eager" sizes="(min-width: 900px) 300px, (min-width: 520px) 500px, 100vw" />}
+        </header>
+        {notice && <EditorialNotice kind={notice} />}
+        <slot name="before" />
+        <div class="prose">
+          <ContentSections content={content} modules={moduleMap} path={route.path} />
+          <FAQ items={content.faqs} />
+          <slot name="after" />
+          <SourceList path={route.path} sources={content.sources} />
+        </div>
+        <RelatedLinks path={route.path} />
+      </article>
+      <aside aria-label="Resumo da página">
+        <FactSheet facts={content.facts} title={factsTitle} image={factsImage} />
+        {showToc && toc.length > 2 && (
+          <nav class="aside-box" aria-label="Nesta página">
+            <p class="panel-title">Nesta página</p>
+            <ul>{toc.map((h) => <li><a href={`#${headingId(h)}`}>{h}</a></li>)}</ul>
+          </nav>
+        )}
+        <slot name="aside" />
+      </aside>
+    </div>
+  </div>
+</BaseLayout>

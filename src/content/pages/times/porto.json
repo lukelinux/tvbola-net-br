@@ -1,0 +1,94 @@
+{
+  "path": "/times/porto/",
+  "lead": "Para saber quando o FC **Porto** joga, consulte o site oficial do clube e o calendário da Liga Portugal; em jogos europeus, a UEFA. Com a partida confirmada, a ficha desta página mostra data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Futebol Clube do Porto"
+    },
+    {
+      "label": "Cidade",
+      "value": "Porto, Portugal"
+    },
+    {
+      "label": "Fundação",
+      "value": "1893"
+    },
+    {
+      "label": "Apelido",
+      "value": "Dragões"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estádio do Dragão"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Porto?",
+      "body": "A ficha acima mostra o próximo compromisso dos Dragões quando ele estiver confirmado: data, horário de Brasília, adversário, competição, rodada, mando e fonte.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "O Porto costuma mandar seus jogos no Estádio do Dragão. Fora de casa, o clube viaja por todo o país e, em competições europeias, pelo continente, o que muda horários e dias da semana. A Liga Portugal define os horários das jornadas por etapas; se o clube tiver jogo europeu, a partida da liga pode ser ajustada. Confirme na semana do jogo."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Porto ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há confirmação oficial para o jogo do Porto no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Liga portuguesa, taças nacionais e torneios da UEFA são negociados separadamente, por edição e território. Para confirmar onde o jogo passa:\n\n1. busque o comunicado de direitos da emissora ou plataforma;\n2. confira a grade oficial do dia;\n3. veja se é preciso assinatura ou plano.\n\nO roteiro completo está em [onde assistir futebol](/onde-assistir/), e as emissoras em [canais de futebol](/canais/). IPTV pirata e sinais não oficiais são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Porto",
+      "body": "O FC Porto disputa tradicionalmente a [Liga Portugal](/campeonatos/liga-portugal/), a Taça de Portugal (organizada pela FPF) e a Taça da Liga. A presença na [UEFA Champions League](/campeonatos/champions-league/) ou em outro torneio europeu depende da classificação anterior; confirme a edição vigente no site da UEFA.\n\nNo TVBola, os horários ficam em horário de Brasília (America/Sao_Paulo). Como Portugal adota horário de verão, a diferença para o Brasil varia em parte do ano.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Porto",
+      "body": "**O Clássico**, contra o [Benfica](/times/benfica/), é o jogo mais carregado de rivalidade para os portistas: opõe a cidade do Porto à capital. Os duelos com o [Sporting CP](/times/sporting/) também pesam na luta pelo topo da liga.\n\nPara acompanhar, use o site oficial do FC Porto para comunicados, a Liga Portugal para horários e a UEFA para jogos europeus. O resumo do dia está em [jogos de hoje](/jogos-hoje/); nossos critérios, em [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Porto hoje?",
+      "a": "Veja a ficha no topo da página: com jogo confirmado hoje, ele aparece ali com horário de Brasília. Sem confirmação, consulte o calendário oficial do FC Porto ou da Liga Portugal."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Porto?",
+      "a": "Quem transmite depende do contrato de direitos daquela competição no Brasil, na edição vigente. Verifique o anúncio oficial e a grade da emissora ou plataforma."
+    },
+    {
+      "q": "Como acompanhar Porto quando não há transmissão confirmada?",
+      "a": "Use o site e as redes oficiais do clube e o site da liga para acompanhar escalação e placar. Em jogos europeus, a UEFA publica escalações e resultados."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do FC Porto",
+      "url": "https://www.fcporto.pt/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Liga Portugal",
+      "url": "https://www.ligaportugal.pt/",
+      "supports": "calendário e horários oficiais da liga portuguesa"
+    },
+    {
+      "label": "Federação Portuguesa de Futebol",
+      "url": "https://www.fpf.pt/",
+      "supports": "Taça de Portugal e competições federativas"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

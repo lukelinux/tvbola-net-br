@@ -1,0 +1,83 @@
+{
+  "path": "/times/santa-cruz/",
+  "lead": "O próximo jogo do Santa Cruz aparece na ficha abaixo quando estiver confirmado por fonte oficial, com data, horário de Brasília, adversário, competição e mando. O calendário oficial da Cobra Coral está nos canais do clube, na Federação Pernambucana de Futebol e na CBF.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Santa Cruz Futebol Clube"
+    },
+    {
+      "label": "Cidade",
+      "value": "Recife (PE)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1914"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Cobra Coral, Tricolor do Arruda"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Pernambucana de Futebol"
+    },
+    {
+      "label": "Clássicos",
+      "value": "Clássico das Multidões (Sport) e Clássico das Emoções (Náutico)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Santa Cruz?",
+      "body": "A ficha do topo mostra a partida publicada pelo organizador, sem estimar datas nem adversários.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "Quando houver jogo confirmado, a ficha mostra data e horário de Brasília, que coincide com o horário do Recife, além de adversário, competição e mando. Ela também indica a fonte.\n\nO Santa Cruz já disputou várias séries do Brasileiro, inclusive as divisões de acesso. Nessas competições, a tabela detalhada pode sair mais perto da data, então a ficha pode ficar vazia por mais tempo. Para todas as partidas do dia, veja [jogos de hoje](/jogos-hoje/)."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Santa Cruz ao vivo?",
+      "body": "O painel de transmissões confirmadas, acima, exibe o canal quando há confirmação oficial para a partida.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Para clubes que disputam divisões nacionais inferiores, a transmissão costuma ser mais fragmentada e regional: alguns jogos vão para plataformas de streaming, outros para emissoras locais ou canais pagos, e há partidas sem exibição. O Pernambucano e os torneios regionais seguem contratos próprios.\n\nPara confirmar, procure o anúncio do Santa Cruz ou do detentor dos direitos, verifique a grade oficial da emissora ou plataforma e as condições de acesso. O guia de [onde assistir futebol](/onde-assistir/) e a lista de [canais de futebol](/canais/) ajudam. Sinais piratas são ilegais e inseguros."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Santa Cruz",
+      "body": "O [Campeonato Pernambucano](/campeonatos/pernambucano/), organizado pela Federação Pernambucana de Futebol, abre a temporada. A série do Campeonato Brasileiro depende do resultado da edição anterior e precisa ser confirmada na tabela da CBF; as páginas do [Brasileirão Série B](/campeonatos/brasileirao-serie-b/) e do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) valem quando o clube estiver nessas séries.\n\nTambém podem entrar no calendário a [Copa do Brasil](/campeonatos/copa-do-brasil/) e torneios regionais do Nordeste, sempre conforme a vaga obtida em cada edição.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Santa Cruz",
+      "body": "O Santa Cruz tem dois clássicos tradicionais no Recife: o Clássico das Multidões, contra o [Sport Recife](/times/sport/), e o Clássico das Emoções, contra o [Náutico](/times/nautico/). A frequência desses jogos depende de os clubes estarem na mesma competição; no estadual, eles costumam se cruzar.\n\nAs cores são o preto, o branco e o vermelho, origem do apelido Tricolor. O clube costuma mandar jogos no Estádio do Arruda, o José do Rego Maciel; confirme o local na ficha oficial de cada partida.",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Santa Cruz hoje?",
+      "a": "Veja a ficha do próximo jogo no topo da página. Partida com a data de hoje indica confirmação oficial. Se não houver jogo listado, confira também os canais oficiais do clube."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Santa Cruz?",
+      "a": "O canal aparece depois do anúncio oficial do clube ou do detentor dos direitos. Nesse momento, o painel de transmissões confirmadas mostra o canal e a fonte. Em divisões inferiores, alguns jogos não têm transmissão."
+    },
+    {
+      "q": "Como acompanhar Santa Cruz quando não há transmissão confirmada?",
+      "a": "Siga os canais oficiais do Santa Cruz para escalação e atualizações, confirme data e local na tabela da Federação Pernambucana ou da CBF e procure narração em rádios do Recife com programação oficial."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas oficiais do Campeonato Brasileiro (todas as séries) e da Copa do Brasil"
+    }
+  ]
+}

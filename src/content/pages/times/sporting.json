@@ -1,0 +1,89 @@
+{
+  "path": "/times/sporting/",
+  "lead": "O calendário dos Leões está no site oficial do Sporting Clube de Portugal (**Sporting CP**) e no da Liga Portugal; os jogos europeus, na UEFA. Quando houver confirmação, a ficha abaixo traz data, horário de Brasília e o canal no Brasil, se a transmissão tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sporting Clube de Portugal"
+    },
+    {
+      "label": "Cidade",
+      "value": "Lisboa, Portugal"
+    },
+    {
+      "label": "Fundação",
+      "value": "1906"
+    },
+    {
+      "label": "Apelido",
+      "value": "Leões"
+    },
+    {
+      "label": "Estádio",
+      "value": "Costuma mandar jogos no Estádio José Alvalade"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Sporting CP?",
+      "body": "Olhe primeiro a ficha acima. Se houver partida confirmada, ela informa data, horário de Brasília, adversário, competição, mando e fonte. Antes disso, use as fontes oficiais listadas nesta página.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo da ficha | O que significa |\n| --- | --- |\n| Data e horário | Já convertidos para Brasília |\n| Adversário e competição | Conforme o organizador |\n| Mando | Quem recebe o jogo; o Sporting costuma mandar no Estádio José Alvalade |\n| Fonte | Onde a informação foi confirmada |\n\nNo futebol português, horários de cada jornada costumam ser fixados depois do sorteio da época e podem mudar por conflitos com jogos europeus."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Sporting CP ao vivo?",
+      "body": "O painel de transmissões confirmadas mostra o canal quando há fonte oficial para o jogo do Sporting CP no Brasil.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Os direitos são vendidos por competição, edição e território. A liga, as taças e os torneios europeus podem estar em serviços diferentes, e o acesso pode exigir TV paga ou assinatura de streaming. Confirme com o comunicado de direitos e a grade oficial do dia. Veja o método em [onde assistir futebol](/onde-assistir/) e as emissoras em [canais de futebol](/canais/). IPTV pirata é ilegal e arriscado."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Sporting CP",
+      "body": "O Sporting joga tradicionalmente a [Liga Portugal](/campeonatos/liga-portugal/), a Taça de Portugal e a Taça da Liga. Torneios da UEFA, como a [UEFA Champions League](/campeonatos/champions-league/), dependem da vaga obtida na época anterior: confira a edição vigente.\n\nTodos os horários no TVBola seguem o fuso de Brasília (America/Sao_Paulo). Portugal muda os relógios no horário de verão europeu, por isso a diferença com Lisboa não é a mesma o ano todo.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Sporting CP",
+      "body": "O **dérbi de Lisboa** contra o [Benfica](/times/benfica/) é o jogo de maior rivalidade para os Leões; os confrontos com o [Porto](/times/porto/) completam o trio de clubes que historicamente disputa o topo do futebol português.\n\n\"Sporting\" é nome de vários clubes no mundo lusófono; ao procurar o calendário, use o nome completo, Sporting Clube de Portugal, ou a sigla Sporting CP. Para o dia a dia, confira [jogos de hoje](/jogos-hoje/) e, sobre nossa checagem, [Como verificamos as fontes](/fontes/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Sporting CP hoje?",
+      "a": "Se houver partida confirmada hoje, ela aparece na ficha desta página com horário de Brasília. Sem confirmação, consulte o site oficial do Sporting CP ou o calendário da Liga Portugal."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Sporting CP?",
+      "a": "A transmissão depende do detentor dos direitos da competição no Brasil naquela edição. Confirme pelo anúncio oficial e pela grade da emissora."
+    },
+    {
+      "q": "Como acompanhar Sporting CP quando não há transmissão confirmada?",
+      "a": "Siga o site e as redes oficiais do Sporting e o site da Liga Portugal para escalações e resultados. Em jogos europeus, consulte também a UEFA."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Sporting Clube de Portugal",
+      "url": "https://sporting.pt/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Liga Portugal",
+      "url": "https://www.ligaportugal.pt/",
+      "supports": "calendário e horários oficiais da liga portuguesa"
+    },
+    {
+      "label": "UEFA",
+      "url": "https://www.uefa.com/",
+      "supports": "calendário e participantes das competições europeias de clubes"
+    }
+  ]
+}

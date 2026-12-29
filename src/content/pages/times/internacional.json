@@ -1,0 +1,89 @@
+{
+  "path": "/times/internacional/",
+  "lead": "Para saber quando o Colorado joga, a referência é o calendário oficial do Internacional, junto com as tabelas da CBF e da Federação Gaúcha. Quando a partida for confirmada, a ficha desta página mostra data, horário de Brasília, adversário e canal, se a transmissão já tiver sido anunciada.",
+  "facts": [
+    {
+      "label": "Nome oficial",
+      "value": "Sport Club Internacional"
+    },
+    {
+      "label": "Cidade",
+      "value": "Porto Alegre (RS)"
+    },
+    {
+      "label": "Fundação",
+      "value": "1909"
+    },
+    {
+      "label": "Apelidos",
+      "value": "Colorado, Inter"
+    },
+    {
+      "label": "Federação estadual",
+      "value": "Federação Gaúcha de Futebol (FGF)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Quando é o próximo jogo de Internacional?",
+      "body": "Consulte primeiro a ficha acima. Ela usa apenas jogos publicados por organizadores oficiais, com data, rodada e mando.",
+      "subsections": [
+        {
+          "heading": "Data, adversário, competição e mando",
+          "body": "| Campo | Como interpretar |\n|---|---|\n| Data e horário | Horário de Brasília, o mesmo de Porto Alegre; sujeito a remarcação |\n| Adversário e rodada | Conforme a tabela oficial |\n| Competição | Conferida na edição vigente |\n| Mando | O Inter costuma mandar jogos no Beira-Rio, às margens do Guaíba; o local é confirmado a cada partida |\n\nPara jogos no exterior, o horário é convertido para Brasília."
+        }
+      ]
+    },
+    {
+      "heading": "Onde assistir Internacional ao vivo?",
+      "body": "Para assistir o Internacional ao vivo, consulte o painel de transmissões confirmadas, logo acima. Ele só lista emissora ou plataforma com confirmação oficial para o jogo em questão.",
+      "subsections": [
+        {
+          "heading": "Canal confirmado e condições de acesso",
+          "body": "Se o painel ainda estiver vazio, confirme por conta própria: procure a partida na grade oficial da emissora ou do aplicativo, confira o anúncio do clube e verifique se o seu tipo de acesso inclui a exibição. Direitos mudam por competição, fase e território, e um mesmo torneio pode ter jogos em canais diferentes. IPTV pirata é ilegal e inseguro. A página de [canais de futebol](/canais/) e o guia de [onde assistir futebol](/onde-assistir/) ajudam a entender as opções legais."
+        }
+      ]
+    },
+    {
+      "heading": "Calendário e competições de Internacional",
+      "body": "Na maior parte das temporadas, o Inter disputa o [Campeonato Gaúcho](/campeonatos/gaucho/), organizado pela FGF, o Campeonato Brasileiro e a [Copa do Brasil](/campeonatos/copa-do-brasil/), além de torneios sul-americanos quando se classifica. A divisão no Brasileirão é conferida a cada edição nas páginas do [Brasileirão Série A](/campeonatos/brasileirao-serie-a/) e da Série B.",
+      "subsections": []
+    },
+    {
+      "heading": "Clássicos e informações para acompanhar Internacional",
+      "body": "O **Gre-Nal**, contra o [Grêmio](/times/gremio/), é o centro da rivalidade gaúcha e um dos clássicos mais disputados do Brasil. No interior do estado, o [Juventude](/times/juventude/) é adversário recorrente no Gauchão. O apelido Colorado vem do vermelho do uniforme. Para ver as partidas confirmadas do dia, use a página de [jogos de hoje](/jogos-hoje/).",
+      "subsections": []
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Tem jogo de Internacional hoje?",
+      "a": "Se houver partida confirmada, ela aparece na ficha do topo. Quando a ficha disser que não há jogo, consulte o site oficial do Internacional ou a tabela da competição."
+    },
+    {
+      "q": "Qual canal vai passar o próximo jogo de Internacional?",
+      "a": "O canal varia por competição. A emissora ou plataforma aparece aqui depois de conferida na grade oficial ou em comunicado do clube ou do organizador."
+    },
+    {
+      "q": "Como acompanhar Internacional quando não há transmissão confirmada?",
+      "a": "Acompanhe o site e as redes oficiais do Inter, as tabelas da CBF e da FGF e as rádios de Porto Alegre. Aplicativos oficiais de competição trazem placar e lances."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Site oficial do Sport Club Internacional",
+      "url": "https://internacional.com.br/",
+      "supports": "identidade do clube e calendário oficial"
+    },
+    {
+      "label": "Confederação Brasileira de Futebol (CBF)",
+      "url": "https://www.cbf.com.br/",
+      "supports": "tabelas e calendário das competições nacionais"
+    },
+    {
+      "label": "Federação Gaúcha de Futebol (FGF)",
+      "url": "https://www.fgf.com.br/",
+      "supports": "organização do Campeonato Gaúcho e tabelas estaduais"
+    }
+  ]
+}

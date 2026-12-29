@@ -1,0 +1,21 @@
+---
+import ArticleLayout from '../../layouts/ArticleLayout.astro';
+import ChannelDirectory from '../ChannelDirectory.astro';
+import CrestCredits from '../CrestCredits.astro';
+import { SITE } from '../../data/site';
+import { graph, organization, website, webPage } from '../../utils/schema';
+import type { PageContent, RouteDef } from '../../types';
+
+/** Guia evergreen (/onde-assistir/), guias informativos de /apostas/ e páginas institucionais. */
+interface Props { route: RouteDef; content: PageContent }
+const { route, content } = Astro.props;
+const notice = route.template === 'betting' ? ('legal' as const) : null;
+const jsonLd = graph([organization(), website(), webPage(route, { dateModified: SITE.contentPreparedAt })]);
+---
+<ArticleLayout route={route} content={content} jsonLd={jsonLd} notice={notice}>
+  {route.path === '/onde-assistir/' && (
+    <div slot="m1" class="panel"><p class="panel-title">Canais e plataformas por tipo de acesso</p><ChannelDirectory headingLevel="p" /></div>
+  )}
+  {route.path === '/fontes/' && <div slot="after"><CrestCredits /></div>}
+  {route.path === '/contato/' && SITE.contactEmail && <div slot="after" class="card contact-card"><p><strong>E-mail oficial:</strong> <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a></p></div>}
+</ArticleLayout>
